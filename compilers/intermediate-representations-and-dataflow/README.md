@@ -70,7 +70,7 @@ throughout.
 
 16. **Translating Out of Static Single Assignment Form** — Sreedhar, Ju, Gillies, Santhanam · SAS 1999 · 17pp · [DOI](https://doi.org/10.1007/3-540-48294-6_13). The canonical destruction algorithm: handle the "lost copy" and "swap" problems by reasoning about interference among φ-related names.
 
-17. **Revisiting Out-of-SSA Translation for Correctness, Code Quality, and Efficiency** — Boissinot, Hack, Grund, Dupont de Dinechin, Rastello · CGO 2009 · 12pp · [DOI](https://doi.org/10.1109/CGO.2009.19). Corrects subtle bugs in earlier methods and gives a fast, coalescing-aware destruction pass — the version to implement.
+17. **Revisiting Out-of-SSA Translation for Correctness, Code Quality and Efficiency** — Boissinot, Darte, Rastello, Dupont de Dinechin, Guillon · CGO 2009 · 12pp · [DOI](https://doi.org/10.1109/CGO.2009.19). Corrects subtle bugs in earlier methods and gives a fast, coalescing-aware destruction pass — the version to implement.
 
 ### Dependence graphs & graph IRs
 *From linear IR to graphs that make dependences explicit — the basis for slicing, vectorization, and the graph IRs inside modern JITs.*

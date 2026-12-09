@@ -24,14 +24,14 @@ from CompCert's end-to-end proof to equality saturation and stochastic search.
 
 4. **Verasco: A Formally Verified C Static Analyzer** — Jourdan, Laporte, Blazy, Leroy, Pichardie · POPL 2015 · 13pp · [DOI](https://doi.org/10.1145/2676726.2676966) · [PDF](https://xavierleroy.org/publi/verasco-popl2015.pdf). A sound abstract-interpretation analyzer, proved correct in Coq and plugged into CompCert.
 
-5. **Verified Peephole Optimizations for CompCert (Peek)** — Mullen, Zuck, Tatlock, Grossman · PLDI 2016 · 13pp · [DOI](https://doi.org/10.1145/2908080.2908109). A framework for adding *proven* peephole passes to CompCert without reproving the whole compiler.
+5. **Verified Peephole Optimizations for CompCert (Peek)** — Mullen, Zuniga, Tatlock, Grossman · PLDI 2016 · 13pp · [DOI](https://doi.org/10.1145/2908080.2908109). A framework for adding *proven* peephole passes to CompCert without reproving the whole compiler.
 
 ### Checking optimizations, not the whole compiler
 *Trade the whole-compiler proof for cheap checks on every transformation — how these ideas reach LLVM.*
 
 6. **Translation Validation** — Pnueli, Siegel, Singerman · TACAS 1998 · 15pp · [DOI](https://doi.org/10.1007/BFb0054170). The founding idea: instead of proving the compiler, prove that *this* run preserved semantics.
 
-7. **Rhodium: Automatically Proving Correctness of Compiler Optimizations** — Lerner, Millstein, Rice, Chambers · PLDI 2005 · 13pp · [DOI](https://doi.org/10.1145/1065010.1065040). Optimizations written in a DSL whose soundness is checked once, automatically.
+7. **Automated Soundness Proofs for Dataflow Analyses and Transformations via Local Rules (Rhodium)** — Lerner, Millstein, Rice, Chambers · POPL 2005 · 14pp · [DOI](https://doi.org/10.1145/1040305.1040335). Optimizations written in a DSL whose soundness is checked once, automatically.
 
 8. **Finding and Understanding Bugs in C Compilers (Csmith)** — Yang, Chen, Eide, Regehr · PLDI 2011 · 12pp · [DOI](https://doi.org/10.1145/1993498.1993532). Random differential testing that found hundreds of bugs in GCC/LLVM — the empirical case for verifying and validating compilers.
 
