@@ -22,7 +22,7 @@ says why it sits where it does.
 
 1. **One-Level Storage System (Atlas)** — Kilburn, Edwards, Lanigan, Sumner · IRE Trans. Electronic Computers 1962 · 12pp · [DOI](https://doi.org/10.1109/TEC.1962.5219356) · [PDF](https://www.dcs.gla.ac.uk/~wpc/grcs/kilburn.pdf). The origin of virtual memory and demand paging: make core + drum look like one large store to the programmer. Every hierarchy since is this trick repeated.
 
-2. **A Study of Replacement Algorithms for a Virtual-Storage Computer (MIN)** — László Bélády · IBM Systems Journal 1966 · 24pp · [DOI](https://doi.org/10.1147/sj.52.0078). Defines the optimal offline replacement policy (evict the line reused farthest in the future) — the unbeatable bound every real cache policy is measured against.
+2. **A Study of Replacement Algorithms for a Virtual-Storage Computer (MIN)** — László Bélády · IBM Systems Journal 1966 · 24pp · [DOI](https://doi.org/10.1147/sj.52.0078) · [PDF](https://safari.ethz.ch/digitaltechnik/spring2018/lib/exe/fetch.php?media=replacement_algs_vs_computer.pdf). Defines the optimal offline replacement policy (evict the line reused farthest in the future) — the unbeatable bound every real cache policy is measured against.
 
 3. **Evaluation Techniques for Storage Hierarchies** — Mattson, Gecsei, Slutz, Traiger · IBM Systems Journal 1970 · 40pp · [DOI](https://doi.org/10.1147/sj.92.0078). Stack distances and the inclusion property: one pass over a trace yields the miss ratio for *all* cache sizes at once. Still how cache studies are run.
 

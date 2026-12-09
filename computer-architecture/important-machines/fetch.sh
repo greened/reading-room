@@ -15,6 +15,7 @@ dl "https://cray-history.net/wp-content/uploads/2021/07/cray1_PaperbyRussell.pdf
 dl "https://archive.computerhistory.org/resources/text/DEC/pdp-11/dec.pdp-11.a_new_architecture_for_mini-computers-the_dec_pdp-11.1970.102630380.pdf" "A-New-Architecture-for-Minicomputers-The-DEC-PDP.pdf"
 dl "https://tcm.computerhistory.org/ComputerTimeline/Chap42_vax11-780_CS2.pdf" "VAX-11-780-A-Virtual-Address-Extension-to-the-DE.pdf"
 dl "https://courses.grainger.illinois.edu/ece511/fa2005/papers/Radin.1982.ASPLOS.pdf" "The-801-Minicomputer.pdf"
+dl "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1982/Archive/ERL-m-82-10.pdf" "A-VLSI-RISC-Berkeley-RISC-I.pdf"
 dl "http://people.duke.edu/~bcl15/teachdir/ece252_fall11/Hennessy.pdf" "MIPS-A-Microprocessor-Architecture.pdf"
 dl "http://bitsavers.org/pdf/ibm/IBM_Journal_of_Research_and_Development/341/ibmrd3401E.pdf" "IBM-RISC-System-6000-Processor-Architecture.pdf"
 dl "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-146.pdf" "Instruction-Sets-Should-Be-Free-The-Case-for-RIS.pdf"

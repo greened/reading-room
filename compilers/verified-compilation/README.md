@@ -20,24 +20,24 @@ from CompCert's end-to-end proof to equality saturation and stochastic search.
 
 2. **CakeML: A Verified Implementation of ML** — Kumar, Myreen, Norrish, Owens · POPL 2014 · 13pp · [DOI](https://doi.org/10.1145/2535838.2535841) · [PDF](https://cakeml.org/popl14.pdf). End-to-end verified compiler and runtime, with the proof reaching all the way to machine code.
 
-3. **Formalizing the LLVM IR for Verified Program Transformations (Vellvm)** — Zhao, Nagarakatte, Martin, Zdancewic · POPL 2012 · 13pp · [DOI](https://doi.org/10.1145/2103656.2103709). Brings CompCert-style mechanized proof to the LLVM IR that real compilers use.
+3. **Formalizing the LLVM IR for Verified Program Transformations (Vellvm)** — Zhao, Nagarakatte, Martin, Zdancewic · POPL 2012 · 13pp · [DOI](https://doi.org/10.1145/2103656.2103709) · [PDF](https://www.cis.upenn.edu/~stevez/papers/ZNMZ12.pdf). Brings CompCert-style mechanized proof to the LLVM IR that real compilers use.
 
 4. **Verasco: A Formally Verified C Static Analyzer** — Jourdan, Laporte, Blazy, Leroy, Pichardie · POPL 2015 · 13pp · [DOI](https://doi.org/10.1145/2676726.2676966) · [PDF](https://xavierleroy.org/publi/verasco-popl2015.pdf). A sound abstract-interpretation analyzer, proved correct in Coq and plugged into CompCert.
 
-5. **Verified Peephole Optimizations for CompCert (Peek)** — Mullen, Zuniga, Tatlock, Grossman · PLDI 2016 · 13pp · [DOI](https://doi.org/10.1145/2908080.2908109). A framework for adding *proven* peephole passes to CompCert without reproving the whole compiler.
+5. **Verified Peephole Optimizations for CompCert (Peek)** — Mullen, Zuniga, Tatlock, Grossman · PLDI 2016 · 13pp · [DOI](https://doi.org/10.1145/2908080.2908109) · [PDF](https://homes.cs.washington.edu/~ztatlock/pubs/peek-mullen-pldi16.pdf). A framework for adding *proven* peephole passes to CompCert without reproving the whole compiler.
 
 ### Checking optimizations, not the whole compiler
 *Trade the whole-compiler proof for cheap checks on every transformation — how these ideas reach LLVM.*
 
 6. **Translation Validation** — Pnueli, Siegel, Singerman · TACAS 1998 · 15pp · [DOI](https://doi.org/10.1007/BFb0054170). The founding idea: instead of proving the compiler, prove that *this* run preserved semantics.
 
-7. **Automated Soundness Proofs for Dataflow Analyses and Transformations via Local Rules (Rhodium)** — Lerner, Millstein, Rice, Chambers · POPL 2005 · 14pp · [DOI](https://doi.org/10.1145/1040305.1040335). Optimizations written in a DSL whose soundness is checked once, automatically.
+7. **Automated Soundness Proofs for Dataflow Analyses and Transformations via Local Rules (Rhodium)** — Lerner, Millstein, Rice, Chambers · POPL 2005 · 14pp · [DOI](https://doi.org/10.1145/1040305.1040335) · [PDF](https://cseweb.ucsd.edu/~lerner/papers/rhodium-popl2005.pdf). Optimizations written in a DSL whose soundness is checked once, automatically.
 
-8. **Finding and Understanding Bugs in C Compilers (Csmith)** — Yang, Chen, Eide, Regehr · PLDI 2011 · 12pp · [DOI](https://doi.org/10.1145/1993498.1993532). Random differential testing that found hundreds of bugs in GCC/LLVM — the empirical case for verifying and validating compilers.
+8. **Finding and Understanding Bugs in C Compilers (Csmith)** — Yang, Chen, Eide, Regehr · PLDI 2011 · 12pp · [DOI](https://doi.org/10.1145/1993498.1993532) · [PDF](https://www.cs.utah.edu/~regehr/papers/pldi11-preprint.pdf). Random differential testing that found hundreds of bugs in GCC/LLVM — the empirical case for verifying and validating compilers.
 
 9. **Provably Correct Peephole Optimizations with Alive** — Lopes, Menendez, Nagarakatte, Regehr · PLDI 2015 · 11pp · [DOI](https://doi.org/10.1145/2737924.2737965) · [PDF](https://users.cs.utah.edu/~regehr/papers/pldi15.pdf). SMT-based verification of LLVM peephole optimizations, now part of LLVM practice.
 
-10. **Alive2: Bounded Translation Validation for LLVM** — Lopes, Lee, Hur, Liu, Regehr · PLDI 2021 · 15pp · [DOI](https://doi.org/10.1145/3453483.3454030). Validates each optimization *run* against the original — the successor to Alive, and a steady source of real LLVM miscompilation reports.
+10. **Alive2: Bounded Translation Validation for LLVM** — Lopes, Lee, Hur, Liu, Regehr · PLDI 2021 · 15pp · [DOI](https://doi.org/10.1145/3453483.3454030) · [PDF](https://web.ist.utl.pt/nuno.lopes/pubs/alive2-pldi21.pdf). Validates each optimization *run* against the original — the successor to Alive, and a steady source of real LLVM miscompilation reports.
 
 11. **egg: Fast and Extensible Equality Saturation** — Willsey et al. · POPL 2021 · 29pp · [DOI](https://doi.org/10.1145/3434304) · [PDF](https://arxiv.org/pdf/2004.03082). The practical e-graph library that made equality saturation broadly usable.
 

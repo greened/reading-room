@@ -47,7 +47,7 @@ within each, read top to bottom.
 
 9. **Toward a Mathematical Semantics for Computer Languages** — Dana Scott & Christopher Strachey · Oxford PRG-6 1971 · 49pp · [PDF](https://www.cs.ox.ac.uk/files/3228/PRG06.pdf). The founding statement of denotational semantics: programs denote elements of domains, and recursion is a least fixed point.
 
-10. **Continuations: A Mathematical Semantics for Handling Full Jumps** — Christopher Strachey & Christopher Wadsworth · Oxford PRG-11 1974 / HOSC 2000 · 18pp · [DOI](https://doi.org/10.1023/A:1010026413531). The denotational meaning of jumps and control via continuations — the concept that later reappears everywhere from compilers to `call/cc`.
+10. **Continuations: A Mathematical Semantics for Handling Full Jumps** — Christopher Strachey & Christopher Wadsworth · Oxford PRG-11 1974 / HOSC 2000 · 18pp · [DOI](https://doi.org/10.1023/A:1010026413531) · [PDF](https://www.cs.ox.ac.uk/files/3233/PRG11.pdf). The denotational meaning of jumps and control via continuations — the concept that later reappears everywhere from compilers to `call/cc`.
 
 ### The three semantics styles — axiomatic
 *Meaning as what you can prove: assertions and the pre/postcondition method.*
@@ -77,14 +77,14 @@ within each, read top to bottom.
 
 19. **On the Expressive Power of Programming Languages** — Matthias Felleisen · SCP 1991 · 45pp · [DOI](https://doi.org/10.1016/0167-6423(91)90036-W) · [PDF](https://www2.ccs.neu.edu/racket/pubs/scp91-felleisen.pdf). A formal definition of what it means for one language feature to be "more expressive" than another — macro-expressibility, via the same reduction machinery.
 
-20. **A Syntactic Approach to Type Soundness** — Andrew K. Wright & Matthias Felleisen · Information and Computation 1994 · 57pp · [DOI](https://doi.org/10.1006/inco.1994.1093). Progress-and-preservation: the standard, teachable recipe for proving a type system sound, built directly on reduction semantics.
+20. **A Syntactic Approach to Type Soundness** — Andrew K. Wright & Matthias Felleisen · Information and Computation 1994 · 57pp · [DOI](https://doi.org/10.1006/inco.1994.1093) · [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0890540184710935). Progress-and-preservation: the standard, teachable recipe for proving a type system sound, built directly on reduction semantics.
 
 ### Structuring meaning — monads and modular semantics
 *Once meaning is compositional, structure the effects: monads unify state, exceptions, and I/O and let semantics be assembled from parts.*
 
 21. **Notions of Computation and Monads** — Eugenio Moggi · Information and Computation 1991 · 29pp · [DOI](https://doi.org/10.1016/0890-5401(91)90052-4) · [PDF](https://person.dibris.unige.it/moggi-eugenio/ftp/ic91.pdf). The insight that "a computation producing an A" is a monad — one abstraction covering state, exceptions, continuations, and nondeterminism.
 
-22. **The Essence of Functional Programming** — Philip Wadler · POPL 1992 · 14pp · [DOI](https://doi.org/10.1145/143165.143169). Brings Moggi's monads down to earth as a programming technique for structuring interpreters and effects — no category theory required.
+22. **The Essence of Functional Programming** — Philip Wadler · POPL 1992 · 14pp · [DOI](https://doi.org/10.1145/143165.143169) · [PDF](https://ics.uci.edu/~jajones/INF102-S18/readings/09_Wadler-essence.pdf). Brings Moggi's monads down to earth as a programming technique for structuring interpreters and effects — no category theory required.
    - **Monads for Functional Programming** — Philip Wadler · [PDF](https://homepages.inf.ed.ac.uk/wadler/papers/marktoberdorf/baastad.pdf). Wadler's open, tutorial-length treatment of the same material; the best free entry point to monads.
 
 23. **Imperative Functional Programming** — Simon Peyton Jones & Philip Wadler · POPL 1993 · 15pp · [DOI](https://doi.org/10.1145/158511.158524) · [PDF](https://www.cs.tufts.edu/~nr/cs257/archive/simon-peyton-jones/imperative.pdf). Monadic I/O: how a pure language does real side effects without losing referential transparency — the design that shipped in Haskell.

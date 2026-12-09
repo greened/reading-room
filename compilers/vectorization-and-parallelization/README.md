@@ -27,7 +27,7 @@ to work-stealing task runtimes and speculative execution.
 ### From dependences to transformations
 *Dependences say what is legal; a small algebra of loop transforms turns that freedom into faster code.*
 
-3. **Advanced Compiler Optimizations for Supercomputers** — Padua, Wolfe · CACM 1986 · 18pp · [DOI](https://doi.org/10.1145/7902.7904). The catalog — interchange, fusion, distribution, skewing, scalar expansion — and the vocabulary the rest of this list assumes. Read it first for the names.
+3. **Advanced Compiler Optimizations for Supercomputers** — Padua, Wolfe · CACM 1986 · 18pp · [DOI](https://doi.org/10.1145/7902.7904) · [PDF](https://web.archive.org/web/20240425061250id_/http://polaris.cs.uiuc.edu/~padua/cs320/p1184-padua.pdf). The catalog — interchange, fusion, distribution, skewing, scalar expansion — and the vocabulary the rest of this list assumes. Read it first for the names.
 
 4. **A Loop Transformation Theory and an Algorithm to Maximize Parallelism** — Wolf, Lam · IEEE TPDS 1991 · 20pp · [DOI](https://doi.org/10.1109/71.97902) · [PDF](https://suif.stanford.edu/papers/wolf91b.pdf). The unimodular framework: interchange, skewing, and reversal become integer matrices, and legality is a test on the transformed dependence vectors.
 

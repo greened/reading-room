@@ -20,6 +20,7 @@ dl "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/Catapult
 dl "https://arxiv.org/pdf/1704.04760" "In-Datacenter-Performance-Analysis-of-a-Tensor-P.pdf"
 dl "https://www.microsoft.com/en-us/research/uploads/prod/2018/06/ISCA18-Brainwave-CameraReady.pdf" "A-Configurable-Cloud-Scale-DNN-Processor-for-Rea.pdf"
 dl "https://groq.humain.ai/wp-content/uploads/2024/02/2020-Isca.pdf" "Think-Fast-A-Tensor-Streaming-Processor-TSP-for.pdf"
+dl "https://firoozshahian.com/publications/3579371.3589348.pdf" "MTIA-First-Generation-Silicon-Targeting-Meta-s-R.pdf"
 dl "https://gwern.net/doc/ai/scaling/hardware/2020-jouppi.pdf" "A-Domain-Specific-Supercomputer-for-Training-Dee.pdf"
 dl "https://arxiv.org/pdf/2304.01433" "TPU-v4-An-Optically-Reconfigurable-Supercomputer.pdf"
 dl "https://arxiv.org/pdf/1807.04188" "VTA-A-Hardware-Software-Blueprint-for-Flexible-D.pdf"

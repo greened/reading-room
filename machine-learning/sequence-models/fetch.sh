@@ -7,9 +7,11 @@ UA='Mozilla/5.0'
 dl(){ local u="$1" f="$OUT/$2"; if curl -fsSL -A "$UA" -o "$f" "$u" && [ "$(head -c4 "$f")" = "%PDF" ]; then echo "ok   $2"; else echo "FAIL $2"; rm -f "$f"; fi; }
 dl "https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf" "Finding-Structure-in-Time.pdf"
 dl "http://www.werbos.com/Neural/BTT.pdf" "Backpropagation-Through-Time-What-It-Does-and-Ho.pdf"
+dl "http://www.iro.umontreal.ca/~lisa/pointeurs/ieeetrnn94.pdf" "Learning-Long-Term-Dependencies-with-Gradient-De.pdf"
 dl "https://arxiv.org/abs/1211.5063" "On-the-Difficulty-of-Training-Recurrent-Neural-N.pdf"
 dl "https://arxiv.org/pdf/1211.5063" "On-the-Difficulty-of-Training-Recurrent-Neural-N.pdf"
 dl "https://deeplearning.cs.cmu.edu/F23/document/readings/LSTM.pdf" "Long-Short-Term-Memory.pdf"
+dl "https://sferics.idsia.ch/pub/juergen/FgGates-NC.pdf" "Learning-to-Forget-Continual-Prediction-with-LST.pdf"
 dl "https://arxiv.org/abs/1406.1078" "Learning-Phrase-Representations-using-RNN-Encode.pdf"
 dl "https://arxiv.org/pdf/1406.1078" "Learning-Phrase-Representations-using-RNN-Encode.pdf"
 dl "https://arxiv.org/abs/1503.04069" "LSTM-A-Search-Space-Odyssey.pdf"

@@ -7,8 +7,10 @@ UA='Mozilla/5.0'
 dl(){ local u="$1" f="$OUT/$2"; if curl -fsSL -A "$UA" -o "$f" "$u" && [ "$(head -c4 "$f")" = "%PDF" ]; then echo "ok   $2"; else echo "FAIL $2"; rm -f "$f"; fi; }
 dl "https://lamport.azurewebsites.net/pubs/time-clocks.pdf" "Time-Clocks-and-the-Ordering-of-Events-in-a-Dist.pdf"
 dl "https://www.cs.cmu.edu/~crary/819-f09/Hoare78.pdf" "Communicating-Sequential-Processes-CSP.pdf"
+dl "http://www.lfcs.inf.ed.ac.uk/reports/86/ECS-LFCS-86-7/ECS-LFCS-86-7.pdf" "A-Calculus-of-Communicating-Systems-CCS.pdf"
 dl "https://www.cis.upenn.edu/~stevez/cis670/pdfs/pi-calculus.pdf" "A-Calculus-of-Mobile-Processes-Part-I-the-pi-cal.pdf"
 dl "https://www.ijcai.org/Proceedings/73/Papers/027B.pdf" "A-Universal-Modular-ACTOR-Formalism-for-Artifici.pdf"
+dl "https://www.di.fc.ul.pt/~vv/papers/honda.vasconcelos.kubo_language-primitives.pdf" "Language-Primitives-and-Type-Discipline-for-Stru.pdf"
 dl "https://harrymoreno.com/assets/greatPapersInCompSci/5.2_-_Solution_to_a_problem_in_concurrent_process_control-Edsger_W._Dijkstra.pdf" "Solution-of-a-Problem-in-Concurrent-Programming.pdf"
 dl "https://lamport.azurewebsites.net/pubs/bakery.pdf" "A-New-Solution-of-Dijkstra-s-Concurrent-Programm.pdf"
 dl "https://zoo.cs.yale.edu/classes/cs323/doc/Peterson.pdf" "Myths-About-the-Mutual-Exclusion-Problem.pdf"

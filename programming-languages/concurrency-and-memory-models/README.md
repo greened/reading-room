@@ -29,14 +29,14 @@ closes with transactional memory as an alternative discipline.
 
 2. **Communicating Sequential Processes (CSP)** — C. A. R. Hoare · CACM 1978 · 12pp · [DOI](https://doi.org/10.1145/359576.359585) · [PDF](https://www.cs.cmu.edu/~crary/819-f09/Hoare78.pdf). The founding paper of message-passing concurrency: processes that interact only by synchronized communication, with no shared store.
 
-3. **A Calculus of Communicating Systems (CCS)** — Robin Milner · LNCS 92, 1980 · 171pp · [DOI](https://doi.org/10.1007/3-540-10235-3). An algebraic, compositional theory of concurrent processes, with bisimulation as the notion of process equivalence.
+3. **A Calculus of Communicating Systems (CCS)** — Robin Milner · LNCS 92, 1980 · 171pp · [DOI](https://doi.org/10.1007/3-540-10235-3) · [PDF](http://www.lfcs.inf.ed.ac.uk/reports/86/ECS-LFCS-86-7/ECS-LFCS-86-7.pdf). An algebraic, compositional theory of concurrent processes, with bisimulation as the notion of process equivalence.
 
 4. **A Calculus of Mobile Processes, Part I (the pi-calculus)** — Milner, Parrow, Walker · Information and Computation 1992 · 40pp · [DOI](https://doi.org/10.1016/0890-5401(92)90008-4) · [PDF](https://www.cis.upenn.edu/~stevez/cis670/pdfs/pi-calculus.pdf). Extends CCS so channels themselves can be sent as messages — concurrency with a communication topology that changes as the program runs.
 
 5. **A Universal Modular ACTOR Formalism for Artificial Intelligence** — Hewitt, Bishop, Steiger · IJCAI 1973 · 11pp · [PDF](https://www.ijcai.org/Proceedings/73/Papers/027B.pdf). The actor model: independent agents that communicate only by asynchronous messages — the lineage behind Erlang and Akka.
    - **Actors: A Model of Concurrent Computation in Distributed Systems** — Gul Agha · MIT 1986 · 204pp · [PDF](https://web.archive.org/web/2018/https://dspace.mit.edu/bitstream/handle/1721.1/6952/AITR-844.pdf). The dissertation that turned the actor idea into a rigorous operational model.
 
-6. **Language Primitives and Type Discipline for Structured Communication-Based Programming** — Honda, Vasconcelos, Kubo · ESOP 1998 · 17pp · [DOI](https://doi.org/10.1007/BFb0053567). Introduces session types — types that describe a whole protocol on a channel, so the type checker rules out mismatched message exchanges.
+6. **Language Primitives and Type Discipline for Structured Communication-Based Programming** — Honda, Vasconcelos, Kubo · ESOP 1998 · 17pp · [DOI](https://doi.org/10.1007/BFb0053567) · [PDF](https://www.di.fc.ul.pt/~vv/papers/honda.vasconcelos.kubo_language-primitives.pdf). Introduces session types — types that describe a whole protocol on a channel, so the type checker rules out mismatched message exchanges.
 
 ### Mutual exclusion — the first shared-memory problem
 *Before asking what a memory model guarantees, solve the canonical coordination problem with nothing but shared reads and writes.*

@@ -11,6 +11,7 @@ dl "https://www.ardent-tool.com/CPU/docs/AMD/anatomy/misc/articles/smith.pdf" "I
 dl "https://hps.ece.utexas.edu/pub/patt_micro18.pdf" "HPS-a-New-Microarchitecture-Rationale-and-Introd.pdf"
 dl "https://www.eecs.harvard.edu/cs146-246/sohi-ruu.pdf" "Instruction-Issue-Logic-for-High-Performance-Int.pdf"
 dl "https://minds.wisconsin.edu/bitstream/1793/9476/1/file_1.pdf" "The-Microarchitecture-of-Superscalar-Processors.pdf"
+dl "https://www.eecs.umich.edu/courses/eecs470/papers/RegisterRenaming_Sima.pdf" "The-Design-Space-of-Register-Renaming-Techniques.pdf"
 dl "https://web.archive.org/web/2020id_/https://www.hpl.hp.com/techreports/Compaq-DEC/WRL-89-7.pdf" "Available-Instruction-Level-Parallelism-for-Supe.pdf"
 dl "https://web.archive.org/web/20220116144814id_/https://www.hpl.hp.com/techreports/Compaq-DEC/WRL-93-6.pdf" "Limits-of-Instruction-Level-Parallelism.pdf"
 dl "https://people.csail.mit.edu/emer/media/papers/1990s/1998/1998.06.isca.storesets.pdf" "Memory-Dependence-Prediction-Using-Store-Sets.pdf"

@@ -9,7 +9,7 @@
 
 <h1>Compilers · Verified compilation &amp; superoptimization</h1>
 <p class="sub">Two ways to trust generated code: <em>prove</em> the compiler correct once and for all, or <em>search</em> for better code and check each result. The papers below trace both lines, from CompCert's end-to-end proof to equality saturation and stochastic search.</p>
-<p class="tally">16 papers &middot; &asymp; <b>206 pp</b> of primary reading. &nbsp; Legend: <span class="badge b-pdf">PDF</span>open copy (see <span class="file">fetch.sh</span>) &middot; <span class="badge b-web">DOI</span>publisher link only</p>
+<p class="tally">16 papers &middot; &asymp; <b>207 pp</b> of primary reading. &nbsp; Legend: <span class="badge b-pdf">PDF</span>open copy (see <span class="file">fetch.sh</span>) &middot; <span class="badge b-web">DOI</span>publisher link only</p>
 <div class="why"><b>How to read this list.</b> Start with CompCert for the shape of a full correctness proof, then CakeML for a proof that reaches all the way to machine code. The second stage trades whole-compiler proofs for per-instance checking — Alive, equality saturation, and superoptimization — which is how these ideas reach production compilers like LLVM.</div>
 
 <h2>Verified compilers</h2>
@@ -30,7 +30,7 @@
   </li>
   <li>
     <span class="title">Formalizing the LLVM IR for Verified Program Transformations (Vellvm)</span> &mdash; Zhao, Nagarakatte, Martin, Zdancewic
-    <div class="meta"><span class="badge b-web">DOI&middot;13pp</span>POPL 2012 &middot; <a href="https://doi.org/10.1145/2103656.2103709">DOI</a></div>
+    <div class="meta"><span class="badge b-pdf">PDF&middot;13pp</span>POPL 2012 &middot; <a href="https://doi.org/10.1145/2103656.2103709">DOI</a> &middot; <a href="https://www.cis.upenn.edu/~stevez/papers/ZNMZ12.pdf">PDF</a></div>
     <div class="why-here">Brings CompCert-style mechanized proof to the LLVM IR that real compilers use.</div>
   </li>
   <li>
@@ -39,8 +39,8 @@
     <div class="why-here">A sound abstract-interpretation analyzer, proved correct in Coq and plugged into CompCert.</div>
   </li>
   <li>
-    <span class="title">Verified Peephole Optimizations for CompCert (Peek)</span> &mdash; Mullen, Zuck, Tatlock, Grossman
-    <div class="meta"><span class="badge b-web">DOI&middot;13pp</span>PLDI 2016 &middot; <a href="https://doi.org/10.1145/2908080.2908109">DOI</a></div>
+    <span class="title">Verified Peephole Optimizations for CompCert (Peek)</span> &mdash; Mullen, Zuniga, Tatlock, Grossman
+    <div class="meta"><span class="badge b-pdf">PDF&middot;13pp</span>PLDI 2016 &middot; <a href="https://doi.org/10.1145/2908080.2908109">DOI</a> &middot; <a href="https://homes.cs.washington.edu/~ztatlock/pubs/peek-mullen-pldi16.pdf">PDF</a></div>
     <div class="why-here">A framework for adding <em>proven</em> peephole passes to CompCert without reproving the whole compiler.</div>
   </li>
 </ol>
@@ -54,13 +54,13 @@
     <div class="why-here">The founding idea: instead of proving the compiler, prove that <em>this</em> run preserved semantics.</div>
   </li>
   <li>
-    <span class="title">Rhodium: Automatically Proving Correctness of Compiler Optimizations</span> &mdash; Lerner, Millstein, Rice, Chambers
-    <div class="meta"><span class="badge b-web">DOI&middot;13pp</span>PLDI 2005 &middot; <a href="https://doi.org/10.1145/1065010.1065040">DOI</a></div>
+    <span class="title">Automated Soundness Proofs for Dataflow Analyses and Transformations via Local Rules (Rhodium)</span> &mdash; Lerner, Millstein, Rice, Chambers
+    <div class="meta"><span class="badge b-pdf">PDF&middot;14pp</span>POPL 2005 &middot; <a href="https://doi.org/10.1145/1040305.1040335">DOI</a> &middot; <a href="https://cseweb.ucsd.edu/~lerner/papers/rhodium-popl2005.pdf">PDF</a></div>
     <div class="why-here">Optimizations written in a DSL whose soundness is checked once, automatically.</div>
   </li>
   <li>
     <span class="title">Finding and Understanding Bugs in C Compilers (Csmith)</span> &mdash; Yang, Chen, Eide, Regehr
-    <div class="meta"><span class="badge b-web">DOI&middot;12pp</span>PLDI 2011 &middot; <a href="https://doi.org/10.1145/1993498.1993532">DOI</a></div>
+    <div class="meta"><span class="badge b-pdf">PDF&middot;12pp</span>PLDI 2011 &middot; <a href="https://doi.org/10.1145/1993498.1993532">DOI</a> &middot; <a href="https://www.cs.utah.edu/~regehr/papers/pldi11-preprint.pdf">PDF</a></div>
     <div class="why-here">Random differential testing that found hundreds of bugs in GCC/LLVM — the empirical case for verifying and validating compilers.</div>
   </li>
   <li>
@@ -70,7 +70,7 @@
   </li>
   <li>
     <span class="title">Alive2: Bounded Translation Validation for LLVM</span> &mdash; Lopes, Lee, Hur, Liu, Regehr
-    <div class="meta"><span class="badge b-web">DOI&middot;15pp</span>PLDI 2021 &middot; <a href="https://doi.org/10.1145/3453483.3454030">DOI</a></div>
+    <div class="meta"><span class="badge b-pdf">PDF&middot;15pp</span>PLDI 2021 &middot; <a href="https://doi.org/10.1145/3453483.3454030">DOI</a> &middot; <a href="https://web.ist.utl.pt/nuno.lopes/pubs/alive2-pldi21.pdf">PDF</a></div>
     <div class="why-here">Validates each optimization <em>run</em> against the original — the successor to Alive, and a steady source of real LLVM miscompilation reports.</div>
   </li>
   <li>

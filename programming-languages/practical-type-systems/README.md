@@ -69,7 +69,7 @@ where the type system stops.
 ### Linear, ownership & resource types
 *Next, because the other axis of practicality is not richer values but tighter use — types that count how often, and in what state, a value may be touched.*
 
-18. **Typestate: A Programming Language Concept for Enhancing Software Reliability** — Strom, Yemini · IEEE TSE 1986 · 15pp · [DOI](https://doi.org/10.1109/TSE.1986.6312929). The original idea that the operations a variable permits depend on its *state*, not just its type — so reading before initialization or using a resource after it is closed becomes a compile-time error. The ancestor of borrow-checking and protocol types.
+18. **Typestate: A Programming Language Concept for Enhancing Software Reliability** — Strom, Yemini · IEEE TSE 1986 · 15pp · [DOI](https://doi.org/10.1109/TSE.1986.6312929) · [PDF](https://www.cs.cmu.edu/~aldrich/papers/classic/tse12-typestate.pdf). The original idea that the operations a variable permits depend on its *state*, not just its type — so reading before initialization or using a resource after it is closed becomes a compile-time error. The ancestor of borrow-checking and protocol types.
     - **Companion** — [Typestate-Oriented Programming](https://www.cs.cmu.edu/~aldrich/papers/onward2009-state.pdf) — Aldrich, Sunshine, Saini, Sparks · Onward! 2009 · 8pp. Typestate revisited as a first-class language feature two decades on; the clearest modern motivation.
 
 19. **Ownership Types for Flexible Alias Protection** — Clarke, Potter, Noble · OOPSLA 1998 · 17pp · [DOI](https://doi.org/10.1145/286936.286947) · [PDF](https://www.cs.cornell.edu/courses/cs711/2005fa/papers/cpn-oopsla98.pdf). Types that bound where references may escape — the aliasing discipline behind ownership in later languages.
@@ -88,7 +88,7 @@ where the type system stops.
 ### Effect systems in practice
 *Next, because a type can say not only what a value *is* but what a computation *does* — the effects it may perform.*
 
-24. **The Type and Effect Discipline** — Talpin, Jouvelot · Information and Computation 1994 · 52pp · [DOI](https://doi.org/10.1006/inco.1994.1046). The framework that reconstructs both a principal type *and* a minimal effect for implicitly typed programs.
+24. **The Type and Effect Discipline** — Talpin, Jouvelot · Information and Computation 1994 · 52pp · [DOI](https://doi.org/10.1006/inco.1994.1046) · [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0890540184710467). The framework that reconstructs both a principal type *and* a minimal effect for implicitly typed programs.
 
 25. **Handlers of Algebraic Effects** — Plotkin, Pretnar · ESOP 2009 · 15pp · [DOI](https://doi.org/10.1007/978-3-642-00590-9_7) · [PDF](https://homepages.inf.ed.ac.uk/gdp/publications/Effect_Handlers.pdf). Effect *handlers* — the exception-handler generalization that turned effect systems into a programming construct.
     - **Companion** — [An Introduction to Algebraic Effects and Handlers](https://www.eff-lang.org/handlers-tutorial.pdf) — Pretnar. A gentle, example-driven tutorial in the Eff language.

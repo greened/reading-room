@@ -41,7 +41,7 @@ melting the clock — and ends in three shipped cores that assemble every idea.
 
 6. **The Microarchitecture of Superscalar Processors** — James E. Smith, Gurindar S. Sohi · Proceedings of the IEEE 1995 · 16pp · [DOI](https://doi.org/10.1109/5.476078) · [PDF](https://minds.wisconsin.edu/bitstream/1793/9476/1/file_1.pdf). The canonical survey that fixed the field's vocabulary (fetch, dispatch, issue, complete, retire); read this to organize everything else.
 
-7. **The Design Space of Register Renaming Techniques** — Dezső Sima · IEEE Micro 2000 · 14pp · [DOI](https://doi.org/10.1109/40.877952). Systematizes renaming into scope, rename-buffer layout, mapping method, and rename rate — the taxonomy behind RATs, physical register files, and merged register files.
+7. **The Design Space of Register Renaming Techniques** — Dezső Sima · IEEE Micro 2000 · 14pp · [DOI](https://doi.org/10.1109/40.877952) · [PDF](https://www.eecs.umich.edu/courses/eecs470/papers/RegisterRenaming_Sima.pdf). Systematizes renaming into scope, rename-buffer layout, mapping method, and rename rate — the taxonomy behind RATs, physical register files, and merged register files.
 
 ### How much parallelism is really there?
 *Before building ever-wider machines, know the ceiling; these two limit studies set the terms of the debate for a decade.*

@@ -41,7 +41,7 @@ tensor compilers that dominate machine learning.
 
 6. **AutoFDO: Automatic Feedback-Directed Optimization for Warehouse-Scale Applications** — Dehao Chen, David Xinliang Li, Tipp Moseley · CGO 2016 · 12pp · [DOI](https://doi.org/10.1145/2854038.2854044) · [PDF](https://research.google.com/pubs/archive/45290.pdf). Feeds cheap hardware-sampled profiles back into the compiler, making profile-guided optimization deployable across a fleet.
 
-7. **Optimizing Function Placement for Large-Scale Data-Center Applications (hfsort)** — Guilherme Ottoni, Bertrand Maher · CGO 2017 · 12pp · [DOI](https://doi.org/10.1109/CGO.2017.7863743). Uses call-graph profiles to lay functions out for instruction-cache locality — a profile-guided pass whose payoff is all in the binary's layout.
+7. **Optimizing Function Placement for Large-Scale Data-Center Applications (hfsort)** — Guilherme Ottoni, Bertrand Maher · CGO 2017 · 12pp · [DOI](https://doi.org/10.1109/CGO.2017.7863743) · [PDF](https://research.facebook.com/file/239900718045884/cgo2017-hfsort-final1.pdf). Uses call-graph profiles to lay functions out for instruction-cache locality — a profile-guided pass whose payoff is all in the binary's layout.
 
 8. **BOLT: A Practical Binary Optimizer for Data Centers and Beyond** — Panchenko, Auler, Nell, Ottoni · CGO 2019 · 12pp · [DOI](https://doi.org/10.1109/CGO.2019.8661201) · [PDF](https://arxiv.org/pdf/1807.06735). The endpoint of this line: optimize the *linked binary* from a profile, after the compiler is done. State-of-the-art post-link optimization.
 
@@ -50,7 +50,7 @@ tensor compilers that dominate machine learning.
 
 9. **The Java HotSpot Server Compiler** — Michael Paleczny, Christopher Vick, Cliff Click · USENIX JVM 2001 · 13pp · [PDF](https://www.usenix.org/legacy/events/jvm01/full_papers/paleczny/paleczny.pdf). The canonical adaptive, profile-driven optimizing JIT, built on a sea-of-nodes SSA graph — still the template for production managed runtimes.
 
-10. **Trace-based Just-in-Time Type Specialization for Dynamic Languages (TraceMonkey)** — Gal et al. · PLDI 2009 · 14pp · [DOI](https://doi.org/10.1145/1542476.1542528). Compiles hot *traces* rather than methods, specializing on observed types — the influential trace-JIT design for dynamic languages.
+10. **Trace-based Just-in-Time Type Specialization for Dynamic Languages (TraceMonkey)** — Gal et al. · PLDI 2009 · 14pp · [DOI](https://doi.org/10.1145/1542476.1542528) · [PDF](https://www.cs.williams.edu/~freund/cs434/gal-trace.pdf). Compiles hot *traces* rather than methods, specializing on observed types — the influential trace-JIT design for dynamic languages.
 
 11. **One VM to Rule Them All** — Würthinger et al. · Onward! 2013 · 18pp · [DOI](https://doi.org/10.1145/2509578.2509581) · [PDF](https://lafo.ssw.uni-linz.ac.at/pub/papers/2013_Onward_OneVMToRuleThemAll.pdf). The Truffle/Graal thesis: write a plain AST interpreter and let partial evaluation turn it into an optimizing compiler. One runtime, many languages.
 
@@ -65,9 +65,9 @@ tensor compilers that dominate machine learning.
 
 15. **A Practical Automatic Polyhedral Parallelizer and Locality Optimizer (Pluto)** — Bondhugula, Hartono, Ramanujam, Sadayappan · PLDI 2008 · 13pp · [DOI](https://doi.org/10.1145/1375581.1375595) · [PDF](https://www.ece.lsu.edu/jxr/Publications-pdf/pldi08.pdf). The scheduling half: a cost model that picks tiling and parallelization automatically, making the polyhedral model a practical optimizer.
 
-16. **Polly — Performing Polyhedral Optimizations on a Low-Level Intermediate Representation** — Grosser, Größlinger, Lengauer · Parallel Processing Letters 2012 · 27pp · [DOI](https://doi.org/10.1142/S0129626412500107). Brings the polyhedral model into LLVM IR, so it runs on ordinary programs rather than a special front end — how these ideas reach a production compiler.
+16. **Polly — Performing Polyhedral Optimizations on a Low-Level Intermediate Representation** — Grosser, Größlinger, Lengauer · Parallel Processing Letters 2012 · 27pp · [DOI](https://doi.org/10.1142/S0129626412500107) · [PDF](https://www.infosun.fim.uni-passau.de/publications/docs/GGL2012ppl.pdf). Brings the polyhedral model into LLVM IR, so it runs on ordinary programs rather than a special front end — how these ideas reach a production compiler.
 
-17. **Polyhedral Parallel Code Generation for CUDA (PPCG)** — Verdoolaege, Juega, Cohen, Gómez, Tenllado, Catthoor · ACM TACO 2013 · 23pp · [DOI](https://doi.org/10.1145/2400682.2400713). Extends the model to generate GPU code with explicit memory hierarchies — the bridge from CPU loop nests to accelerators.
+17. **Polyhedral Parallel Code Generation for CUDA (PPCG)** — Verdoolaege, Juega, Cohen, Gómez, Tenllado, Catthoor · ACM TACO 2013 · 23pp · [DOI](https://doi.org/10.1145/2400682.2400713) · [PDF](https://dl.acm.org/doi/pdf/10.1145/2400682.2400713). Extends the model to generate GPU code with explicit memory hierarchies — the bridge from CPU loop nests to accelerators.
 
 ### DSL and tensor compilers
 *Domain-specific IRs plus schedule search — the infrastructure behind today's image-processing and machine-learning stacks.*

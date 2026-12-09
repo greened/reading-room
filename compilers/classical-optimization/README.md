@@ -36,21 +36,21 @@ earlier ones.
 4. **Efficiently Computing Static Single Assignment Form and the Control Dependence Graph** — Ron Cytron, Jeanne Ferrante, Barry Rosen, Mark Wegman, Kenneth Zadeck · ACM TOPLAS 1991 · 40pp · [DOI](https://doi.org/10.1145/115372.115320) · [PDF](https://www.cs.utexas.edu/~pingali/CS380C/2010/papers/ssaCytron.pdf). The dominance-frontier algorithm that made SSA construction practical — the representation nearly every optimization below is now written against.
    - **SSA-based Compiler Design** — [PDF](https://pfalcon.github.io/ssabook/latest/book-full.pdf). The community "SSA book" (Rastello, ed.): a free, book-length treatment of building on and optimizing in SSA form.
 
-5. **Automatic Construction of Sparse Data Flow Evaluation Graphs** — Jong-Deok Choi, Ron Cytron, Jeanne Ferrante · POPL 1991 · 12pp · [DOI](https://doi.org/10.1145/99583.99594). Generalizes SSA's sparseness to any monotone dataflow problem — skip the nodes that only pass facts through, so the analyses above run on a graph the size of the interesting events, not the program.
+5. **Automatic Construction of Sparse Data Flow Evaluation Graphs** — Jong-Deok Choi, Ron Cytron, Jeanne Ferrante · POPL 1991 · 12pp · [DOI](https://doi.org/10.1145/99583.99594) · [PDF](https://www.cs.wustl.edu/~cytron/cse531/Resources/Papers/sprsdf.pdf). Generalizes SSA's sparseness to any monotone dataflow problem — skip the nodes that only pass facts through, so the analyses above run on a graph the size of the interesting events, not the program.
 
 ### Constant propagation and folding
 *The simplest value optimization, and the one that shows why analysis and rewriting belong together — then how to fuse it with its neighbours and stretch it from constants to ranges.*
 
 6. **Constant Propagation with Conditional Branches (SCCP)** — Mark Wegman, Kenneth Zadeck · ACM TOPLAS 1991 · 30pp · [DOI](https://doi.org/10.1145/103135.103136) · [PDF](https://www.cs.utexas.edu/~pingali/CS380C/2010/papers/p291-wegman.pdf). Sparse conditional constant propagation: fold constants and prune unreachable branches in one pass, each enabling the other. Still the algorithm in production compilers.
 
-7. **Combining Analyses, Combining Optimizations** — Cliff Click, Keith Cooper · ACM TOPLAS 1995 · 16pp · [DOI](https://doi.org/10.1145/201059.201061). Runs conditional constant propagation, global value numbering, and unreachable-code elimination as one combined analysis that beats any sequential ordering of them — the intuition behind HotSpot's server compiler.
+7. **Combining Analyses, Combining Optimizations** — Cliff Click, Keith Cooper · ACM TOPLAS 1995 · 16pp · [DOI](https://doi.org/10.1145/201059.201061) · [PDF](https://dl.acm.org/doi/pdf/10.1145/201059.201061). Runs conditional constant propagation, global value numbering, and unreachable-code elimination as one combined analysis that beats any sequential ordering of them — the intuition behind HotSpot's server compiler.
 
 8. **Accurate Static Branch Prediction by Value Range Propagation** — Jason Patterson · PLDI 1995 · 12pp · [DOI](https://doi.org/10.1145/207110.207117) · [PDF](https://www.lighterra.com/papers/valuerangeprop/Patterson1995-ValueRangeProp.pdf). Generalizes constant propagation from single values to *ranges*, propagated with edge weights — the ancestor of the range/known-bits analyses in every modern compiler.
 
 ### Value numbering and redundant computation
 *"Are these two computations the same value?" — from congruence over the value graph to a practical algorithm.*
 
-9. **Detecting Equality of Variables in Programs** — Bowen Alpern, Mark Wegman, Kenneth Zadeck · POPL 1988 · 11pp · [DOI](https://doi.org/10.1145/73560.73561). Congruence partitioning over the SSA value graph — the formal basis of global value numbering.
+9. **Detecting Equality of Variables in Programs** — Bowen Alpern, Mark Wegman, Kenneth Zadeck · POPL 1988 · 11pp · [DOI](https://doi.org/10.1145/73560.73561) · [PDF](http://rsim.cs.illinois.edu/arch/qual_papers/compilers/alpern88.pdf). Congruence partitioning over the SSA value graph — the formal basis of global value numbering.
 
 10. **Global Value Numbers and Redundant Computations** — Barry Rosen, Mark Wegman, Kenneth Zadeck · POPL 1988 · 16pp · [DOI](https://doi.org/10.1145/73560.73562). GVN detecting equivalent expressions and the second-order redundancy that simpler CSE misses.
 
@@ -60,11 +60,11 @@ earlier ones.
 ### Partial redundancy elimination and code motion
 *Availability, not congruence: don't recompute what a path already computed — and move computations to where they pay off.*
 
-12. **Global Optimization by Suppression of Partial Redundancies (PRE)** — Étienne Morel, Claude Renvoise · CACM 1979 · 8pp · [DOI](https://doi.org/10.1145/359060.359069). The seminal PRE, unifying CSE and loop-invariant code motion through a bidirectional dataflow formulation.
+12. **Global Optimization by Suppression of Partial Redundancies (PRE)** — Étienne Morel, Claude Renvoise · CACM 1979 · 8pp · [DOI](https://doi.org/10.1145/359060.359069) · [PDF](https://pages.cs.wisc.edu/~fischer/cs701/partial_redundancy.pdf). The seminal PRE, unifying CSE and loop-invariant code motion through a bidirectional dataflow formulation.
 
 13. **Lazy Code Motion** — Jens Knoop, Oliver Rüthing, Bernhard Steffen · PLDI 1992 · 11pp · [DOI](https://doi.org/10.1145/143095.143136) · [PDF](http://rsim.cs.uiuc.edu/arch/qual_papers/compilers/knoop92.pdf). Recasts PRE as clean unidirectional analyses with computationally- and lifetime-optimal placement — the version compilers actually implement.
 
-14. **Effective Partial Redundancy Elimination** — Preston Briggs, Keith Cooper · PLDI 1994 · 12pp · [DOI](https://doi.org/10.1145/178243.178257). Global reassociation and value numbering *before* PRE reshape expressions so more redundancies become visible — the preprocessing that makes lazy code motion pay off in practice.
+14. **Effective Partial Redundancy Elimination** — Preston Briggs, Keith Cooper · PLDI 1994 · 12pp · [DOI](https://doi.org/10.1145/178243.178257) · [PDF](https://web.archive.org/web/20100615051335id_/http://llvm.cs.uiuc.edu/~vadve/CS526/public_html/Papers/effectivepre.pldi94.pdf). Global reassociation and value numbering *before* PRE reshape expressions so more redundancies become visible — the preprocessing that makes lazy code motion pay off in practice.
 
 15. **Global Code Motion / Global Value Numbering** — Cliff Click · PLDI 1995 · 12pp · [DOI](https://doi.org/10.1145/207110.207154). Separates *what value to compute* from *where to schedule it*; the SSA-era standard for hoisting and sinking.
 
@@ -82,12 +82,12 @@ earlier ones.
 ### Dead-code elimination
 *The mirror image of PRE: remove — or sink — computations whose results a path never uses.*
 
-20. **Partial Dead Code Elimination** — Jens Knoop, Oliver Rüthing, Bernhard Steffen · PLDI 1994 · 12pp · [DOI](https://doi.org/10.1145/178243.178256). Sinks assignments that are dead on some paths but live on others — the code-motion dual of PRE.
+20. **Partial Dead Code Elimination** — Jens Knoop, Oliver Rüthing, Bernhard Steffen · PLDI 1994 · 12pp · [DOI](https://doi.org/10.1145/178243.178256) · [PDF](https://web.eecs.umich.edu/~mahlke/courses/583f19/lectures/Nov20/Nov20_slot3_paper.pdf). Sinks assignments that are dead on some paths but live on others — the code-motion dual of PRE.
 
 ### Interprocedural: inlining and calls
 *Cross the procedure boundary — first by substitution, then by making the call itself disappear.*
 
-21. **An Analysis of Inline Substitution for a Structured Programming Language** — Robert Scheifler · CACM 1977 · 8pp · [DOI](https://doi.org/10.1145/359810.359830). Frames inlining as a cost-constrained optimization rather than a heuristic hack — the enabler for most interprocedural work.
+21. **An Analysis of Inline Substitution for a Structured Programming Language** — Robert Scheifler · CACM 1977 · 8pp · [DOI](https://doi.org/10.1145/359810.359830) · [PDF](https://csg.csail.mit.edu/pubs/memos/Memo-139/Memo-139-1.pdf). Frames inlining as a cost-constrained optimization rather than a heuristic hack — the enabler for most interprocedural work.
 
 22. **Debunking the "Expensive Procedure Call" Myth** — Guy Steele · MIT AI Memo 443, 1977 · 23pp · [PDF](https://dspace.mit.edu/bitstream/handle/1721.1/5753/AIM-443.pdf). Proper tail calls make a call as cheap as a GOTO — the origin of tail-call optimization, argued in the "LAMBDA: The Ultimate GOTO" style.
 
@@ -96,7 +96,7 @@ earlier ones.
 
 23. **Partial Evaluation of Computation Process—An Approach to a Compiler-Compiler** — Yoshihiko Futamura · Higher-Order and Symbolic Computation 1999 (orig. 1971) · 11pp · [DOI](https://doi.org/10.1023/A:1010095604496). The Futamura projections: specialize an interpreter to a program and you get a compiled program; specialize the specializer and you get a compiler.
 
-24. **Tutorial Notes on Partial Evaluation** — Charles Consel, Olivier Danvy · POPL 1993 · 9pp · [DOI](https://doi.org/10.1145/158511.158707). The clearest short entry point: binding-time analysis, the online/offline distinction, and how specialization mechanizes the folding and propagation seen earlier in this list.
+24. **Tutorial Notes on Partial Evaluation** — Charles Consel, Olivier Danvy · POPL 1993 · 9pp · [DOI](https://doi.org/10.1145/158511.158707) · [PDF](https://dl.acm.org/doi/pdf/10.1145/158511.158707). The clearest short entry point: binding-time analysis, the online/offline distinction, and how specialization mechanizes the folding and propagation seen earlier in this list.
 
 25. **Partial Evaluation and Automatic Program Generation** — Neil Jones, Carsten Gomard, Peter Sestoft · Prentice Hall 1993 · 415pp · [book](https://www.itu.dk/people/sestoft/pebook/). The definitive treatment of specialization, binding-time analysis, and the Futamura projections; full text free online.
 

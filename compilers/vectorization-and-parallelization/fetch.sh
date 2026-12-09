@@ -7,6 +7,7 @@ UA='Mozilla/5.0'
 dl(){ local u="$1" f="$OUT/$2"; if curl -fsSL -A "$UA" -o "$f" "$u" && [ "$(head -c4 "$f")" = "%PDF" ]; then echo "ok   $2"; else echo "FAIL $2"; rm -f "$f"; fi; }
 dl "https://people.cs.rutgers.edu/~uli/cs516/spring2020/readings/PracticalDependenceTesting-PLDI1991.pdf" "Practical-Dependence-Testing.pdf"
 dl "http://www.cs.umd.edu/~pugh/papers/omega.pdf" "The-Omega-Test-a-Fast-and-Practical-Integer-Prog.pdf"
+dl "https://web.archive.org/web/20240425061250id_/http://polaris.cs.uiuc.edu/~padua/cs320/p1184-padua.pdf" "Advanced-Compiler-Optimizations-for-Supercompute.pdf"
 dl "https://suif.stanford.edu/papers/wolf91b.pdf" "A-Loop-Transformation-Theory-and-an-Algorithm-to.pdf"
 dl "https://suif.stanford.edu/papers/wolf91a.pdf" "A-Data-Locality-Optimizing-Algorithm.pdf"
 dl "https://www.cs.utexas.edu/~mckinley/papers/asplos-1994.pdf" "Compiler-Optimizations-for-Improving-Data-Locali.pdf"

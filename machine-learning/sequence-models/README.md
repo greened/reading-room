@@ -26,7 +26,7 @@ challenging recurrence on its own ground.
 
 2. **Backpropagation Through Time: What It Does and How to Do It** — Paul Werbos · Proceedings of the IEEE 1990 · 11pp · [DOI](https://doi.org/10.1109/5.58337) · [PDF](http://www.werbos.com/Neural/BTT.pdf). Unroll a recurrent net across time and it becomes a deep feed-forward net you can train by ordinary backprop. The algorithm every RNN is still trained with.
 
-3. **Learning Long-Term Dependencies with Gradient Descent Is Difficult** — Bengio, Simard, Frasconi · IEEE Transactions on Neural Networks 1994 · 10pp · [DOI](https://doi.org/10.1109/72.279181). The bad news, proved: gradients through many time steps vanish or explode, so plain RNNs cannot learn long-range dependencies. The problem statement for the next thirty years.
+3. **Learning Long-Term Dependencies with Gradient Descent Is Difficult** — Bengio, Simard, Frasconi · IEEE Transactions on Neural Networks 1994 · 10pp · [DOI](https://doi.org/10.1109/72.279181) · [PDF](http://www.iro.umontreal.ca/~lisa/pointeurs/ieeetrnn94.pdf). The bad news, proved: gradients through many time steps vanish or explode, so plain RNNs cannot learn long-range dependencies. The problem statement for the next thirty years.
 
 4. **On the Difficulty of Training Recurrent Neural Networks** — Pascanu, Mikolov, Bengio · ICML 2013 · 12pp · [arXiv](https://arxiv.org/abs/1211.5063) · [PDF](https://arxiv.org/pdf/1211.5063). Revisits Bengio's result with a geometric picture and two practical fixes still used everywhere: gradient clipping for explosion, and a regularizer for vanishing.
 
@@ -36,7 +36,7 @@ challenging recurrence on its own ground.
 5. **Long Short-Term Memory** — Hochreiter, Schmidhuber · Neural Computation 1997 · 46pp · [DOI](https://doi.org/10.1162/neco.1997.9.8.1735) · [PDF](https://deeplearning.cs.cmu.edu/F23/document/readings/LSTM.pdf). The gated recurrent cell whose constant error carousel carries gradients across long gaps. It dominated sequence modeling for two decades.
    - **Companion** — [Understanding LSTM Networks](https://colah.github.io/posts/2015-08-Understanding-LSTMs/), Christopher Olah. The canonical walkthrough of the cell diagram — read it beside the paper.
 
-6. **Learning to Forget: Continual Prediction with LSTM** — Gers, Schmidhuber, Cummins · Neural Computation 2000 · 21pp · [DOI](https://doi.org/10.1162/089976600300015015). Adds the forget gate that lets a cell reset itself — the piece missing from the 1997 design and the form of LSTM everyone actually uses.
+6. **Learning to Forget: Continual Prediction with LSTM** — Gers, Schmidhuber, Cummins · Neural Computation 2000 · 21pp · [DOI](https://doi.org/10.1162/089976600300015015) · [PDF](https://sferics.idsia.ch/pub/juergen/FgGates-NC.pdf). Adds the forget gate that lets a cell reset itself — the piece missing from the 1997 design and the form of LSTM everyone actually uses.
 
 7. **Learning Phrase Representations using RNN Encoder-Decoder (GRU)** — Cho, van Merriënboer, Bahdanau, Bengio et al. · EMNLP 2014 · 15pp · [arXiv](https://arxiv.org/abs/1406.1078) · [PDF](https://arxiv.org/pdf/1406.1078). Introduces the GRU — a gated cell with fewer parameters than LSTM — and the encoder-decoder framing this list returns to in the transduction section.
 

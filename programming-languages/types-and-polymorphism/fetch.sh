@@ -5,6 +5,7 @@ cd "$(dirname "$0")"
 OUT=pdfs; mkdir -p "$OUT"
 UA='Mozilla/5.0'
 dl(){ local u="$1" f="$OUT/$2"; if curl -fsSL -A "$UA" -o "$f" "$u" && [ "$(head -c4 "$f")" = "%PDF" ]; then echo "ok   $2"; else echo "FAIL $2"; rm -f "$f"; fi; }
+dl "https://www.cs.tufts.edu/comp/150FP/archive/roger-hindley/principal-type-scheme.pdf" "The-Principal-Type-Scheme-of-an-Object-in-Combin.pdf"
 dl "https://homepages.inf.ed.ac.uk/wadler/papers/papers-we-love/milner-type-polymorphism.pdf" "A-Theory-of-Type-Polymorphism-in-Programming.pdf"
 dl "https://steshaw.org/hm/milner-damas.pdf" "Principal-Type-Schemes-for-Functional-Programs.pdf"
 dl "http://lucacardelli.name/Papers/BasicTypechecking.pdf" "Basic-Polymorphic-Typechecking.pdf"
@@ -18,8 +19,10 @@ dl "https://people.csail.mit.edu/dnj/teaching/6898/papers/wadler88.pdf" "How-to-
 dl "https://web.cecs.pdx.edu/~mpj/pubs/fpca93.pdf" "A-System-of-Constructor-Classes.pdf"
 dl "https://www.cs.utexas.edu/~wcook/papers/FBound89/CookFBound89.pdf" "F-Bounded-Polymorphism-for-Object-Oriented-Progr.pdf"
 dl "http://lucacardelli.name/Papers/FSub.A4.pdf" "An-Extension-of-System-F-with-Subtyping-F-sub.pdf"
+dl "https://dl.acm.org/doi/pdf/10.1145/143165.143228" "Bounded-Quantification-is-Undecidable.pdf"
 dl "https://www.cs.cmu.edu/~crary/819-f09/Howard80.pdf" "The-Formulae-as-Types-Notion-of-Construction.pdf"
 dl "https://raw.githubusercontent.com/michaelt/martin-lof/master/pdfs/Bibliopolis-Book-retypeset-1984.pdf" "Intuitionistic-Type-Theory.pdf"
+dl "https://inria.hal.science/inria-00076024/document" "The-Calculus-of-Constructions.pdf"
 dl "https://publikationen.bibliothek.kit.edu/44298/776748" "Putting-Type-Annotations-to-Work.pdf"
 dl "https://www.cis.upenn.edu/~bcpierce/papers/lti-toplas.pdf" "Local-Type-Inference.pdf"
 dl "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/putting.pdf" "Practical-Type-Inference-for-Arbitrary-Rank-Type.pdf"

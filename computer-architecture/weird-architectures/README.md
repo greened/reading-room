@@ -42,8 +42,8 @@ the instruction set itself, until the datapath is all that is left to program.
 
 7. **Very Long Instruction Word Architectures and the ELI-512** — Joseph A. Fisher · ISCA 1983 · 11pp · [DOI](https://doi.org/10.1145/800046.801649) · [PDF](https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S09/handouts/papers/p263-fisher.pdf). The founding VLIW paper, and the argument that trace scheduling can fill very wide instructions.
 
-8. **EPIC: Explicitly Parallel Instruction Computing** — Michael Schlansker, B. Ramakrishna Rau · IEEE Computer 2000 · 9pp · [DOI](https://doi.org/10.1109/2.820037). VLIW reborn with predication and speculation as the philosophy behind Itanium — where handing everything to the compiler met its limits.
-   - **Understanding EPIC Architectures and Implementations** — Mark Smotherman · [PDF](https://people.computing.clemson.edu/~mark/464/acmse_epic.pdf). A compact survey that situates EPIC/Itanium against classic VLIW; the open companion to the paywalled paper above.
+8. **EPIC: Explicitly Parallel Instruction Computing** — Michael Schlansker, B. Ramakrishna Rau · IEEE Computer 2000 · 9pp · [DOI](https://doi.org/10.1109/2.820037) · [PDF](https://www.cs.binghamton.edu/~dima/cs522_05/epic.pdf). VLIW reborn with predication and speculation as the philosophy behind Itanium — where handing everything to the compiler met its limits.
+   - **Understanding EPIC Architectures and Implementations** — Mark Smotherman · [PDF](https://people.computing.clemson.edu/~mark/464/acmse_epic.pdf). A compact survey that situates EPIC/Itanium against classic VLIW; a companion to the paper above.
 
 ### Decouple and stream the pipeline
 *Instead of one tightly-coupled pipeline, split the machine into cooperating engines and let operands flow as streams.*
@@ -52,7 +52,7 @@ the instruction set itself, until the datapath is all that is left to program.
 
 10. **The Effectiveness of Decoupling** — Peter L. Bird, Alasdair Rawsthorne, Nigel P. Topham · ICS 1993 · 20pp · [PDF](https://homepages.inf.ed.ac.uk/npt/pubs/ics-93.pdf). The ACRI-1 machine’s *control decoupling*: a third instruction stream runs ahead issuing work to separate access and execute units — extending Smith’s access/execute split to three cooperating processors.
 
-11. **The WM Computer Architecture** — Wm. A. Wulf · SIGARCH CAN 1988 · 15pp · [DOI](https://doi.org/10.1145/44571.44577). Takes decoupling further: operand streams are first-class, and the ISA reads and writes queues rather than registers.
+11. **The WM Computer Architecture** — Wm. A. Wulf · SIGARCH CAN 1988 · 15pp · [DOI](https://doi.org/10.1145/44571.44577) · [PDF](https://dl.acm.org/doi/pdf/10.1145/44571.44577). Takes decoupling further: operand streams are first-class, and the ISA reads and writes queues rather than registers.
 
 12. **MOVE: A Framework for High-Performance Processor Design** — Henk Corporaal, Hans Mulder · Supercomputing 1991 · 10pp · [DOI](https://doi.org/10.1145/125826.126159). Transport-triggered architectures — the program schedules data *movement* over buses, and computation is a side effect of moving operands to a function unit.
 
@@ -67,7 +67,7 @@ the instruction set itself, until the datapath is all that is left to program.
 
 16. **The Tera Computer System** — Robert Alverson, David Callahan, Daniel Cummings, Brian Koblenz, Allan Porterfield, Burton Smith · ICS 1990 · 6pp · [DOI](https://doi.org/10.1145/77726.255132) · [PDF](http://www.ai.mit.edu/projects/aries/course/notes/tera.pdf). Hide memory latency with massive fine-grained multithreading and no data cache — the MTA, the other way to keep a datapath busy.
 
-17. **The Transputer** — Colin Whitby-Strevens · ISCA 1985 · 9pp · [DOI](https://doi.org/10.1145/327070.327269). INMOS's message-passing processor with on-chip serial links and an ISA co-designed with occam/CSP — parallelism as composition of communicating processes.
+17. **The Transputer** — Colin Whitby-Strevens · ISCA 1985 · 9pp · [DOI](https://doi.org/10.1145/327070.327269) · [PDF](https://dl.acm.org/doi/pdf/10.1145/327070.327269). INMOS's message-passing processor with on-chip serial links and an ISA co-designed with occam/CSP — parallelism as composition of communicating processes.
 
 ### The spatial / tiled revival
 *Dataflow and streaming ideas return as tiled, software-exposed chips built to beat the wire-delay wall.*

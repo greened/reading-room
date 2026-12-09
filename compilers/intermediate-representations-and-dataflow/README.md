@@ -25,7 +25,7 @@ throughout.
 
 1. **A Unified Approach to Global Program Optimization** — Gary Kildall · POPL 1973 · 14pp · [DOI](https://doi.org/10.1145/512927.512945) · [PDF](https://calhoun.nps.edu/server/api/core/bitstreams/54e90734-ceb5-4f4f-94f6-83e51cd2da73/content). Founded lattice-theoretic dataflow: the first unified fixed-point framework, of which constant folding, CSE, and liveness are all instances.
 
-2. **Global Data Flow Analysis and Iterative Algorithms** — Kam, Ullman · JACM 1976 · 14pp · [DOI](https://doi.org/10.1145/321921.321938). The iterative (worklist) solver analyzed: when round-robin iteration converges, and how fast, in terms of the graph's loop-connectedness.
+2. **Global Data Flow Analysis and Iterative Algorithms** — Kam, Ullman · JACM 1976 · 14pp · [DOI](https://doi.org/10.1145/321921.321938) · [PDF](http://rsim.cs.uiuc.edu/arch/qual_papers/compilers/kam.pdf). The iterative (worklist) solver analyzed: when round-robin iteration converges, and how fast, in terms of the graph's loop-connectedness.
 
 3. **Abstract Interpretation: A Unified Lattice Model** — Cousot, Cousot · POPL 1977 · 15pp · [DOI](https://doi.org/10.1145/512950.512973) · [PDF](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf). The theory underneath dataflow: analyses are sound abstractions of a concrete semantics, with widening for termination. Explains *why* the lattice framework is correct.
 
@@ -36,14 +36,14 @@ throughout.
 
 5. **A Program Data Flow Analysis Procedure** — Allen, Cocke · CACM 1976 · 11pp · [DOI](https://doi.org/10.1145/360018.360025) · [PDF](https://amturing.acm.org/p137-allen.pdf). Introduced interval analysis — the classic elimination approach that exploits nested loop structure instead of blindly iterating.
 
-6. **Characterizations of Reducible Flow Graphs** — Hecht, Ullman · JACM 1974 · 9pp · [DOI](https://doi.org/10.1145/321832.321835). The equivalent definitions of reducibility (the T1/T2 transformations, dominator back edges) that tell you when the fast methods apply.
+6. **Characterizations of Reducible Flow Graphs** — Hecht, Ullman · JACM 1974 · 9pp · [DOI](https://doi.org/10.1145/321832.321835) · [PDF](https://dl.acm.org/doi/pdf/10.1145/321832.321835). The equivalent definitions of reducibility (the T1/T2 transformations, dominator back edges) that tell you when the fast methods apply.
 
 7. **Structural Analysis: A New Approach to Flow Analysis** — Micha Sharir · Computer Languages 1980 · 13pp · [DOI](https://doi.org/10.1016/0096-0551(80)90007-7). Syntax-directed elimination that recovers high-level control constructs (if/while/…) from the CFG — the ancestor of region-based analysis and Muchnick's control-tree methods.
 
 ### Dominance
 *SSA construction, loop detection, and structural analysis all rest on dominance; here is how to compute it — first optimally, then simply.*
 
-8. **A Fast Algorithm for Finding Dominators in a Flowgraph** — Lengauer, Tarjan · ACM TOPLAS 1979 · 21pp · [DOI](https://doi.org/10.1145/357062.357071). The near-linear dominator algorithm; the theoretical reference every later method is measured against.
+8. **A Fast Algorithm for Finding Dominators in a Flowgraph** — Lengauer, Tarjan · ACM TOPLAS 1979 · 21pp · [DOI](https://doi.org/10.1145/357062.357071) · [PDF](https://www.cs.princeton.edu/courses/archive/spr03/cs423/download/dominators.pdf). The near-linear dominator algorithm; the theoretical reference every later method is measured against.
 
 9. **A Simple, Fast Dominance Algorithm** — Cooper, Harvey, Kennedy · Rice CS Tech Report 2001 · 15pp · [PDF](https://c9x.me/compile/bib/quickdom.pdf). An iterative dominance algorithm that is asymptotically worse but faster in practice and trivial to implement — what most production compilers actually use.
 
@@ -54,7 +54,7 @@ throughout.
 
 11. **Efficiently Computing SSA Form and the Control Dependence Graph** — Cytron, Ferrante, Rosen, Wegman, Zadeck · ACM TOPLAS 1991 · 40pp · [DOI](https://doi.org/10.1145/115372.115320) · [PDF](https://web.eecs.umich.edu/~mahlke/courses/583f23/reading/cytron_toplas_91.pdf). The dominance-frontier construction that made SSA cheap to build; the paper that made SSA the standard IR.
 
-12. **Automatic Construction of Sparse Data Flow Evaluation Graphs** — Choi, Cytron, Ferrante · POPL 1991 · 12pp · [DOI](https://doi.org/10.1145/99583.99594). Generalizes the SSA idea to any dataflow problem: build a sparse graph so facts flow only where they can change, not through every program point.
+12. **Automatic Construction of Sparse Data Flow Evaluation Graphs** — Choi, Cytron, Ferrante · POPL 1991 · 12pp · [DOI](https://doi.org/10.1145/99583.99594) · [PDF](https://www.cs.wustl.edu/~cytron/cse531/Resources/Papers/sprsdf.pdf). Generalizes the SSA idea to any dataflow problem: build a sparse graph so facts flow only where they can change, not through every program point.
 
 13. **Simple and Efficient Construction of Static Single Assignment Form** — Braun, Buchwald, Hack, Leißa, Mallon, Zwinkau · CC 2013 · 20pp · [DOI](https://doi.org/10.1007/978-3-642-37051-9_6) · [PDF](https://c9x.me/compile/bib/braun13cc.pdf). On-the-fly SSA construction straight from an AST without a separate dominance pass — the method many modern compilers (and JITs) now use.
 
@@ -70,12 +70,12 @@ throughout.
 
 16. **Translating Out of Static Single Assignment Form** — Sreedhar, Ju, Gillies, Santhanam · SAS 1999 · 17pp · [DOI](https://doi.org/10.1007/3-540-48294-6_13). The canonical destruction algorithm: handle the "lost copy" and "swap" problems by reasoning about interference among φ-related names.
 
-17. **Revisiting Out-of-SSA Translation for Correctness, Code Quality and Efficiency** — Boissinot, Darte, Rastello, Dupont de Dinechin, Guillon · CGO 2009 · 12pp · [DOI](https://doi.org/10.1109/CGO.2009.19). Corrects subtle bugs in earlier methods and gives a fast, coalescing-aware destruction pass — the version to implement.
+17. **Revisiting Out-of-SSA Translation for Correctness, Code Quality and Efficiency** — Boissinot, Darte, Rastello, Dupont de Dinechin, Guillon · CGO 2009 · 12pp · [DOI](https://doi.org/10.1109/CGO.2009.19) · [TR](https://inria.hal.science/inria-00349925v3/document). Corrects subtle bugs in earlier methods and gives a fast, coalescing-aware destruction pass — the version to implement.
 
 ### Dependence graphs & graph IRs
 *From linear IR to graphs that make dependences explicit — the basis for slicing, vectorization, and the graph IRs inside modern JITs.*
 
-18. **Program Slicing** — Mark Weiser · IEEE TSE 1984 · 6pp · [DOI](https://doi.org/10.1109/TSE.1984.5010248). The motivating use of dependence: extract the sub-program affecting a given value. Slicing is why we want dependences reified in the IR.
+18. **Program Slicing** — Mark Weiser · IEEE TSE 1984 · 6pp · [DOI](https://doi.org/10.1109/TSE.1984.5010248) · [PDF](https://www.cs.kent.edu/~jmaletic/cs63901/readings/Weiser84.pdf). The motivating use of dependence: extract the sub-program affecting a given value. Slicing is why we want dependences reified in the IR.
 
 19. **The Program Dependence Graph and Its Use in Optimization** — Ferrante, Ottenstein, Warren · ACM TOPLAS 1987 · 31pp · [DOI](https://doi.org/10.1145/24039.24041) · [PDF](https://web.eecs.umich.edu/~mahlke/courses/583f23/reading/ferrante_toplas_87.pdf). Made data *and* control dependences explicit in one graph — the foundation for slicing, vectorization, and every later graph IR.
 
@@ -85,9 +85,9 @@ throughout.
 ### Gated SSA & value-dependence IRs
 *Make control a first-class value so data and control live in one graph — enabling demand-driven and functional-style optimization.*
 
-21. **The Program Dependence Web** — Ballance, Maccabe, Ottenstein · PLDI 1990 · 15pp · [DOI](https://doi.org/10.1145/93542.93578). Gated SSA (γ/μ/η functions that *select* rather than merge) plus a combined control/data/demand-driven IR — the first executable dependence graph.
+21. **The Program Dependence Web** — Ballance, Maccabe, Ottenstein · PLDI 1990 · 15pp · [DOI](https://doi.org/10.1145/93542.93578) · [PDF](https://dl.acm.org/doi/pdf/10.1145/93542.93578). Gated SSA (γ/μ/η functions that *select* rather than merge) plus a combined control/data/demand-driven IR — the first executable dependence graph.
 
-22. **Combined Code Motion and Register Allocation using the Value State Dependence Graph** — Johnson, Mycroft · CC 2003 · 16pp · [DOI](https://doi.org/10.1007/3-540-36579-6_1). The VSDG: a normalizing IR where equal computations are structurally identical, letting code motion and allocation be solved together — the value-dependence line that dispenses with explicit control flow.
+22. **Combined Code Motion and Register Allocation using the Value State Dependence Graph** — Johnson, Mycroft · CC 2003 · 16pp · [DOI](https://doi.org/10.1007/3-540-36579-6_1) · [PDF](https://www.njohnson.co.uk/research/papers/CC03_regalloc.pdf). The VSDG: a normalizing IR where equal computations are structurally identical, letting code motion and allocation be solved together — the value-dependence line that dispenses with explicit control flow.
     - **Optimizing Compilation with the Value State Dependence Graph** — [thesis, PDF](https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-705.pdf). Alan Lawrence's Cambridge dissertation — the book-length treatment of the VSDG, its semantics, and how to sequentialize it.
 
 ### Modern IR infrastructure & rewriting

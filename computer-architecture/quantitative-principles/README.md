@@ -23,7 +23,7 @@ models architects use to design under those limits.
 
 1. **A Characterization of Processor Performance in the VAX-11/780** — Emer, Clark · ISCA 1984 · 10pp · [DOI](https://doi.org/10.1145/800015.808199) · [PDF](https://emer.org/Family/Joel/Professional/papers/1984-isca-vax.pdf). The measurement study behind the "iron law": execution time is instructions × cycles-per-instruction × cycle time, and you must measure all three.
 
-2. **How Not to Lie with Statistics: The Correct Way to Summarize Benchmark Results** — Fleming, Wallace · CACM 1986 · 4pp · [DOI](https://doi.org/10.1145/5666.5673). Why the arithmetic mean of normalized results misleads and the geometric mean is the honest summary — the statistical basis of SPEC-style reporting.
+2. **How Not to Lie with Statistics: The Correct Way to Summarize Benchmark Results** — Fleming, Wallace · CACM 1986 · 4pp · [DOI](https://doi.org/10.1145/5666.5673) · [PDF](https://cgi.cse.unsw.edu.au/~cs9242/18/papers/Fleming_Wallace_86.pdf). Why the arithmetic mean of normalized results misleads and the geometric mean is the honest summary — the statistical basis of SPEC-style reporting.
 
 3. **SPEC CPU2000: Measuring CPU Performance in the New Millennium** — John Henning · IEEE Computer 2000 · 8pp · [DOI](https://doi.org/10.1109/2.869367) · [PDF](https://open.spec.org/cpu2000/papers/COMPUTER_200007.JLH.pdf). How the industry-standard suite is actually built and reported — the workloads, the reference machine, and the base/peak rules that turn the honest-summary principle into a repeatable methodology.
     - **SPEC CPU benchmarks** — [SPEC](https://www.spec.org/cpu2000/). The living suite and run rules behind the paper.
@@ -57,7 +57,7 @@ models architects use to design under those limits.
 
 13. **The Future of Wires** — Ho, Mai, Horowitz · Proc. IEEE 2001 · 15pp · [DOI](https://doi.org/10.1109/5.920580) · [PDF](https://www.princeton.edu/~rblee/ELE572Papers/Fall04Readings/ComputerArchitecture/ho01FutureofWires.pdf). As transistors shrank, wires did not get faster — global interconnect delay came to dominate, one of the physical reasons designs went multicore and tiled rather than bigger and monolithic.
 
-14. **Coming Challenges in Microarchitecture and Architecture** — Ronen, Mendelson, Lai, Lu, Pollack, Shen · Proc. IEEE 2001 · 16pp · [DOI](https://doi.org/10.1109/5.915377). The source of Pollack's Rule — a core's performance rises only as the square root of its area — the diminishing-returns argument that pushed the field toward multicore.
+14. **Coming Challenges in Microarchitecture and Architecture** — Ronen, Mendelson, Lai, Lu, Pollack, Shen · Proc. IEEE 2001 · 16pp · [DOI](https://doi.org/10.1109/5.915377) · [PDF](https://web.archive.org/web/20170922234736id_/http://cse.yeditepe.edu.tr/~gkucuk/courses/cse533/challenges.pdf). The source of Pollack's Rule — a core's performance rises only as the square root of its area — the diminishing-returns argument that pushed the field toward multicore.
 
 ### The end of Dennard scaling and the power wall
 *When power stopped scaling with density, energy — not transistor count — became the limiter.*

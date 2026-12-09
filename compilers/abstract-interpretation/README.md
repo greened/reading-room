@@ -37,30 +37,30 @@ proving the analyzer itself correct.
 
 4. **Static Determination of Dynamic Properties of Programs** — Patrick Cousot, Radhia Cousot · ISOP 1976 · 25pp · [PDF](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-ISOP-76-Dunod-p106--130-1976.pdf). The paper that predates the 1977 framework and introduces the interval domain — the simplest useful abstraction, and the concrete example the theory generalizes.
 
-5. **Affine Relationships Among Variables of a Program** — Michael Karr · Acta Informatica 1976 · 19pp · [DOI](https://doi.org/10.1007/BF00268497). The first inference of affine *equalities* among variables — the relational idea, before the lattice framework existed to name it.
+5. **Affine Relationships Among Variables of a Program** — Michael Karr · Acta Informatica 1976 · 19pp · [DOI](https://doi.org/10.1007/BF00268497) · [PDF](https://web.archive.org/web/20240419220815id_/https://www.cs.utexas.edu/~tdillig/cs395/karr.pdf). The first inference of affine *equalities* among variables — the relational idea, before the lattice framework existed to name it.
 
 6. **Automatic Discovery of Linear Restraints Among Variables of a Program** — Patrick Cousot, Nicolas Halbwachs · POPL 1978 · 14pp · [DOI](https://doi.org/10.1145/512760.512770) · [PDF](https://www.di.ens.fr/~cousot/publications.www/CousotHalbwachs-POPL-78-ACM-p84--97-1978.pdf). The convex-polyhedra domain: linear *inequalities* among variables, the most precise (and most expensive) classical relational domain.
 
-7. **Scalable Analysis of Linear Systems Using Mathematical Programming** — Sriram Sankaranarayanan, Henny Sipma, Zohar Manna · VMCAI 2005 · 17pp · [DOI](https://doi.org/10.1007/978-3-540-30579-8_2). Template polyhedra: fix the constraint shapes in advance and recover most of polyhedra's precision at a fraction of the cost.
+7. **Scalable Analysis of Linear Systems Using Mathematical Programming** — Sriram Sankaranarayanan, Henny Sipma, Zohar Manna · VMCAI 2005 · 17pp · [DOI](https://doi.org/10.1007/978-3-540-30579-8_2) · [PDF](http://theory.stanford.edu/~srirams/papers/vmcai05.pdf). Template polyhedra: fix the constraint shapes in advance and recover most of polyhedra's precision at a fraction of the cost.
 
-8. **A New Numerical Abstract Domain Based on Difference-Bound Matrices** — Antoine Miné · PADO 2001 · 18pp · [DOI](https://doi.org/10.1007/3-540-44978-7_10). The "zones" domain — constraints of the form x − y ≤ c — a cheap weakly-relational middle ground between intervals and polyhedra.
+8. **A New Numerical Abstract Domain Based on Difference-Bound Matrices** — Antoine Miné · PADO 2001 · 18pp · [DOI](https://doi.org/10.1007/3-540-44978-7_10) · [PDF](https://arxiv.org/pdf/cs/0703073). The "zones" domain — constraints of the form x − y ≤ c — a cheap weakly-relational middle ground between intervals and polyhedra.
 
-9. **The Octagon Abstract Domain** — Antoine Miné · HOSC 2006 · 70pp · [DOI](https://doi.org/10.1007/s10990-006-8609-1). The widely deployed ±x ± y ≤ c domain; the journal version is the definitive reference on weakly-relational domains and their transfer functions.
+9. **The Octagon Abstract Domain** — Antoine Miné · HOSC 2006 · 70pp · [DOI](https://doi.org/10.1007/s10990-006-8609-1) · [PDF](https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf). The widely deployed ±x ± y ≤ c domain; the journal version is the definitive reference on weakly-relational domains and their transfer functions.
    - **APRON numerical abstract domain library** — [library & docs](https://antoinemine.github.io/Apron/doc/). The de-facto library implementing intervals, octagons, and polyhedra behind one API — how these domains reach real analyzers.
 
 ### Making fixpoints converge — widening and iteration
 *Infinite-height domains do not terminate on their own; widening/narrowing and iteration order are what make analysis finish — and stay precise.*
 
-10. **Efficient Chaotic Iteration Strategies with Widenings** — François Bourdoncle · FMPTA 1993 · 14pp · [DOI](https://doi.org/10.1007/BFb0039704). Where to apply widening in the control-flow graph, and in what order to iterate, so that the analysis converges quickly without needless precision loss.
+10. **Efficient Chaotic Iteration Strategies with Widenings** — François Bourdoncle · FMPTA 1993 · 14pp · [DOI](https://doi.org/10.1007/BFb0039704) · [PDF](http://lim.univ-reunion.fr/staff/fred/Enseignement/Verif-M2/AbsInt-Jan-Midtgaard/Bourdoncle-Efficient%20chaotic%20iteration%20strategies%20with%20widenings-fmpa93.pdf). Where to apply widening in the control-flow graph, and in what order to iterate, so that the analysis converges quickly without needless precision loss.
 
-11. **Lookahead Widening** — Denis Gopan, Thomas Reps · CAV 2006 · 15pp · [DOI](https://doi.org/10.1007/11817963_41). A refinement that regains much of the precision naïve widening throws away, by exploring a loop's behavior before extrapolating.
+11. **Lookahead Widening** — Denis Gopan, Thomas Reps · CAV 2006 · 15pp · [DOI](https://doi.org/10.1007/11817963_41) · [PDF](https://link.springer.com/content/pdf/10.1007/11817963_41.pdf). A refinement that regains much of the precision naïve widening throws away, by exploring a loop's behavior before extrapolating.
 
 ### Interprocedural analysis
 *Real programs have procedures; these reduce context-sensitive analysis to efficient graph problems.*
 
 12. **Precise Interprocedural Dataflow Analysis via Graph Reachability (IFDS)** — Thomas Reps, Susan Horwitz, Mooly Sagiv · POPL 1995 · 14pp · [DOI](https://doi.org/10.1145/199448.199462) · [PDF](https://research.cs.wisc.edu/wpis/papers/popl95.pdf). Reduces a large class of context-sensitive interprocedural problems to polynomial-time graph reachability — the workhorse behind many production analyses.
 
-13. **Precise Interprocedural Dataflow Analysis with Applications to Constant Propagation (IDE)** — Mooly Sagiv, Thomas Reps, Susan Horwitz · TCS 1996 · 40pp · [DOI](https://doi.org/10.1016/0304-3975(96)00072-2). Generalizes IFDS from set problems to *environment transformers*, extending the graph-reachability idea to constant propagation and beyond.
+13. **Precise Interprocedural Dataflow Analysis with Applications to Constant Propagation (IDE)** — Mooly Sagiv, Thomas Reps, Susan Horwitz · TCS 1996 · 40pp · [DOI](https://doi.org/10.1016/0304-3975(96)00072-2) · [TR](https://minds.wisc.edu/bitstreams/f91d511c-d234-4c00-849c-d282747f4db5/download). Generalizes IFDS from set problems to *environment transformers*, extending the graph-reachability idea to constant propagation and beyond.
 
 ### Heap and shape analysis
 *Pointers and the heap are where abstraction is hardest; shape analysis abstracts unbounded, dynamically allocated structures soundly.*
@@ -69,21 +69,21 @@ proving the analyzer itself correct.
 
 15. **Parametric Shape Analysis via 3-Valued Logic (TVLA)** — Mooly Sagiv, Thomas Reps, Reinhard Wilhelm · TOPLAS 2002 · 78pp · [DOI](https://doi.org/10.1145/514188.514190) · [PDF](https://research.cs.wisc.edu/wpis/papers/toplas02.pdf). The parametric, instantiable heap-abstraction methodology: choose predicates, get an analysis. A reference to dip into, not read cover to cover.
 
-16. **A Local Shape Analysis Based on Separation Logic** — Dino Distefano, Peter O'Hearn, Hongseok Yang · TACAS 2006 · 16pp · [DOI](https://doi.org/10.1007/11691372_19). Recasts shape analysis in separation logic, whose *local reasoning* is what later made heap analysis scale (and led to Facebook's Infer).
+16. **A Local Shape Analysis Based on Separation Logic** — Dino Distefano, Peter O'Hearn, Hongseok Yang · TACAS 2006 · 16pp · [DOI](https://doi.org/10.1007/11691372_19) · [PDF](https://link.springer.com/content/pdf/10.1007/11691372_19.pdf). Recasts shape analysis in separation logic, whose *local reasoning* is what later made heap analysis scale (and led to Facebook's Infer).
 
 ### Beyond imperative code — functional and logic programs
 *Abstract interpretation is a semantics-level idea, not a C-only trick; here it is applied to other paradigms.*
 
-17. **Higher-Order Abstract Interpretation (and Application to Comportment Analysis Generalizing Strictness, Termination, Projection and PER Analysis)** — Patrick Cousot, Radhia Cousot · ICCL 1994 · 18pp · [DOI](https://doi.org/10.1109/ICCL.1994.288389). Lifts the framework to higher-order functional languages, unifying strictness, termination, and projection analyses as one construction.
+17. **Higher-Order Abstract Interpretation (and Application to Comportment Analysis Generalizing Strictness, Termination, Projection and PER Analysis)** — Patrick Cousot, Radhia Cousot · ICCL 1994 · 18pp · [DOI](https://doi.org/10.1109/ICCL.1994.288389) · [PDF](https://pcousot.github.io/publications/CousotCousot-ICCL-94-IEEE-p95--112-1994.pdf). Lifts the framework to higher-order functional languages, unifying strictness, termination, and projection analyses as one construction.
 
 18. **A Practical Framework for the Abstract Interpretation of Logic Programs** — Maurice Bruynooghe · Journal of Logic Programming 1991 · 34pp · [DOI](https://doi.org/10.1016/0743-1066(91)80001-T). The standard framework for analyzing Prolog-style programs — abstract substitutions and the and/or trees that later powered mode and sharing analyses.
 
 ### Refinement and the model-checking connection
 *Abstraction that is too coarse can be sharpened automatically; this line links abstract interpretation to model checking.*
 
-19. **Construction of Abstract State Graphs with PVS** — Susanne Graf, Hassen Saïdi · CAV 1997 · 12pp · [DOI](https://doi.org/10.1007/3-540-63166-6_10). Predicate abstraction: abstract states by the truth of a finite set of predicates, discharging the transfer functions with a theorem prover.
+19. **Construction of Abstract State Graphs with PVS** — Susanne Graf, Hassen Saïdi · CAV 1997 · 12pp · [DOI](https://doi.org/10.1007/3-540-63166-6_10) · [PDF](https://link.springer.com/content/pdf/10.1007/3-540-63166-6_10.pdf). Predicate abstraction: abstract states by the truth of a finite set of predicates, discharging the transfer functions with a theorem prover.
 
-20. **Counterexample-Guided Abstraction Refinement (CEGAR)** — Edmund Clarke, Orna Grumberg, Somesh Jha, Yuan Lu, Helmut Veith · CAV 2000 · 16pp · [DOI](https://doi.org/10.1007/10722167_15). Start coarse; when a spurious counterexample appears, refine the abstraction just enough to rule it out. The loop behind SLAM, BLAST, and modern software model checkers.
+20. **Counterexample-Guided Abstraction Refinement (CEGAR)** — Edmund Clarke, Orna Grumberg, Somesh Jha, Yuan Lu, Helmut Veith · CAV 2000 · 16pp · [DOI](https://doi.org/10.1007/10722167_15) · [PDF](https://orna.cswp.cs.technion.ac.il/wp-content/uploads/sites/72/2022/12/CAV00-automatic-abstraction.pdf). Start coarse; when a spurious counterexample appears, refine the abstraction just enough to rule it out. The loop behind SLAM, BLAST, and modern software model checkers.
 
 ### Industrial scale and verified analyzers
 *The payoff — abstract interpretation proving real safety-critical software correct, and analyzers proved correct themselves.*

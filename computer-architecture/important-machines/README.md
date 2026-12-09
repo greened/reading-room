@@ -59,7 +59,7 @@ depth in the mechanism subtopics; here the focus is the machine as a whole.
 
 11. **The 801 Minicomputer** — G. Radin · ASPLOS-I 1982 · 9pp · [DOI](https://doi.org/10.1145/960120.801824) · [PDF](https://courses.grainger.illinois.edu/ece511/fa2005/papers/Radin.1982.ASPLOS.pdf). IBM's 801 — the progenitor of RISC and of compiler-driven load/store design.
 
-12. **A VLSI RISC (Berkeley RISC-I)** — Patterson, Séquin · IEEE Computer 1982 · 14pp · [DOI](https://doi.org/10.1109/MC.1982.1654133). Reduced instruction set, register windows, and the single-chip VLSI economics that made it pay.
+12. **A VLSI RISC (Berkeley RISC-I)** — Patterson, Séquin · IEEE Computer 1982 · 14pp · [DOI](https://doi.org/10.1109/MC.1982.1654133) · [TR](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1982/Archive/ERL-m-82-10.pdf). Reduced instruction set, register windows, and the single-chip VLSI economics that made it pay.
     - **RISC I: A Reduced Instruction Set VLSI Computer** — Patterson, Séquin · ISCA 1981 · [PDF](https://people.eecs.berkeley.edu/~kubitron/courses/cs252-F00/handouts/papers/p216-patterson.pdf). 15pp. The original architecture paper, openly available.
 
 13. **MIPS: A Microprocessor Architecture** — Hennessy, Jouppi, Przybylski, Rowen, Gross, Baskett, Gill · MICRO-15 1982 · 6pp · [DOI](https://doi.org/10.1145/1014194.800930) · [PDF](http://people.duke.edu/~bcl15/teachdir/ece252_fall11/Hennessy.pdf). A deeply pipelined RISC that pushed hazard handling out of the hardware and into the compiler — the "interlocks" MIPS deliberately lacked.

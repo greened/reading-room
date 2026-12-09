@@ -38,9 +38,9 @@ systems (seL4, CertiKOS, CompCert, CakeML, RustBelt).
 ### Concurrency breaks naive Hoare logic
 *Shared state defeats the sequential rules; these two papers are the first repairs.*
 
-5. **An Axiomatic Proof Technique for Parallel Programs I** — Susan Owicki, David Gries · Acta Informatica 1976 · 22pp · [DOI](https://doi.org/10.1007/BF00268134). Extends Hoare logic to shared-variable concurrency via *interference freedom* — every thread's proof must survive every other thread's steps.
+5. **An Axiomatic Proof Technique for Parallel Programs I** — Susan Owicki, David Gries · Acta Informatica 1976 · 22pp · [DOI](https://doi.org/10.1007/BF00268134) · [PDF](https://www.cs.tau.ac.il/~msagiv/courses/apl12/owicki.pdf). Extends Hoare logic to shared-variable concurrency via *interference freedom* — every thread's proof must survive every other thread's steps.
 
-6. **Tentative Steps Toward a Development Method for Interfering Programs** — Cliff B. Jones · ACM TOPLAS 1983 · 24pp · [DOI](https://doi.org/10.1145/69575.69577). Introduces *rely/guarantee*: summarize what a thread assumes about interference and what it promises, so threads can be verified compositionally instead of pairwise.
+6. **Tentative Steps Toward a Development Method for Interfering Programs** — Cliff B. Jones · ACM TOPLAS 1983 · 24pp · [DOI](https://doi.org/10.1145/69575.69577) · [PDF](https://dl.acm.org/doi/pdf/10.1145/69575.69577). Introduces *rely/guarantee*: summarize what a thread assumes about interference and what it promises, so threads can be verified compositionally instead of pairwise.
 
 ### Separation logic — reasoning locally about the heap
 *Aliasing is what really breaks Hoare logic; separation logic's frame rule fixes it, then scales to concurrency.*

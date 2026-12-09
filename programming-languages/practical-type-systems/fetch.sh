@@ -22,6 +22,7 @@ dl "https://www.cs.tufts.edu/comp/150FP/archive/simon-peyton-jones/gadt-icfp.pdf
 dl "https://www.cs.cmu.edu/~fp/papers/pldi98dml.pdf" "Eliminating-Array-Bound-Checking-Through-Depende.pdf"
 dl "https://www.cs.cmu.edu/~fp/papers/popl99.pdf" "Dependent-Types-in-Practical-Programming.pdf"
 dl "https://www.cse.chalmers.se/~ulfn/papers/thesis.pdf" "Towards-a-Practical-Programming-Language-Based-o.pdf"
+dl "https://www.cs.cmu.edu/~aldrich/papers/classic/tse12-typestate.pdf" "Typestate-A-Programming-Language-Concept-for-Enh.pdf"
 dl "https://www.cs.cornell.edu/courses/cs711/2005fa/papers/cpn-oopsla98.pdf" "Ownership-Types-for-Flexible-Alias-Protection.pdf"
 dl "https://arxiv.org/pdf/1710.09756" "Linear-Haskell.pdf"
 dl "https://people.mpi-sws.org/~dreyer/papers/rustbelt/paper.pdf" "RustBelt-Securing-the-Foundations-of-the-Rust-Pr.pdf"

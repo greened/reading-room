@@ -6,6 +6,7 @@ OUT=pdfs; mkdir -p "$OUT"
 UA='Mozilla/5.0'
 dl(){ local u="$1" f="$OUT/$2"; if curl -fsSL -A "$UA" -o "$f" "$u" && [ "$(head -c4 "$f")" = "%PDF" ]; then echo "ok   $2"; else echo "FAIL $2"; rm -f "$f"; fi; }
 dl "https://www.dcs.gla.ac.uk/~wpc/grcs/kilburn.pdf" "One-Level-Storage-System-Atlas.pdf"
+dl "https://safari.ethz.ch/digitaltechnik/spring2018/lib/exe/fetch.php?media=replacement_algs_vs_computer.pdf" "A-Study-of-Replacement-Algorithms-for-a-Virtual.pdf"
 dl "https://home.engineering.iastate.edu/~zzhang/courses/cpre581-f05/reading/smith-csur82-cache.pdf" "Cache-Memories.pdf"
 dl "https://people.eecs.berkeley.edu/~kubitron/courses/cs252-F03/handouts/papers/p195-kroft.pdf" "Lockup-Free-Instruction-Fetch-Prefetch-Cache-Org.pdf"
 dl "http://bitsavers.trailing-edge.com/pdf/dec/tech_reports/WRL-TN-14.pdf" "Improving-Direct-Mapped-Cache-Performance-by-Add.pdf"

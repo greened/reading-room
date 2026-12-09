@@ -21,7 +21,7 @@ the practical inference tricks real compilers use once Hindley-Milner's guarante
 ### Type inference and the ML tradition
 *Start where types meet everyday programming: inferring them automatically, so the programmer rarely writes one down.*
 
-1. **The Principal Type-Scheme of an Object in Combinatory Logic** — J. Roger Hindley · Trans. AMS 1969 · 32pp · [DOI](https://doi.org/10.2307/1995158). The origin of the *principal type* — every typable term has a single most-general type that all its types are instances of. The "H" in Hindley-Milner; paywalled, so a DOI only.
+1. **The Principal Type-Scheme of an Object in Combinatory Logic** — J. Roger Hindley · Trans. AMS 1969 · 32pp · [DOI](https://doi.org/10.2307/1995158) · [PDF](https://www.cs.tufts.edu/comp/150FP/archive/roger-hindley/principal-type-scheme.pdf). The origin of the *principal type* — every typable term has a single most-general type that all its types are instances of. The "H" in Hindley-Milner.
 
 2. **A Theory of Type Polymorphism in Programming** — Robin Milner · JCSS 1978 · 28pp · [DOI](https://doi.org/10.1016/0022-0000(78)90014-4) · [PDF](https://homepages.inf.ed.ac.uk/wadler/papers/papers-we-love/milner-type-polymorphism.pdf). Let-polymorphism and Algorithm W: rediscovers principal types for a real language and proves that well-typed programs don't go wrong.
 
@@ -62,7 +62,7 @@ the practical inference tricks real compilers use once Hindley-Milner's guarante
 
 14. **An Extension of System F with Subtyping (F-sub)** — Cardelli, Martini, Mitchell, Scedrov · Inf. Comput. 1994 · 44pp · [DOI](https://doi.org/10.1006/inco.1994.1013) · [PDF](http://lucacardelli.name/Papers/FSub.A4.pdf). The canonical calculus combining parametric polymorphism with subtyping, plus its equational theory — the workhorse model for typed object-oriented languages.
 
-15. **Bounded Quantification is Undecidable** — Benjamin C. Pierce · Inf. Comput. 1994 · 35pp · [DOI](https://doi.org/10.1145/143165.143228). The sharp negative result: subtype checking in full F-sub is undecidable, which is *why* real languages restrict it. A DOI only — no legal open copy.
+15. **Bounded Quantification is Undecidable** — Benjamin C. Pierce · Inf. Comput. 1994 · 35pp · [DOI](https://doi.org/10.1145/143165.143228) · [PDF](https://dl.acm.org/doi/pdf/10.1145/143165.143228). The sharp negative result: subtype checking in full F-sub is undecidable, which is *why* real languages restrict it.
 
 ### Dependent types and the Curry-Howard correspondence
 *Push types to their logical limit: propositions as types, proofs as programs — the road to Coq, Agda, and modern proof assistants.*
@@ -72,7 +72,7 @@ the practical inference tricks real compilers use once Hindley-Milner's guarante
 
 17. **Intuitionistic Type Theory** — Per Martin-Löf · Bibliopolis 1984 (Padua lectures) · 57pp · [PDF](https://raw.githubusercontent.com/michaelt/martin-lof/master/pdfs/Bibliopolis-Book-retypeset-1984.pdf). The type theory where types may depend on values, with dependent products and sums — the foundation Agda, Coq, and Lean all descend from.
 
-18. **The Calculus of Constructions** — Thierry Coquand, Gérard Huet · Inf. Comput. 1988 · 26pp · [DOI](https://doi.org/10.1016/0890-5401(88)90005-3). Unifies polymorphism and dependent types in one calculus at the top of the lambda cube — the theory Coq is built on. Paywalled, so a DOI only.
+18. **The Calculus of Constructions** — Thierry Coquand, Gérard Huet · Inf. Comput. 1988 · 26pp · [DOI](https://doi.org/10.1016/0890-5401(88)90005-3) · [TR](https://inria.hal.science/inria-00076024/document). Unifies polymorphism and dependent types in one calculus at the top of the lambda cube — the theory Coq is built on. The link is the 1986 INRIA report.
 
 ### Practical inference beyond ML: higher-rank, local, bidirectional
 *How real compilers keep inference usable once first-class polymorphism, subtyping, and GADTs break Hindley-Milner's completeness.*

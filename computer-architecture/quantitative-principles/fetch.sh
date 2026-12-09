@@ -6,6 +6,7 @@ OUT=pdfs; mkdir -p "$OUT"
 UA='Mozilla/5.0'
 dl(){ local u="$1" f="$OUT/$2"; if curl -fsSL -A "$UA" -o "$f" "$u" && [ "$(head -c4 "$f")" = "%PDF" ]; then echo "ok   $2"; else echo "FAIL $2"; rm -f "$f"; fi; }
 dl "https://emer.org/Family/Joel/Professional/papers/1984-isca-vax.pdf" "A-Characterization-of-Processor-Performance-in-t.pdf"
+dl "https://cgi.cse.unsw.edu.au/~cs9242/18/papers/Fleming_Wallace_86.pdf" "How-Not-to-Lie-with-Statistics-The-Correct-Way-t.pdf"
 dl "https://open.spec.org/cpu2000/papers/COMPUTER_200007.JLH.pdf" "SPEC-CPU2000-Measuring-CPU-Performance-in-the-Ne.pdf"
 dl "https://www.seltzer.com/assets/publications/The-Case-for-ApplicationSpecific-Benchmarking.pdf" "The-Case-for-Application-Specific-Benchmarking.pdf"
 dl "https://www.cs.utexas.edu/~fussell/courses/cs352h/papers/moore.pdf" "Cramming-More-Components-onto-Integrated-Circuit.pdf"
@@ -17,6 +18,7 @@ dl "https://research.cs.wisc.edu/multifacet/papers/ieeecomputer08_amdahl_multico
 dl "http://web.archive.org/web/20110704132034id_/http://www.cs.virginia.edu/papers/Hitting_Memory_Wall-wulf94.pdf" "Hitting-the-Memory-Wall-Implications-of-the-Obvi.pdf"
 dl "https://pages.cs.wisc.edu/~markhill/papers/toc89_cpu_cache_associativity.pdf" "Evaluating-Associativity-in-CPU-Caches.pdf"
 dl "https://www.princeton.edu/~rblee/ELE572Papers/Fall04Readings/ComputerArchitecture/ho01FutureofWires.pdf" "The-Future-of-Wires.pdf"
+dl "https://web.archive.org/web/20170922234736id_/http://cse.yeditepe.edu.tr/~gkucuk/courses/cse533/challenges.pdf" "Coming-Challenges-in-Microarchitecture-and-Archi.pdf"
 dl "https://research.google.com/pubs/archive/33387.pdf" "The-Case-for-Energy-Proportional-Computing.pdf"
 dl "https://research.cs.wisc.edu/vertical/papers/2011/isca11-darksilicon.pdf" "Dark-Silicon-and-the-End-of-Multicore-Scaling.pdf"
 dl "http://web.archive.org/web/20240418165907/https://dl.acm.org/doi/pdf/10.1145/1941487.1941507" "The-Future-of-Microprocessors.pdf"

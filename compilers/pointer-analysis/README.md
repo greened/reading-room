@@ -34,14 +34,14 @@ C/C++, and modern Java.
 
 3. **Points-to Analysis in Almost Linear Time** — Bjarne Steensgaard · POPL 1996 · 10pp · [DOI](https://doi.org/10.1145/237721.237727) · [PDF](https://www.cs.cornell.edu/courses/cs711/2005fa/papers/steensgaard-popl96.pdf). "Steensgaard-style" unification analysis: precision traded for near-linear scale, the other pole.
 
-4. **Fast and Accurate Flow-Insensitive Points-to Analysis** — Marc Shapiro, Susan Horwitz · POPL 1997 · 12pp · [DOI](https://doi.org/10.1145/263699.263703). A tunable family sitting *between* Andersen and Steensgaard, making the precision/cost dial explicit.
+4. **Fast and Accurate Flow-Insensitive Points-to Analysis** — Marc Shapiro, Susan Horwitz · POPL 1997 · 12pp · [DOI](https://doi.org/10.1145/263699.263703) · [PDF](https://www.cs.utexas.edu/~pingali/CS380C/2007fa/papers/popl97.pdf). A tunable family sitting *between* Andersen and Steensgaard, making the precision/cost dial explicit.
 
 5. **Unification-Based Pointer Analysis with Directional Assignments** — Manuvir Das · PLDI 2000 · 12pp · [DOI](https://doi.org/10.1145/349299.349309) · [PDF](http://web.cs.ucla.edu/~palsberg/course/purdue/cs661/F01/papers/das-pldi00.pdf). "One-level flow": nearly Steensgaard's speed with much of Andersen's precision — the practical middle ground.
 
 ### Flow- and context-sensitivity for C
 *The interprocedural aliasing tradition that first pinned down what "sensitivity" buys you.*
 
-6. **A Safe Approximate Algorithm for Interprocedural Pointer Aliasing** — William Landi, Barbara Ryder · PLDI 1992 · 12pp · [DOI](https://doi.org/10.1145/143095.143137). The first practical interprocedural may-alias algorithm for C; it set the problem statement the field worked from.
+6. **A Safe Approximate Algorithm for Interprocedural Pointer Aliasing** — William Landi, Barbara Ryder · PLDI 1992 · 12pp · [DOI](https://doi.org/10.1145/143095.143137) · [PDF](https://dl.acm.org/doi/pdf/10.1145/143095.143137). The first practical interprocedural may-alias algorithm for C; it set the problem statement the field worked from.
 
 7. **Efficient Flow-Sensitive Interprocedural Computation of Pointer-Induced Aliases and Side Effects** — Jong-Deok Choi, Michael Burke, Paul Carini · POPL 1993 · 13pp · [DOI](https://doi.org/10.1145/158511.158639). The foundational flow-sensitive interprocedural formulation, with the strong/weak-update machinery later work builds on.
 
@@ -77,7 +77,7 @@ C/C++, and modern Java.
 18. **Cloning-Based Context-Sensitive Pointer Alias Analysis Using BDDs** — John Whaley, Monica Lam · PLDI 2004 · 14pp · [DOI](https://doi.org/10.1145/996841.996859) · [PDF](https://web.archive.org/web/20260501175527id_/https://suif.stanford.edu/papers/pldi04.pdf). Fully context-sensitive inclusion analysis via call-path cloning, expressed in Datalog and solved with BDDs (bddbddb).
    - **Companion** — [bddbddb](https://sourceforge.net/projects/bddbddb/). The Datalog-to-BDD solver behind the paper.
 
-19. **Strictly Declarative Specification of Sophisticated Points-to Analyses** — Martin Bravenboer, Yannis Smaragdakis · OOPSLA 2009 · 18pp · [DOI](https://doi.org/10.1145/1640089.1640108). Doop: whole analyses (including on-the-fly call graphs and exceptions) written as Datalog rules — declarative, and often faster than hand-coded engines.
+19. **Strictly Declarative Specification of Sophisticated Points-to Analyses** — Martin Bravenboer, Yannis Smaragdakis · OOPSLA 2009 · 18pp · [DOI](https://doi.org/10.1145/1640089.1640108) · [PDF](https://yanniss.github.io/doop-oopsla09prelim.pdf). Doop: whole analyses (including on-the-fly call graphs and exceptions) written as Datalog rules — declarative, and often faster than hand-coded engines.
    - **Companion** — [Doop framework](https://github.com/plast-lab/doop-mirror). The still-maintained Datalog analysis framework the paper introduced.
 
 ### Context choice for object-oriented programs

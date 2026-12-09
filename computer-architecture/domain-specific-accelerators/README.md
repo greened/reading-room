@@ -75,7 +75,7 @@ inside memory.
 
 15. **Think Fast: A Tensor Streaming Processor (TSP) for Accelerating Deep Learning Workloads (Groq)** — Abts et al. · ISCA 2020 · 14pp · [DOI](https://doi.org/10.1109/ISCA45697.2020.00023) · [PDF](https://groq.humain.ai/wp-content/uploads/2024/02/2020-Isca.pdf). A radically deterministic design: strip out caches, arbiters, and out-of-order issue and let the compiler statically schedule every operation and data movement cycle by cycle, so latency is exactly predictable — the opposite philosophy to a cache-rich GPU.
 
-16. **MTIA: First Generation Silicon Targeting Meta's Recommendation Systems** — Firoozshahian et al. · ISCA 2023 · 13pp · [DOI](https://doi.org/10.1145/3579371.3589348). Recommendation models, not vision or language, dominate datacenter inference at Meta, and their huge embedding tables are memory-bound in a way matrix engines are not. Silicon shaped by that workload — the reminder that the dominant DSA workload is often the one outside the ML-hardware spotlight.
+16. **MTIA: First Generation Silicon Targeting Meta's Recommendation Systems** — Firoozshahian et al. · ISCA 2023 · 13pp · [DOI](https://doi.org/10.1145/3579371.3589348) · [PDF](https://firoozshahian.com/publications/3579371.3589348.pdf). Recommendation models, not vision or language, dominate datacenter inference at Meta, and their huge embedding tables are memory-bound in a way matrix engines are not. Silicon shaped by that workload — the reminder that the dominant DSA workload is often the one outside the ML-hardware spotlight.
 
 ### Scaling the TPU into a supercomputer
 *One inference chip becomes a training machine, and interconnect and system design move to the foreground.*

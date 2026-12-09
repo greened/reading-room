@@ -22,14 +22,14 @@ flow entirely — into data values, addresses, and whole speculative threads.
    - **A Survey of Techniques for Dynamic Branch Prediction** — Sparsh Mittal · 2019 · 37pp · [PDF](https://arxiv.org/pdf/1804.00261). A modern map of the whole area; skim it to see where each paper here fits.
    - **Branch Prediction (ETH Zürich, Fall 2018, Lecture 9)** — Onur Mutlu · [VIDEO](https://www.youtube.com/watch?v=hl4eiN8ZMJg). A clear lecture tour of counters → two-level → gshare → perceptron → TAGE; good to watch first.
 
-2. **Branch Prediction Strategies and Branch Target Buffer Design** — Johnny K. F. Lee, Alan Jay Smith · IEEE Computer 1984 · 17pp · [DOI](https://doi.org/10.1109/MC.1984.1658927). The systematic study that named the branch problem and defined the branch target buffer that supplies the predicted target.
+2. **Branch Prediction Strategies and Branch Target Buffer Design** — Johnny K. F. Lee, Alan Jay Smith · IEEE Computer 1984 · 17pp · [DOI](https://doi.org/10.1109/MC.1984.1658927) · [TR](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1983/Archive/CSD-83-121.pdf). The systematic study that named the branch problem and defined the branch target buffer that supplies the predicted target.
 
 3. **Checkpoint Repair for Out-of-Order Execution Machines** — Wen-mei Hwu, Yale N. Patt · ISCA 1987 · 9pp · [DOI](https://doi.org/10.1145/30350.30353) · [PDF](http://impact.crhc.illinois.edu/shared/Papers/p18-hwu.pdf). How to roll the machine back to a precise point after a misprediction — the recovery mechanism that makes aggressive speculation affordable.
 
 ### History matters: two-level and correlating predictors
 *The central insight — condition the prediction on the recent pattern of outcomes, not just this branch's own bias.*
 
-4. **Two-Level Adaptive Training Branch Prediction** — Tse-Yu Yeh, Yale N. Patt · MICRO 1991 · 11pp · [DOI](https://doi.org/10.1145/123465.123475). The history register + pattern table that lifted accuracy past the bimodal counter; the template for every correlating predictor.
+4. **Two-Level Adaptive Training Branch Prediction** — Tse-Yu Yeh, Yale N. Patt · MICRO 1991 · 11pp · [DOI](https://doi.org/10.1145/123465.123475) · [PDF](https://american.cs.ucdavis.edu/academic/readings/papers/yeh91twolevel.pdf). The history register + pattern table that lifted accuracy past the bimodal counter; the template for every correlating predictor.
 
 5. **Improving the Accuracy of Dynamic Branch Prediction Using Branch Correlation** — Shien-Tai Pan, Kimming So, Joseph T. Rahmeh · ASPLOS 1992 · 9pp · [DOI](https://doi.org/10.1145/143365.143490) · [PDF](https://www.cs.binghamton.edu/~ghose/CS522/papers/pansorahmeh.pdf). Independent discovery that *other* branches' outcomes predict this one — correlation, the idea behind gselect.
 
@@ -60,11 +60,11 @@ flow entirely — into data values, addresses, and whole speculative threads.
 ### Predicting the target, not just the direction
 *Direction is only half the problem; returns, indirect jumps, and the fetch engine all need the target address.*
 
-14. **Branch History Table Prediction of Moving Target Branches Due to Subroutine Returns** — David R. Kaeli, Philip G. Emma · ISCA 1991 · 9pp · [DOI](https://doi.org/10.1145/115952.115957). The return address stack: a call/return stack that nails the one target a BTB always gets wrong.
+14. **Branch History Table Prediction of Moving Target Branches Due to Subroutine Returns** — David R. Kaeli, Philip G. Emma · ISCA 1991 · 9pp · [DOI](https://doi.org/10.1145/115952.115957) · [PDF](https://dl.acm.org/doi/pdf/10.1145/115952.115957). The return address stack: a call/return stack that nails the one target a BTB always gets wrong.
 
 15. **Fast and Accurate Instruction Fetch and Branch Prediction** — Brad Calder, Dirk Grunwald · ISCA 1994 · 10pp · [DOI](https://doi.org/10.1145/192007.192011) · [PDF](https://cseweb.ucsd.edu/~calder/papers/ISCA-94.pdf). Co-designs the fetch engine and the BTB so a correct direction prediction actually delivers the right instructions next cycle.
 
-16. **Target Prediction for Indirect Jumps** — Po-Yung Chang, Eric Hao, Yale N. Patt · ISCA 1997 · 10pp · [DOI](https://doi.org/10.1145/264107.264209). The target cache: use history to predict the *changing* targets of indirect jumps (switches, virtual calls), which a plain BTB cannot.
+16. **Target Prediction for Indirect Jumps** — Po-Yung Chang, Eric Hao, Yale N. Patt · ISCA 1997 · 10pp · [DOI](https://doi.org/10.1145/264107.264209) · [PDF](https://dl.acm.org/doi/pdf/10.1145/264107.264209). The target cache: use history to predict the *changing* targets of indirect jumps (switches, virtual calls), which a plain BTB cannot.
 
 17. **Accurate Indirect Branch Prediction** — Karel Driesen, Urs Hölzle · ISCA 1998 · 12pp · [DOI](https://doi.org/10.1145/279361.279380) · [PDF](https://american.cs.ucdavis.edu/academic/readings/papers/driesen.pdf). Two-level and cascaded predictors for indirect branches — the accuracy story for polymorphic, object-oriented code.
 

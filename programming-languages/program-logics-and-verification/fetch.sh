@@ -9,6 +9,8 @@ dl "https://people.eecs.berkeley.edu/~necula/Papers/FloydMeaning.pdf" "Assigning
 dl "https://www.cs.cmu.edu/~crary/819-f09/Hoare69.pdf" "An-Axiomatic-Basis-for-Computer-Programming.pdf"
 dl "https://www.cs.utexas.edu/users/EWD/ewd04xx/EWD472.PDF" "Guarded-Commands-Nondeterminacy-and-Formal-Deriv.pdf"
 dl "https://www.cs.umd.edu/~gasarch/BLOGPAPERS/social.pdf" "Social-Processes-and-Proofs-of-Theorems-and-Prog.pdf"
+dl "https://www.cs.tau.ac.il/~msagiv/courses/apl12/owicki.pdf" "An-Axiomatic-Proof-Technique-for-Parallel-Progra.pdf"
+dl "https://dl.acm.org/doi/pdf/10.1145/69575.69577" "Tentative-Steps-Toward-a-Development-Method-for.pdf"
 dl "http://www0.cs.ucl.ac.uk/staff/p.ohearn/papers/localreasoning.pdf" "Local-Reasoning-about-Programs-that-Alter-Data-S.pdf"
 dl "https://www.cs.cmu.edu/~jcr/seplogic.pdf" "Separation-Logic-A-Logic-for-Shared-Mutable-Data.pdf"
 dl "http://www0.cs.ucl.ac.uk/staff/p.ohearn/papers/concur04.pdf" "Resources-Concurrency-and-Local-Reasoning.pdf"
