@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title type="html">ArXiv Query: id_list=2004.03082</title>
+  <entry>
+    <id>http://arxiv.org/abs/2004.03082v2</id>
+    <title>egg: Fast and Extensible Equality Saturation</title>
+    <summary>  An e-graph efficiently represents a congruence relation over many
+  expressions, so that a &lt;rewrite&gt; never loses a term.
+</summary>
+  </entry>
+</feed>

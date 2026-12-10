@@ -10,3 +10,6 @@ pdfs/
 # Python bytecode cache
 __pycache__/
 *.pyc
+
+# Fetched abstracts are a local cache. bin/paper-index.py build refills it.
+index/abstracts.jsonl

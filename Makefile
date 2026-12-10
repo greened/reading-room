@@ -4,6 +4,7 @@
 #   make fetch      # run every topic's fetch.sh (downloads papers/books)
 #   make clean      # remove rendered PDFs
 #   make list       # show discovered guides
+#   make index      # rebuild index/papers.jsonl and fetch missing abstracts
 #   make test       # run the unit tests
 #
 # A single guide:  make machine-learning/transformers/reading-guide.pdf
@@ -14,7 +15,7 @@ GUIDES := $(shell find . -path ./tests -prune -o -name reading-guide.html -print
 PDFS   := $(GUIDES:.html=.pdf)
 FETCHERS := $(shell find . -path ./tests -prune -o -name fetch.sh -print)
 
-.PHONY: all guides fetch clean list test
+.PHONY: all guides fetch clean list index test
 all: guides
 guides: $(PDFS)
 
@@ -29,6 +30,9 @@ clean:
 
 list:
 	@echo "guides:"; for g in $(GUIDES); do echo "  $$g"; done
+
+index:
+	bin/paper-index.py build
 
 test:
 	python3 -m unittest discover -s tests
