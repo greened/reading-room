@@ -66,7 +66,7 @@ melting the clock — and ends in three shipped cores that assemble every idea.
 
 14. **Trace Processors** — Eric Rotenberg, Quinn Jacobson, Yiannakis Sazeides, James E. Smith · MICRO-30 1997 · 12pp · [DOI](https://doi.org/10.1109/MICRO.1997.645805) · [PDF](https://ftp.cs.wisc.edu/sohi/papers/1997/micro.trace-processors.pdf). Builds a distributed core around the trace: hierarchical registers and multiple processing elements each run one trace, so the effective window grows without a single monolithic issue window — the multiscalar idea fused with the trace cache.
 
-15. **Simultaneous Multithreading: Maximizing On-Chip Parallelism** — Dean M. Tullsen, Susan J. Eggers, Henry M. Levy · ISCA 1995 · 12pp · [DOI](https://doi.org/10.1109/isca.1995.524578) · [PDF](https://cseweb.ucsd.edu/~tullsen/isca95.pdf). When one thread runs dry, fill the wide issue width from several — the idea behind Hyper-Threading and modern SMT cores.
+15. **Simultaneous Multithreading: Maximizing On-Chip Parallelism** — Dean M. Tullsen, Susan J. Eggers, Henry M. Levy · ISCA 1995 · 12pp · [DOI](https://doi.org/10.1145/223982.224449) · [PDF](https://cseweb.ucsd.edu/~tullsen/isca95.pdf). When one thread runs dry, fill the wide issue width from several — the idea behind Hyper-Threading and modern SMT cores.
 
 ### Scaling the window without melting the clock
 *Making the window wide and deep runs into quadratic wakeup/bypass/register cost and the memory wall; these are the refinements that let real cores keep scaling.*
