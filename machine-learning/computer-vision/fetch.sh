@@ -8,7 +8,6 @@ UAS=('reading-room-fetch' 'Mozilla/5.0')
 dl(){ local u="$1" f="$OUT/$2" ua; for ua in "${UAS[@]}"; do
   if curl -fsSL --connect-timeout 20 --max-time 300 -A "$ua" -o "$f" "$u" && [ "$(head -c4 "$f")" = "%PDF" ]; then echo "ok   $2"; return; fi
   done; echo "FAIL $2"; rm -f "$f"; }
-dl "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html" "ImageNet-Classification-with-Deep-Convolutional.pdf"
 dl "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf" "ImageNet-Classification-with-Deep-Convolutional.pdf"
 dl "https://arxiv.org/pdf/1409.1556" "Very-Deep-Convolutional-Networks-for-Large-Scale.pdf"
 dl "https://arxiv.org/pdf/1409.1556" "Very-Deep-Convolutional-Networks-for-Large-Scale.pdf"

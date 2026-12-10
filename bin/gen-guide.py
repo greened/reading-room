@@ -246,7 +246,9 @@ while i < n:
         cur["papers"].append({"title": b.group(1), "authors": a, "venue": v,
                               "pages": p, "anchors": anchors, "why": why, "comps": []})
         for l, u in anchors:
-            if badge_kind(l, u)[0] == "pdf":
+            # A page or book link is usually a landing page, so fetch only a direct PDF.
+            landing = l.lower() in ("page", "book") and not u.lower().endswith(".pdf")
+            if badge_kind(l, u)[0] == "pdf" and not landing:
                 pdfs.append((b.group(1), u))
         i += 1; continue
 
