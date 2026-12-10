@@ -98,7 +98,7 @@ earlier ones.
 
 24. **Tutorial Notes on Partial Evaluation** — Charles Consel, Olivier Danvy · POPL 1993 · 9pp · [DOI](https://doi.org/10.1145/158511.158707) · [PDF](https://dl.acm.org/doi/pdf/10.1145/158511.158707). The clearest short entry point: binding-time analysis, the online/offline distinction, and how specialization mechanizes the folding and propagation seen earlier in this list.
 
-25. **Partial Evaluation and Automatic Program Generation** — Neil Jones, Carsten Gomard, Peter Sestoft · Prentice Hall 1993 · 415pp · [book](https://www.itu.dk/people/sestoft/pebook/). The definitive treatment of specialization, binding-time analysis, and the Futamura projections; full text free online.
+25. **Partial Evaluation and Automatic Program Generation** — Neil Jones, Carsten Gomard, Peter Sestoft · Prentice Hall 1993 · 415pp · [PDF](https://web.archive.org/web/20240105215100id_/http://itu.dk/people/sestoft/pebook/jonesgomardsestoft.pdf). The definitive treatment of specialization, binding-time analysis, and the Futamura projections; full text free online.
 
 <!--html-->
 <div class="why">
