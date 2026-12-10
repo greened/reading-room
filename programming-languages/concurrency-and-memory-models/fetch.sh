@@ -20,7 +20,7 @@ dl "https://zoo.cs.yale.edu/classes/cs323/doc/Peterson.pdf" "Myths-About-the-Mut
 dl "https://lamport.azurewebsites.net/pubs/multi.pdf" "How-to-Make-a-Multiprocessor-Computer-That-Corre.pdf"
 dl "https://cs.brown.edu/~mph/HerlihyW90/p463-herlihy.pdf" "Linearizability-A-Correctness-Condition-for-Conc.pdf"
 dl "https://cs.brown.edu/~mph/Herlihy91/p124-herlihy.pdf" "Wait-Free-Synchronization.pdf"
-dl "https://people.eecs.berkeley.edu/~kubitron/courses/cs252-F03/handouts/papers/p363-adve.pdf" "Weak-Ordering-A-New-Definition.pdf"
+dl "https://web.archive.org/web/20240429223127id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S07/handouts/papers/p363-adve.pdf" "Weak-Ordering-A-New-Definition.pdf"
 dl "https://www.cs.rochester.edu/~scott/papers/1996_PODC_queues.pdf" "Simple-Fast-and-Practical-Non-Blocking-and-Block.pdf"
 dl "https://www.eecg.utoronto.ca/~amza/ece1747h/papers/hazard_pointers.pdf" "Hazard-Pointers-Safe-Memory-Reclamation-for-Lock.pdf"
 dl "http://www.rdrop.com/users/paulmck/RCU/rclockpdcsproof.pdf" "Read-Copy-Update-Using-Execution-History-to-Solv.pdf"

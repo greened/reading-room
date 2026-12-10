@@ -31,7 +31,7 @@ says why it sits where it does.
 ### Making one cache fast
 *With the hierarchy in place, the game becomes avoiding and hiding misses in a single cache.*
 
-5. **Lockup-Free Instruction Fetch/Prefetch Cache Organization** — David Kroft · ISCA 1981 · 7pp · [DOI](https://dl.acm.org/doi/10.5555/800052.801868) · [PDF](https://people.eecs.berkeley.edu/~kubitron/courses/cs252-F03/handouts/papers/p195-kroft.pdf). Miss Status Holding Registers: let a cache keep serving hits while misses are outstanding. Non-blocking caches are the reason out-of-order cores tolerate memory latency at all.
+5. **Lockup-Free Instruction Fetch/Prefetch Cache Organization** — David Kroft · ISCA 1981 · 7pp · [DOI](https://dl.acm.org/doi/10.5555/800052.801868) · [PDF](https://web.archive.org/web/20240415020553id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-F03/handouts/papers/p195-kroft.pdf). Miss Status Holding Registers: let a cache keep serving hits while misses are outstanding. Non-blocking caches are the reason out-of-order cores tolerate memory latency at all.
 
 6. **Improving Direct-Mapped Cache Performance by Adding a Small Fully-Associative Cache and Prefetch Buffers** — Norman P. Jouppi · ISCA 1990 · 10pp · [DOI](https://doi.org/10.1109/ISCA.1990.134547) · [PDF](http://bitsavers.trailing-edge.com/pdf/dec/tech_reports/WRL-TN-14.pdf). Victim caches remove conflict misses cheaply; stream buffers prefetch sequential lines. Two ideas that still ship in real caches.
 

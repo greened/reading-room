@@ -13,7 +13,7 @@ dl "https://www.st.cs.uni-saarland.de/edu/seminare/2005/advanced-fp/docs/wadler-
 dl "https://homepages.inf.ed.ac.uk/wadler/papers/marktoberdorf/baastad.pdf" "Monads-for-functional-programming.pdf"
 dl "https://person.dibris.unige.it/moggi-eugenio/ftp/ic91.pdf" "Notions-of-Computation-and-Monads.pdf"
 dl "https://www.microsoft.com/en-us/research/wp-content/uploads/1993/01/imperative.pdf" "Imperative-Functional-Programming.pdf"
-dl "https://web.engr.oregonstate.edu/~walkiner/teaching/cs583-sp21/files/Liang-MonadTransformers.pdf" "Monad-Transformers-and-Modular-Interpreters.pdf"
+dl "https://web.archive.org/web/20240420174405id_/https://web.engr.oregonstate.edu/~walkiner/teaching/cs583-sp21/files/Liang-MonadTransformers.pdf" "Monad-Transformers-and-Modular-Interpreters.pdf"
 dl "https://www.staff.city.ac.uk/~ross/papers/Applicative.pdf" "Applicative-Programming-with-Effects.pdf"
 dl "https://www.cse.chalmers.se/~rjmh/Papers/arrows.pdf" "Generalising-Monads-to-Arrows.pdf"
 dl "https://homepages.inf.ed.ac.uk/gdp/publications/alg_ops_gen_effects.pdf" "Algebraic-Operations-and-Generic-Effects.pdf"

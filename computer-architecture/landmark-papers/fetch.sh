@@ -18,6 +18,6 @@ dl "https://arxiv.org/pdf/1704.04760" "In-Datacenter-Performance-Analysis-of-a-T
 dl "https://static.googleusercontent.com/media/research.google.com/en//archive/googlecluster-ieee.pdf" "Web-Search-for-a-Planet-The-Google-Cluster-Archi.pdf"
 dl "https://research.cs.wisc.edu/multifacet/papers/can11_gem5.pdf" "The-gem5-Simulator.pdf"
 dl "https://arxiv.org/pdf/1801.01203" "Spectre-Attacks-Exploiting-Speculative-Execution.pdf"
-dl "https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S09/handouts/papers/p263-fisher.pdf" "Very-Long-Instruction-Word-Architectures-and-the.pdf"
+dl "https://web.archive.org/web/20251213101212id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S12/handouts/papers/p263-fisher.pdf" "Very-Long-Instruction-Word-Architectures-and-the.pdf"
 dl "https://people.eecs.berkeley.edu/~culler/courses/cs252-s05/papers/amdahl.pdf" "Architecture-of-the-IBM-System-360.pdf"
 echo "done -> $OUT/"

@@ -25,5 +25,5 @@ dl "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-146.pdf" "Instru
 dl "https://baltazarstudios.com/webshare/A-Z80/Library/The%20History%20of%204004.pdf" "The-History-of-the-4004.pdf"
 dl "https://cse.ucdenver.edu/~gita/csprojects/CSC5593/Organization/Papers/keltcher-opteron.pdf" "The-AMD-Opteron-Processor-for-Multiprocessor-Ser.pdf"
 dl "https://pages.cs.wisc.edu/~markhill/restricted/ieeemicro2000_ia64isa.pdf" "Introducing-the-IA-64-Architecture.pdf"
-dl "https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S10/handouts/papers/alpha-ieee.pdf" "The-Alpha-21264-Microprocessor.pdf"
+dl "https://web.archive.org/web/20251213101255id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S12/handouts/papers/alpha-ieee.pdf" "The-Alpha-21264-Microprocessor.pdf"
 echo "done -> $OUT/"

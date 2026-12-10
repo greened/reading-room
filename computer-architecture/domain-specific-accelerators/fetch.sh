@@ -9,7 +9,7 @@ dl(){ local u="$1" f="$OUT/$2" ua; for ua in "${UAS[@]}"; do
   if curl -fsSL --connect-timeout 20 --max-time 300 -A "$ua" -o "$f" "$u" && [ "$(head -c4 "$f")" = "%PDF" ]; then echo "ok   $2"; return; fi
   done; echo "FAIL $2"; rm -f "$f"; }
 dl "https://www.doc.ic.ac.uk/~wl/teachlocal/arch/papers/cacm19golden-age.pdf" "A-New-Golden-Age-for-Computer-Architecture.pdf"
-dl "https://people.eecs.berkeley.edu/~kubitron/cs252/handouts/papers/RooflineVyNoYellow.pdf" "Roofline-An-Insightful-Visual-Performance-Model.pdf"
+dl "https://web.archive.org/web/20210308192852id_/https://people.eecs.berkeley.edu/~kubitron/cs252/handouts/papers/RooflineVyNoYellow.pdf" "Roofline-An-Insightful-Visual-Performance-Model.pdf"
 dl "https://www.eecs.harvard.edu/~htk/publication/1982-kung-why-systolic-architecture.pdf" "Why-Systolic-Architectures.pdf"
 dl "https://www.cs.cmu.edu/afs/cs/academic/class/15869-f11/www/readings/lindholm08_tesla.pdf" "NVIDIA-Tesla-A-Unified-Graphics-and-Computing-Ar.pdf"
 dl "https://arxiv.org/pdf/2008.07307" "NVIDIA-A100-Tensor-Core-GPU-Performance-and-Inno.pdf"

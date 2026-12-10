@@ -89,7 +89,7 @@ earlier ones.
 
 21. **An Analysis of Inline Substitution for a Structured Programming Language** — Robert Scheifler · CACM 1977 · 8pp · [DOI](https://doi.org/10.1145/359810.359830) · [PDF](https://csg.csail.mit.edu/pubs/memos/Memo-139/Memo-139-1.pdf). Frames inlining as a cost-constrained optimization rather than a heuristic hack — the enabler for most interprocedural work.
 
-22. **Debunking the "Expensive Procedure Call" Myth** — Guy Steele · MIT AI Memo 443, 1977 · 23pp · [PDF](https://dspace.mit.edu/bitstream/handle/1721.1/5753/AIM-443.pdf). Proper tail calls make a call as cheap as a GOTO — the origin of tail-call optimization, argued in the "LAMBDA: The Ultimate GOTO" style.
+22. **Debunking the "Expensive Procedure Call" Myth** — Guy Steele · MIT AI Memo 443, 1977 · 23pp · [PDF](https://web.archive.org/web/20250712093451id_/https://dspace.mit.edu/bitstream/handle/1721.1/5753/AIM-443.pdf). Proper tail calls make a call as cheap as a GOTO — the origin of tail-call optimization, argued in the "LAMBDA: The Ultimate GOTO" style.
 
 ### Specialization: partial evaluation
 *The unifying view — many optimizations above are special cases of precomputing what depends only on known inputs.*

@@ -33,7 +33,7 @@ flow entirely — into data values, addresses, and whole speculative threads.
 
 5. **Improving the Accuracy of Dynamic Branch Prediction Using Branch Correlation** — Shien-Tai Pan, Kimming So, Joseph T. Rahmeh · ASPLOS 1992 · 9pp · [DOI](https://doi.org/10.1145/143365.143490) · [PDF](https://www.cs.binghamton.edu/~ghose/CS522/papers/pansorahmeh.pdf). Independent discovery that *other* branches' outcomes predict this one — correlation, the idea behind gselect.
 
-6. **Alternative Implementations of Two-Level Adaptive Branch Prediction** — Tse-Yu Yeh, Yale N. Patt · ISCA 1992 · 11pp · [DOI](https://doi.org/10.1145/139669.139709) · [PDF](https://people.eecs.berkeley.edu/~kubitron/courses/cs252-F03/handouts/papers/p451-yeh.pdf). The GAg/PAg/PAp design space: global vs. per-address history and pattern tables, with the vocabulary the field still uses.
+6. **Alternative Implementations of Two-Level Adaptive Branch Prediction** — Tse-Yu Yeh, Yale N. Patt · ISCA 1992 · 11pp · [DOI](https://doi.org/10.1145/139669.139709) · [PDF](https://web.archive.org/web/20240416103230id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs152-F01/handouts/papers/p451-yeh.pdf). The GAg/PAg/PAp design space: global vs. per-address history and pattern tables, with the vocabulary the field still uses.
 
 ### Combining predictors and fighting aliasing
 *Real predictors mix components and spend their bits fighting table interference.*
@@ -41,7 +41,7 @@ flow entirely — into data values, addresses, and whole speculative threads.
 7. **Combining Branch Predictors** — Scott McFarling · DEC WRL TN-36 1993 · 29pp · [PDF](https://www.ece.ucdavis.edu/~akella/270W05/mcfarling93combining.pdf). Defined gshare and the tournament/combining predictor that picks between components per branch — the design most 1990s cores shipped.
    - **Advanced Branch Prediction (ECE 752 lecture)** — Mikko Lipasti · 55pp · [PDF](https://ece752.ece.wisc.edu/lect09-adv-branch-prediction.pdf). Slide-level walk-through of gshare, aliasing, tournament, and neural predictors.
 
-8. **An Analysis of Correlation and Predictability: What Makes Two-Level Branch Predictors Work** — Marius Evers, Sanjay J. Patel, Robert S. Chappell, Yale N. Patt · ISCA 1998 · 10pp · [DOI](https://doi.org/10.1145/279361.279368) · [PDF](https://people.eecs.berkeley.edu/~kubitron/courses/cs252-F03/handouts/papers/p52-evers.pdf). *Why* history works — which correlations carry the predictability — turning the design from folklore into analysis.
+8. **An Analysis of Correlation and Predictability: What Makes Two-Level Branch Predictors Work** — Marius Evers, Sanjay J. Patel, Robert S. Chappell, Yale N. Patt · ISCA 1998 · 10pp · [DOI](https://doi.org/10.1145/279361.279368) · [PDF](https://web.archive.org/web/20240927185455id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-F03/handouts/papers/p52-evers.pdf). *Why* history works — which correlations carry the predictability — turning the design from folklore into analysis.
 
 9. **The YAGS Branch Prediction Scheme** — A. N. Eden, Trevor Mudge · MICRO 1998 · 9pp · [DOI](https://doi.org/10.1109/MICRO.1998.742770) · [PDF](https://tnm.engin.umich.edu/wp-content/uploads/sites/353/2017/12/1998.12.YAGS-branch-predictor.pdf). Tag the pattern-history entries so two branches stop corrupting each other — a clean answer to destructive aliasing.
 
@@ -80,7 +80,7 @@ flow entirely — into data values, addresses, and whole speculative threads.
 
 20. **Exceeding the Dataflow Limit via Value Prediction** — Mikko H. Lipasti, John P. Shen · MICRO 1996 · 12pp · [DOI](https://doi.org/10.1109/MICRO.1996.566464) · [PDF](https://pharm.ece.wisc.edu/mikko/oldpapers/micro29.pdf). Predicting results lets dependent instructions issue early, beating the true-dependence limit on ILP.
 
-21. **The Predictability of Data Values** — Yiannakis Sazeides, James E. Smith · MICRO 1997 · 11pp · [DOI](https://doi.org/10.1109/MICRO.1997.645815) · [PDF](https://people.eecs.berkeley.edu/~kubitron/cs252/handouts/papers/smith_value.pdf). Classifies value predictability (last-value, stride, context) — the taxonomy that grounds every value predictor.
+21. **The Predictability of Data Values** — Yiannakis Sazeides, James E. Smith · MICRO 1997 · 11pp · [DOI](https://doi.org/10.1109/MICRO.1997.645815) · [PDF](https://web.archive.org/web/20221207132651id_/https://people.eecs.berkeley.edu/~kubitron/cs252/handouts/papers/smith_value.pdf). Classifies value predictability (last-value, stride, context) — the taxonomy that grounds every value predictor.
 
 22. **Speculative Execution via Address Prediction and Data Prefetching** — José González, Antonio González · ICS 1997 · 8pp · [DOI](https://doi.org/10.1145/263580.263631). Predict a load's *address* early to prefetch and speculatively execute past it — control speculation's data-side cousin.
 

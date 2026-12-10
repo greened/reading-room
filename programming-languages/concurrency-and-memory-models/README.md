@@ -56,7 +56,7 @@ closes with transactional memory as an alternative discipline.
 
 12. **Wait-Free Synchronization** — Maurice Herlihy · TOPLAS 1991 · 26pp · [DOI](https://doi.org/10.1145/114005.102808) · [PDF](https://cs.brown.edu/~mph/Herlihy91/p124-herlihy.pdf). The consensus hierarchy: ranks synchronization primitives by how many threads they can coordinate wait-free, explaining why compare-and-swap is universal.
 
-13. **Weak Ordering — A New Definition** — Adve, Hill · ISCA 1990 · 13pp · [DOI](https://doi.org/10.1145/325164.325100) · [PDF](https://people.eecs.berkeley.edu/~kubitron/courses/cs252-F03/handouts/papers/p363-adve.pdf). Recasts weak memory as a contract: the hardware promises sequential consistency exactly to programs that are data-race-free — the idea every language model below adopts.
+13. **Weak Ordering — A New Definition** — Adve, Hill · ISCA 1990 · 13pp · [DOI](https://doi.org/10.1145/325164.325100) · [PDF](https://web.archive.org/web/20240429223127id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S07/handouts/papers/p363-adve.pdf). Recasts weak memory as a contract: the hardware promises sequential consistency exactly to programs that are data-race-free — the idea every language model below adopts.
 
 ### Building nonblocking structures — and reclaiming their memory
 *With a correctness criterion and the wait-free hierarchy in hand, build real lock-free structures — where freeing memory becomes the hard part.*

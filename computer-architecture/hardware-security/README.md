@@ -58,7 +58,7 @@ only make sense once you have seen what they must stop.
 ### Microarchitectural data sampling and enclave attacks
 *The aftershocks: instead of a chosen address, sample whatever data happens to be in transit through CPU buffers — and use it to break Intel SGX.*
 
-13. **Foreshadow: Extracting the Keys to the Intel SGX Kingdom** — Van Bulck, Minkin, Weisse, et al. · USENIX Security 2018 · 18pp · [page](https://www.usenix.org/conference/usenixsecurity18/presentation/van-bulck) · [PDF](https://foreshadowattack.eu/foreshadow.pdf). The L1 Terminal Fault: transient reads of the L1 cache pierce SGX's encryption boundary and recover the enclave's attestation keys.
+13. **Foreshadow: Extracting the Keys to the Intel SGX Kingdom** — Van Bulck, Minkin, Weisse, et al. · USENIX Security 2018 · 18pp · [page](https://www.usenix.org/conference/usenixsecurity18/presentation/bulck) · [PDF](https://foreshadowattack.eu/foreshadow.pdf). The L1 Terminal Fault: transient reads of the L1 cache pierce SGX's encryption boundary and recover the enclave's attestation keys.
 
 14. **RIDL: Rogue In-Flight Data Load** — van Schaik, Milburn, Österlund, et al. · IEEE S&P 2019 · 20pp · [DOI](https://doi.org/10.1109/SP.2019.00087) · [PDF](https://mdsattacks.com/files/ridl.pdf). Leaks data straight from internal line-fill and load buffers with no address at all — the MDS family, independent of the address-space defenses that stopped Meltdown.
     - **MDS attacks site** — [mdsattacks.com](https://mdsattacks.com/). The unified RIDL / Fallout / ZombieLoad hub, with demos and CPU-vulnerability tables.

@@ -23,7 +23,7 @@ dl "http://web.cs.ucla.edu/~palsberg/course/cs132/linearscan.pdf" "Linear-Scan-R
 dl "http://www.christianwimmer.at/Publications/Wimmer10a/Wimmer10a.pdf" "Linear-Scan-Register-Allocation-on-SSA-Form.pdf"
 dl "http://ssw.jku.at/General/Staff/Eisl/papers/2016_PPPJ_TraceRA-preprint.pdf" "Trace-based-Register-Allocation-in-a-JIT-Compile.pdf"
 dl "https://dl.acm.org/doi/pdf/10.1145/12276.13312" "Efficient-Instruction-Scheduling-for-a-Pipelined.pdf"
-dl "https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S12/handouts/papers/TraceScheduling.pdf" "Trace-Scheduling-A-Technique-for-Global-Microcod.pdf"
+dl "https://web.archive.org/web/20260421130235id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S12/handouts/papers/TraceScheduling.pdf" "Trace-Scheduling-A-Technique-for-Global-Microcod.pdf"
 dl "https://dl.acm.org/doi/pdf/10.1145/113445.113466" "Global-Instruction-Scheduling-for-Superscalar-Ma.pdf"
 dl "https://dl.acm.org/doi/pdf/10.1145/1014192.802449" "Some-Scheduling-Techniques-and-an-Easily-Schedul.pdf"
 dl "https://suif.stanford.edu/papers/lam-sp.pdf" "Software-Pipelining-An-Effective-Scheduling-Tech.pdf"

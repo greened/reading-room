@@ -8,15 +8,15 @@ UAS=('reading-room-fetch' 'Mozilla/5.0')
 dl(){ local u="$1" f="$OUT/$2" ua; for ua in "${UAS[@]}"; do
   if curl -fsSL --connect-timeout 20 --max-time 300 -A "$ua" -o "$f" "$u" && [ "$(head -c4 "$f")" = "%PDF" ]; then echo "ok   $2"; return; fi
   done; echo "FAIL $2"; rm -f "$f"; }
-dl "http://people.eecs.berkeley.edu/~kubitron/courses/cs252-S11/handouts/papers/barton.pdf" "A-New-Approach-to-the-Functional-Design-of-a-Dig.pdf"
+dl "https://web.archive.org/web/20241028160245id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S10/handouts/papers/barton.pdf" "A-New-Approach-to-the-Functional-Design-of-a-Dig.pdf"
 dl "http://bitsavers.org/pdf/mit/ai/aim/AIM-514.pdf" "Design-of-a-LISP-based-microprocessor.pdf"
 dl "https://web.archive.org/web/20070128024415id_/http://courses.ece.uiuc.edu/ece512/Papers/Dennis.1975.ISCA.pdf" "A-Preliminary-Architecture-for-a-Basic-Data-Flow.pdf"
 dl "https://csg.csail.mit.edu/pubs/memos/Memo-271/Memo-271.pdf" "Executing-a-Program-on-the-MIT-Tagged-Token-Data.pdf"
 dl "https://web.archive.org/web/20150114024834id_/http://www.ece.cmu.edu/~ece447/s14/lib/exe/fetch.php?media=p34-gurd.pdf" "The-Manchester-Prototype-Dataflow-Computer.pdf"
 dl "https://people.eecs.berkeley.edu/~culler/courses/cs252-s05/papers/p398-papadopoulos.pdf" "Monsoon-An-Explicit-Token-Store-Architecture.pdf"
-dl "https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S09/handouts/papers/p263-fisher.pdf" "Very-Long-Instruction-Word-Architectures-and-the.pdf"
+dl "https://web.archive.org/web/20251213101212id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S12/handouts/papers/p263-fisher.pdf" "Very-Long-Instruction-Word-Architectures-and-the.pdf"
 dl "https://www.cs.binghamton.edu/~dima/cs522_05/epic.pdf" "EPIC-Explicitly-Parallel-Instruction-Computing.pdf"
-dl "https://people.eecs.berkeley.edu/~kubitron/courses/cs252-F00/handouts/papers/p231-smith.pdf" "Decoupled-Access-Execute-Computer-Architectures.pdf"
+dl "https://web.archive.org/web/20240416103517id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-F00/handouts/papers/p231-smith.pdf" "Decoupled-Access-Execute-Computer-Architectures.pdf"
 dl "https://homepages.inf.ed.ac.uk/npt/pubs/ics-93.pdf" "The-Effectiveness-of-Decoupling.pdf"
 dl "https://dl.acm.org/doi/pdf/10.1145/44571.44577" "The-WM-Computer-Architecture.pdf"
 dl "https://www.eecs.harvard.edu/~htk/publication/1982-kung-why-systolic-architecture.pdf" "Why-Systolic-Architectures.pdf"

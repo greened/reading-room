@@ -23,7 +23,7 @@ dl "https://vvdveen.com/publications/drammer.pdf" "Drammer-Deterministic-Rowhamm
 dl "https://www.usenix.org/conference/usenixsecurity18/presentation/lipp" "Meltdown-Reading-Kernel-Memory-from-User-Space.pdf"
 dl "https://arxiv.org/pdf/1801.01207" "Meltdown-Reading-Kernel-Memory-from-User-Space.pdf"
 dl "https://arxiv.org/pdf/1801.01203" "Spectre-Attacks-Exploiting-Speculative-Execution.pdf"
-dl "https://www.usenix.org/conference/usenixsecurity18/presentation/van-bulck" "Foreshadow-Extracting-the-Keys-to-the-Intel-SGX.pdf"
+dl "https://www.usenix.org/conference/usenixsecurity18/presentation/bulck" "Foreshadow-Extracting-the-Keys-to-the-Intel-SGX.pdf"
 dl "https://foreshadowattack.eu/foreshadow.pdf" "Foreshadow-Extracting-the-Keys-to-the-Intel-SGX.pdf"
 dl "https://mdsattacks.com/files/ridl.pdf" "RIDL-Rogue-In-Flight-Data-Load.pdf"
 dl "https://www.usenix.org/conference/usenixsecurity19/presentation/canella" "A-Systematic-Evaluation-of-Transient-Execution-A.pdf"

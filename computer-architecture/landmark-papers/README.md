@@ -64,7 +64,7 @@ not taken (VLIW) and the machine whose ISA-as-contract idea organizes everything
 ### The roads not taken, and the machines that set the vocabulary
 *Close with an unconventional design that pushed the boundary, and the landmark machine whose ISA endured long after its hardware.*
 
-11. **Very Long Instruction Word Architectures and the ELI-512** — Joseph A. Fisher · ISCA 1983 · 11pp · [DOI](https://doi.org/10.1145/800046.801649) · [PDF](https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S09/handouts/papers/p263-fisher.pdf). The founding VLIW paper: expose all the parallelism statically and let the compiler pack very wide instructions — the road-not-taken whose ideas resurface in DSPs, GPUs, and Itanium. → weird-architectures/
+11. **Very Long Instruction Word Architectures and the ELI-512** — Joseph A. Fisher · ISCA 1983 · 11pp · [DOI](https://doi.org/10.1145/800046.801649) · [PDF](https://web.archive.org/web/20251213101212id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S12/handouts/papers/p263-fisher.pdf). The founding VLIW paper: expose all the parallelism statically and let the compiler pack very wide instructions — the road-not-taken whose ideas resurface in DSPs, GPUs, and Itanium. → weird-architectures/
 
 12. **Architecture of the IBM System/360** — Amdahl, Blaauw, Brooks · IBM J. R&D 1964 · 15pp · [DOI](https://doi.org/10.1147/rd.82.0087) · [PDF](https://people.eecs.berkeley.edu/~culler/courses/cs252-s05/papers/amdahl.pdf). The founding statement that an instruction set is a durable contract spanning many implementations — the architecture-vs-microarchitecture distinction that organizes the whole field. → important-machines/
 

@@ -16,7 +16,7 @@ dl "https://pages.cs.wisc.edu/~markhill/restricted/isca86_moesi.pdf" "A-Class-of
 dl "https://people.eecs.berkeley.edu/~kubitron/cs258/handouts/papers/p148-lenoski.pdf" "The-Directory-Based-Cache-Coherence-Protocol-for.pdf"
 dl "https://www.csl.cornell.edu/courses/ece5750/laudon.isca97.pdf" "The-SGI-Origin-A-ccNUMA-Highly-Scalable-Server.pdf"
 dl "https://safari.ethz.ch/architecture/fall2024/lib/exe/fetch.php?media=duboismemoryaccessbuffering.pdf" "Memory-Access-Buffering-in-Multiprocessors.pdf"
-dl "https://people.eecs.berkeley.edu/~kubitron/courses/cs252-F03/handouts/papers/p363-adve.pdf" "Weak-Ordering-A-New-Definition.pdf"
+dl "https://web.archive.org/web/20240429223127id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S07/handouts/papers/p363-adve.pdf" "Weak-Ordering-A-New-Definition.pdf"
 dl "https://safari.ethz.ch/architecture/fall2020/lib/exe/fetch.php?media=memory_consistency_and_event_ordering_in_scalable_shared-memory_multiprocessors.pdf" "Memory-Consistency-and-Event-Ordering-in-Scalabl.pdf"
 dl "http://sadve.cs.illinois.edu/Publications/computer96.pdf" "Shared-Memory-Consistency-Models-A-Tutorial.pdf"
 dl "http://rsim.cs.illinois.edu/Pubs/08PLDI.pdf" "Foundations-of-the-C-Concurrency-Memory-Model.pdf"

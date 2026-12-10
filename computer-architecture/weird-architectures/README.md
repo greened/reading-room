@@ -21,7 +21,7 @@ the instruction set itself, until the datapath is all that is left to program.
 ### Machines shaped by a language
 *Begin where hardware bends to fit a programming model — the smallest step off the von Neumann path.*
 
-1. **A New Approach to the Functional Design of a Digital Computer (Burroughs B5000)** — Robert S. Barton · Western Joint IRE-AIEE-ACM 1961 · 5pp · [DOI](https://doi.org/10.1145/1460690.1460736) · [PDF](http://people.eecs.berkeley.edu/~kubitron/courses/cs252-S11/handouts/papers/barton.pdf). The stack machine whose control structure was derived from ALGOL 60 — the ur-example of a language-directed architecture.
+1. **A New Approach to the Functional Design of a Digital Computer (Burroughs B5000)** — Robert S. Barton · Western Joint IRE-AIEE-ACM 1961 · 5pp · [DOI](https://doi.org/10.1145/1460690.1460736) · [PDF](https://web.archive.org/web/20241028160245id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S10/handouts/papers/barton.pdf). The stack machine whose control structure was derived from ALGOL 60 — the ur-example of a language-directed architecture.
 
 2. **Design of a LISP-based microprocessor** — Guy L. Steele, Gerald J. Sussman · CACM 1980 · 18pp · [DOI](https://doi.org/10.1145/359024.359031) · [PDF](http://bitsavers.org/pdf/mit/ai/aim/AIM-514.pdf). Lisp as the instruction set, garbage collection in silicon — "LAMBDA: the ultimate opcode." (PDF is the fuller MIT AI Memo 514.)
 
@@ -40,7 +40,7 @@ the instruction set itself, until the datapath is all that is left to program.
 ### Hand parallelism to the compiler — VLIW / EPIC
 *Keep the program counter, but expose all the parallelism statically so the hardware can stay simple.*
 
-7. **Very Long Instruction Word Architectures and the ELI-512** — Joseph A. Fisher · ISCA 1983 · 11pp · [DOI](https://doi.org/10.1145/800046.801649) · [PDF](https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S09/handouts/papers/p263-fisher.pdf). The founding VLIW paper, and the argument that trace scheduling can fill very wide instructions.
+7. **Very Long Instruction Word Architectures and the ELI-512** — Joseph A. Fisher · ISCA 1983 · 11pp · [DOI](https://doi.org/10.1145/800046.801649) · [PDF](https://web.archive.org/web/20251213101212id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S12/handouts/papers/p263-fisher.pdf). The founding VLIW paper, and the argument that trace scheduling can fill very wide instructions.
 
 8. **EPIC: Explicitly Parallel Instruction Computing** — Michael Schlansker, B. Ramakrishna Rau · IEEE Computer 2000 · 9pp · [DOI](https://doi.org/10.1109/2.820037) · [PDF](https://www.cs.binghamton.edu/~dima/cs522_05/epic.pdf). VLIW reborn with predication and speculation as the philosophy behind Itanium — where handing everything to the compiler met its limits.
    - **Understanding EPIC Architectures and Implementations** — Mark Smotherman · [PDF](https://people.computing.clemson.edu/~mark/464/acmse_epic.pdf). A compact survey that situates EPIC/Itanium against classic VLIW; a companion to the paper above.
@@ -48,7 +48,7 @@ the instruction set itself, until the datapath is all that is left to program.
 ### Decouple and stream the pipeline
 *Instead of one tightly-coupled pipeline, split the machine into cooperating engines and let operands flow as streams.*
 
-9. **Decoupled Access/Execute Computer Architectures** — James E. Smith · ISCA 1982 · 8pp · [DOI](https://doi.org/10.1145/1067649.801719) · [PDF](https://people.eecs.berkeley.edu/~kubitron/courses/cs252-F00/handouts/papers/p231-smith.pdf). Split memory access from execution into two queue-coupled processors so memory latency overlaps compute — the ancestor of modern access/execute decoupling.
+9. **Decoupled Access/Execute Computer Architectures** — James E. Smith · ISCA 1982 · 8pp · [DOI](https://doi.org/10.1145/1067649.801719) · [PDF](https://web.archive.org/web/20240416103517id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-F00/handouts/papers/p231-smith.pdf). Split memory access from execution into two queue-coupled processors so memory latency overlaps compute — the ancestor of modern access/execute decoupling.
 
 10. **The Effectiveness of Decoupling** — Peter L. Bird, Alasdair Rawsthorne, Nigel P. Topham · ICS 1993 · 20pp · [PDF](https://homepages.inf.ed.ac.uk/npt/pubs/ics-93.pdf). The ACRI-1 machine’s *control decoupling*: a third instruction stream runs ahead issuing work to separate access and execute units — extending Smith’s access/execute split to three cooperating processors.
 

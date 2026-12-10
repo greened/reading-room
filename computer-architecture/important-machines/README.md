@@ -94,7 +94,7 @@ depth in the mechanism subtopics; here the focus is the machine as a whole.
 23. **Introducing the IA-64 Architecture** — Huck, Morris, Ross, Knies, Mulder, Zahir · IEEE Micro 2000 · 12pp · [DOI](https://doi.org/10.1109/40.877947) · [PDF](https://pages.cs.wisc.edu/~markhill/restricted/ieeemicro2000_ia64isa.pdf). The other 64-bit answer — a clean-slate HP/Intel ISA (Itanium) that bet on the compiler to expose parallelism explicitly (EPIC), predication, and speculation. The great counterexample: technically bold, commercially eclipsed by evolutionary AMD64.
     - **Understanding EPIC Architectures and Implementations** — Mark Smotherman · [PDF](https://people.computing.clemson.edu/~mark/464/acmse_epic.pdf). 8pp. A clear survey of what EPIC/VLIW promised and why in-order, compiler-scheduled parallelism struggled against out-of-order hardware.
 
-24. **The Alpha 21264 Microprocessor** — R. E. Kessler · IEEE Micro 1999 · 13pp · [DOI](https://doi.org/10.1109/40.755465) · [PDF](https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S10/handouts/papers/alpha-ieee.pdf). An aggressive out-of-order superscalar RISC — a high-water mark for single-thread performance and a canonical microarchitecture case study.
+24. **The Alpha 21264 Microprocessor** — R. E. Kessler · IEEE Micro 1999 · 13pp · [DOI](https://doi.org/10.1109/40.755465) · [PDF](https://web.archive.org/web/20251213101255id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S12/handouts/papers/alpha-ieee.pdf). An aggressive out-of-order superscalar RISC — a high-water mark for single-thread performance and a canonical microarchitecture case study.
 
 <!--html-->
 <div class="why">

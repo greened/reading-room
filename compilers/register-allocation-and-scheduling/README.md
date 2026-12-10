@@ -78,7 +78,7 @@ of doing allocation and scheduling together.
 
 20. **Efficient Instruction Scheduling for a Pipelined Architecture** — Gibbons, Muchnick · PLDI 1986 · 6pp · [DOI](https://doi.org/10.1145/12276.13312) · [PDF](https://dl.acm.org/doi/pdf/10.1145/12276.13312). The classic list-scheduling heuristic for a single basic block — the baseline every scheduler starts from.
 
-21. **Trace Scheduling: A Technique for Global Microcode Compaction** — Joseph A. Fisher · IEEE TC 1981 · 13pp · [DOI](https://doi.org/10.1109/TC.1981.1675827) · [PDF](https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S12/handouts/papers/TraceScheduling.pdf). The founding paper of global scheduling: pick a likely path, schedule it as one big block, and fix up the off-path edges with compensation code.
+21. **Trace Scheduling: A Technique for Global Microcode Compaction** — Joseph A. Fisher · IEEE TC 1981 · 13pp · [DOI](https://doi.org/10.1109/TC.1981.1675827) · [PDF](https://web.archive.org/web/20260421130235id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S12/handouts/papers/TraceScheduling.pdf). The founding paper of global scheduling: pick a likely path, schedule it as one big block, and fix up the off-path edges with compensation code.
 
 22. **Global Instruction Scheduling for Superscalar Machines** — Bernstein, Rodeh · PLDI 1991 · 15pp · [DOI](https://doi.org/10.1145/113445.113466) · [PDF](https://dl.acm.org/doi/pdf/10.1145/113445.113466). Moves instructions across basic-block boundaries guided by the control/data dependence structure — global scheduling made practical for superscalars.
 

@@ -30,7 +30,7 @@ inside memory.
 1. **A New Golden Age for Computer Architecture** — Hennessy, Patterson · CACM 2019 · 13pp · [DOI](https://doi.org/10.1145/3282307) · [PDF](https://www.doc.ic.ac.uk/~wl/teachlocal/arch/papers/cacm19golden-age.pdf). The Turing-lecture manifesto: with general-purpose scaling exhausted, domain-specific architectures are where the gains now live. The framing for this whole topic.
    - **Turing lecture** — [video](https://www.youtube.com/watch?v=ctwj53r07yI). David Patterson delivers the argument in person; the fastest way to absorb the motivation.
 
-2. **Roofline: An Insightful Visual Performance Model for Multicore Architectures** — Williams, Waterman, Patterson · CACM 2009 · 10pp · [DOI](https://doi.org/10.1145/1498765.1498785) · [PDF](https://people.eecs.berkeley.edu/~kubitron/cs252/handouts/papers/RooflineVyNoYellow.pdf). The one model that tells you whether an accelerator is compute-bound or memory-bound, and therefore whether it can possibly help. You will apply it to every chip below.
+2. **Roofline: An Insightful Visual Performance Model for Multicore Architectures** — Williams, Waterman, Patterson · CACM 2009 · 10pp · [DOI](https://doi.org/10.1145/1498765.1498785) · [PDF](https://web.archive.org/web/20210308192852id_/https://people.eecs.berkeley.edu/~kubitron/cs252/handouts/papers/RooflineVyNoYellow.pdf). The one model that tells you whether an accelerator is compute-bound or memory-bound, and therefore whether it can possibly help. You will apply it to every chip below.
 
 ### The systolic idea
 *The single oldest idea in the field; every matrix engine here, the TPU included, is a descendant.*
