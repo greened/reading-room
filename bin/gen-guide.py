@@ -44,13 +44,12 @@ Usage: bin/gen-guide.py <topic-dir> [<css-relative-path>]
 """
 import os, re, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from guide_parse import BOLD, LINK, badge_kind, parse, parse_fields
+
 d = sys.argv[1].rstrip("/")
 css = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith("--") else "../../lib/guide.css"
 lines = open(os.path.join(d, "README.md"), encoding="utf-8").read().splitlines()
-
-LINK = re.compile(r"\[([^\]]+)\]\((https?://(?:[^()\s]|\([^()\s]*\))*)\)")
-PP = re.compile(r"^\s*(\d+)\s*pp\s*$", re.I)
-BOLD = re.compile(r"\*\*(.+?)\*\*")
 
 
 def esc(s):
@@ -73,44 +72,6 @@ def inline(s):
             t = re.sub(r"(?<!\*)\*(?!\s)(.+?)(?<!\s)\*(?!\*)", r"<em>\1</em>", t)
             r.append(t)
     return "".join(r)
-
-
-def badge_kind(label, url):
-    lo, u = label.lower(), url.lower()
-    if "youtube.com" in u or "youtu.be" in u:
-        return "vid", "VIDEO"
-    if "doi.org" in u or lo == "doi":
-        return "web", "DOI"
-    if u.endswith(".pdf") or "arxiv.org" in u or lo in ("pdf", "page", "arxiv", "openai", "tr", "book"):
-        return "pdf", "PDF"
-    return "web", "WEB"
-
-
-def parse_fields(rest):
-    """'— Authors · Venue · 15pp · [L](u) · [L](u). Why.' → (authors, venue, pages, anchors, why)."""
-    rest = re.sub(r"^\s*[—–-]\s*", "", rest.strip())
-    links = list(LINK.finditer(rest))
-    if links:
-        head, why = rest[:links[-1].end()], rest[links[-1].end():]
-    else:
-        head, why = rest, ""
-    why = re.sub(r"^[\.\s·]+", "", why).strip()
-    authors, venue, pages, anchors = "", [], "", []
-    for idx, f in enumerate([x.strip() for x in head.split("·")]):
-        if not f:
-            continue
-        if LINK.search(f):                       # pull links out; keep any leftover text
-            anchors += [(m.group(1), m.group(2)) for m in LINK.finditer(f)]
-            f = LINK.sub("", f).strip(" .·—–-")
-            if not f:
-                continue
-        if PP.match(f):
-            pages = PP.match(f).group(1)
-        elif idx == 0 and not authors:
-            authors = f
-        else:
-            venue.append(f)
-    return authors, " &middot; ".join(esc(v) for v in venue), pages, anchors, why
 
 
 def primary_badge(anchors, pages, book=False):
@@ -152,118 +113,24 @@ def companion_html(raw):
 
 
 # ---- parse -----------------------------------------------------------------
-title, sub, lead, callouts = "Reading list", "", [], []
-blocks = []                       # ordered: ('section',dict) | ('books',list) | ('terms',list) | ('raw',str)
-books, terms = [], []
-cur = None
+doc = parse(lines)
+title, sub, lead, callouts = doc["title"], doc["sub"], doc["lead"], doc["callouts"]
+blocks, books, terms = doc["blocks"], doc["books"], doc["terms"]
 pdfs = []
-mode = "intro"
-i, n = 0, len(lines)
-
-for j in range(n):
-    m = re.match(r"#\s+(.+)$", lines[j])
-    if m:
-        title = m.group(1).strip(); i = j + 1; break
-
-
-def open_section(head, rationale=""):
-    global cur
-    cur = {"head": head, "rationale": rationale, "watch": [], "papers": []}
-    blocks.append(("section", cur))
-    return cur
-
-
-while i < n:
-    line = lines[i]; s = line.strip()
-    indent = len(line) - len(line.lstrip())
-
-    if s == "<!--html-->":
-        buf = []; i += 1
-        while i < n and lines[i].strip() != "<!--/html-->":
-            buf.append(lines[i]); i += 1
-        blocks.append(("raw", "\n".join(buf))); i += 1; continue
-
-    m2 = re.match(r"##\s+(.+)$", line)
-    m3 = re.match(r"###\s+(.+)$", line)
-    if m3:
-        rationale = ""
-        if i + 1 < n:
-            nx = lines[i + 1].strip()
-            if nx.startswith("*") and not nx.startswith("**") and nx.endswith("*"):
-                rationale = nx.strip("*").strip(); i += 1
-        open_section(m3.group(1).strip(), rationale); mode = "body"; i += 1; continue
-    if m2:
-        h = m2.group(1).strip(); hl = h.lower()
-        if hl.startswith(("reading order", "reading list")):
-            mode = "body"; i += 1; continue
-        if hl.startswith(("reference shelf", "books")):
-            mode = "books"; blocks.append(("books", books)); i += 1; continue
-        if hl.startswith(("key terms", "glossary")):
-            mode = "terms"; blocks.append(("terms", terms)); i += 1; continue
-        open_section(h, ""); mode = "body"; i += 1; continue
-
-    if s.startswith(">"):
-        buf = []
-        while i < n and lines[i].strip().startswith(">"):
-            buf.append(re.sub(r"^\s*>\s?", "", lines[i])); i += 1
-        callouts.append(" ".join(x.strip() for x in buf if x.strip())); continue
-
-    bm = re.match(r"\s*-\s+(.*)$", line)   # allow leading indent (nested companions)
-    pm = re.match(r"(\d+)\.\s+(.*)$", line)
-
-    if mode == "books" and bm:
-        body = bm.group(1); tag = ""
-        tm = re.match(r"\*\*(FREE|BUY)\*\*\s+", body)
-        if tm:
-            tag = tm.group(1); body = body[tm.end():]
-        b = BOLD.match(body)
-        bt = b.group(1) if b else body
-        a, v, p, anchors, why = parse_fields(body[b.end():] if b else body)
-        books.append({"tag": tag, "title": bt, "authors": a, "venue": v, "pages": p, "anchors": anchors, "why": why})
-        i += 1; continue
-
-    if mode == "terms" and bm:
-        b = BOLD.match(bm.group(1))
-        if b:
-            terms.append((b.group(1), bm.group(1)[b.end():].lstrip(" —–-").rstrip(".")));
-        i += 1; continue
-
-    if pm or (bm and BOLD.match((bm.group(1) or ""))):
-        raw = pm.group(2) if pm else bm.group(1)
-        if bm and indent >= 2 and cur and cur["papers"]:
-            cur["papers"][-1]["comps"].append(companion_html(raw)); i += 1; continue
-        if bm and indent >= 2 and cur:
-            cur["watch"].append(companion_html(raw)); i += 1; continue
-        if bm and cur and not cur["papers"] and BOLD.match(raw):
-            # top-level bold bullet before papers in a section = watch/companion
-            cur["watch"].append(companion_html(raw)); i += 1; continue
-        if cur is None:
-            open_section("", "")
-        b = BOLD.match(raw)
-        if not b:
-            i += 1; continue
-        a, v, p, anchors, why = parse_fields(raw[b.end():])
-        cur["papers"].append({"title": b.group(1), "authors": a, "venue": v,
-                              "pages": p, "anchors": anchors, "why": why, "comps": []})
-        for l, u in anchors:
+for kind, payload in blocks:
+    if kind != "section":
+        continue
+    payload["watch"] = [companion_html(w) for w in payload["watch"]]
+    for p in payload["papers"]:
+        p["venue"] = " &middot; ".join(esc(v) for v in p["venue"])
+        p["comps"] = [companion_html(c) for c in p["comps"]]
+        for l, u in p["anchors"]:
             # A page or book link is usually a landing page, so fetch only a direct PDF.
             landing = l.lower() in ("page", "book") and not u.lower().endswith(".pdf")
             if badge_kind(l, u)[0] == "pdf" and not landing:
-                pdfs.append((b.group(1), u))
-        i += 1; continue
-
-    if s and mode == "intro":
-        para = [s]
-        while i + 1 < n and lines[i + 1].strip() and not re.match(r"(#|>|-\s|\d+\.\s|<!--)", lines[i + 1].strip()):
-            i += 1; para.append(lines[i].strip())
-        txt = " ".join(para)
-        if not sub:
-            sub = txt
-        else:
-            lead.append(txt)
-        i += 1; continue
-
-    i += 1
+                pdfs.append((p["title"], u))
+for bk in books:
+    bk["venue"] = " &middot; ".join(esc(v) for v in bk["venue"])
 
 # ---- render ----------------------------------------------------------------
 npapers = sum(len(b[1]["papers"]) for b in blocks if b[0] == "section")

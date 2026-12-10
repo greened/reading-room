@@ -4,15 +4,17 @@
 #   make fetch      # run every topic's fetch.sh (downloads papers/books)
 #   make clean      # remove rendered PDFs
 #   make list       # show discovered guides
+#   make test       # run the unit tests
 #
 # A single guide:  make machine-learning/transformers/reading-guide.pdf
 
 RENDER := bin/render.sh
-GUIDES := $(shell find . -name reading-guide.html)
+# tests/ holds golden copies of generated files, not guides.
+GUIDES := $(shell find . -path ./tests -prune -o -name reading-guide.html -print)
 PDFS   := $(GUIDES:.html=.pdf)
-FETCHERS := $(shell find . -name fetch.sh)
+FETCHERS := $(shell find . -path ./tests -prune -o -name fetch.sh -print)
 
-.PHONY: all guides fetch clean list
+.PHONY: all guides fetch clean list test
 all: guides
 guides: $(PDFS)
 
@@ -27,3 +29,6 @@ clean:
 
 list:
 	@echo "guides:"; for g in $(GUIDES); do echo "  $$g"; done
+
+test:
+	python3 -m unittest discover -s tests

@@ -29,9 +29,11 @@ This is the canonical agent guide; `CLAUDE.md` just points here.
     fetch.sh            # GENERATED; downloads the open PDFs into ./pdfs/ (git-ignored)
 bin/
     gen-guide.py        # README.md -> reading-guide.html + fetch.sh
+    guide_parse.py      # parses a topic README.md into plain data
     render.sh           # reading-guide.html -> PDF (headless Chrome; inlines the CSS)
 lib/
     guide.css           # shared print house style
+tests/                  # unit tests (`make test`) and their fixtures
 Makefile                # `make` renders all guides; `make fetch` runs all fetchers
 ```
 
