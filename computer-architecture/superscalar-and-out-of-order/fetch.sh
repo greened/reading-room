@@ -30,5 +30,6 @@ dl "https://microarch.org/micro36/html/pdf/akkary-CheckpointProcessing.pdf" "Che
 dl "https://pages.cs.wisc.edu/~rajwar/papers/asplos04.pdf" "Continual-Flow-Pipelines.pdf"
 dl "https://users.cs.utah.edu/~rajeev/cs7810/papers/manne98.pdf" "Pipeline-Gating-Speculation-Control-for-Energy-R.pdf"
 dl "https://ece552.ece.wisc.edu/mipsr10000.pdf" "The-MIPS-R10000-Superscalar-Microprocessor.pdf"
+dl "https://web.archive.org/web/20251213101255id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S12/handouts/papers/alpha-ieee.pdf" "The-Alpha-21264-Microprocessor.pdf"
 dl "http://www.ecs.umass.edu/ece/koren/ece568/papers/Pentium4.pdf" "The-Microarchitecture-of-the-Pentium-4-Processor.pdf"
 echo "done -> $OUT/"

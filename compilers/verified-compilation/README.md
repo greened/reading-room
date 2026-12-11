@@ -29,7 +29,7 @@ from CompCert's end-to-end proof to equality saturation and stochastic search.
 ### Checking optimizations, not the whole compiler
 *Trade the whole-compiler proof for cheap checks on every transformation — how these ideas reach LLVM.*
 
-6. **Translation Validation** — Pnueli, Siegel, Singerman · TACAS 1998 · 15pp · [DOI](https://doi.org/10.1007/BFb0054170). The founding idea: instead of proving the compiler, prove that *this* run preserved semantics.
+6. **Translation Validation** — Pnueli, Siegel, Singerman · TACAS 1998 · 15pp · [DOI](https://doi.org/10.1007/BFb0054170) · [PDF](https://web.archive.org/web/20130614172549id_/http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.39.8300&rep=rep1&type=pdf). The founding idea: instead of proving the compiler, prove that *this* run preserved semantics.
 
 7. **Automated Soundness Proofs for Dataflow Analyses and Transformations via Local Rules (Rhodium)** — Lerner, Millstein, Rice, Chambers · POPL 2005 · 14pp · [DOI](https://doi.org/10.1145/1040305.1040335) · [PDF](https://cseweb.ucsd.edu/~lerner/papers/rhodium-popl2005.pdf). Optimizations written in a DSL whose soundness is checked once, automatically.
 

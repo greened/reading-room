@@ -38,7 +38,7 @@ throughout.
 
 6. **Characterizations of Reducible Flow Graphs** — Hecht, Ullman · JACM 1974 · 9pp · [DOI](https://doi.org/10.1145/321832.321835) · [PDF](https://dl.acm.org/doi/pdf/10.1145/321832.321835). The equivalent definitions of reducibility (the T1/T2 transformations, dominator back edges) that tell you when the fast methods apply.
 
-7. **Structural Analysis: A New Approach to Flow Analysis** — Micha Sharir · Computer Languages 1980 · 13pp · [DOI](https://doi.org/10.1016/0096-0551(80)90007-7). Syntax-directed elimination that recovers high-level control constructs (if/while/…) from the CFG — the ancestor of region-based analysis and Muchnick's control-tree methods.
+7. **Structural Analysis: A New Approach to Flow Analysis** — Micha Sharir · Computer Languages 1980 · 13pp · [DOI](https://doi.org/10.1016/0096-0551(80)90007-7) · [TR](https://archive.org/download/structuralanalys00shar/structuralanalys00shar.pdf). Syntax-directed elimination that recovers high-level control constructs (if/while/…) from the CFG — the ancestor of region-based analysis and Muchnick's control-tree methods.
 
 ### Dominance
 *SSA construction, loop detection, and structural analysis all rest on dominance; here is how to compute it — first optimally, then simply.*
@@ -68,7 +68,7 @@ throughout.
 ### Out of SSA
 *Real machines have no φ. Leaving SSA correctly — without introducing copies you can't color or schedule — is its own problem.*
 
-16. **Translating Out of Static Single Assignment Form** — Sreedhar, Ju, Gillies, Santhanam · SAS 1999 · 17pp · [DOI](https://doi.org/10.1007/3-540-48294-6_13). The canonical destruction algorithm: handle the "lost copy" and "swap" problems by reasoning about interference among φ-related names.
+16. **Translating Out of Static Single Assignment Form** — Sreedhar, Ju, Gillies, Santhanam · SAS 1999 · 17pp · [DOI](https://doi.org/10.1007/3-540-48294-6_13) · [PDF](https://web.archive.org/web/20250219085533id_/https://www.tjhsst.edu/~rlatimer/papers/sreedharTranslatingOutOfStaticSingleAssignmentForm.pdf). The canonical destruction algorithm: handle the "lost copy" and "swap" problems by reasoning about interference among φ-related names.
 
 17. **Revisiting Out-of-SSA Translation for Correctness, Code Quality and Efficiency** — Boissinot, Darte, Rastello, Dupont de Dinechin, Guillon · CGO 2009 · 12pp · [DOI](https://doi.org/10.1109/CGO.2009.19) · [TR](https://inria.hal.science/inria-00349925v3/document). Corrects subtle bugs in earlier methods and gives a fast, coalescing-aware destruction pass — the version to implement.
 

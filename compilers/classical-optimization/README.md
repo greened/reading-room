@@ -94,7 +94,7 @@ earlier ones.
 ### Specialization: partial evaluation
 *The unifying view — many optimizations above are special cases of precomputing what depends only on known inputs.*
 
-23. **Partial Evaluation of Computation Process—An Approach to a Compiler-Compiler** — Yoshihiko Futamura · Higher-Order and Symbolic Computation 1999 (orig. 1971) · 11pp · [DOI](https://doi.org/10.1023/A:1010095604496). The Futamura projections: specialize an interpreter to a program and you get a compiled program; specialize the specializer and you get a compiler.
+23. **Partial Evaluation of Computation Process—An Approach to a Compiler-Compiler** — Yoshihiko Futamura · Higher-Order and Symbolic Computation 1999 (orig. 1971) · 11pp · [DOI](https://doi.org/10.1023/A:1010095604496) · [PDF](https://web.archive.org/web/20160309161658id_/https://cs.au.dk/~hosc/local/HOSC-12-4-pp381-391.pdf). The Futamura projections: specialize an interpreter to a program and you get a compiled program; specialize the specializer and you get a compiler.
 
 24. **Tutorial Notes on Partial Evaluation** — Charles Consel, Olivier Danvy · POPL 1993 · 9pp · [DOI](https://doi.org/10.1145/158511.158707) · [PDF](https://dl.acm.org/doi/pdf/10.1145/158511.158707). The clearest short entry point: binding-time analysis, the online/offline distinction, and how specialization mechanizes the folding and propagation seen earlier in this list.
 

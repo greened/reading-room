@@ -18,6 +18,7 @@ dl "https://www.cs.utexas.edu/~mckinley/papers/lcpc-1993.pdf" "Maximizing-Loop-P
 dl "https://suif.stanford.edu/papers/lam-asplos91.pdf" "The-Cache-Performance-and-Optimizations-of-Block.pdf"
 dl "http://rsim.cs.uiuc.edu/arch/qual_papers/compilers/allen87.pdf" "Automatic-Translation-of-FORTRAN-Programs-to-Vec.pdf"
 dl "https://groups.csail.mit.edu/cag/slp/SLP-PLDI-2000.pdf" "Exploiting-Superword-Level-Parallelism-with-Mult.pdf"
+dl "https://web.archive.org/web/20240526085903id_/https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.30.8036&rep=rep1&type=pdf" "Some-Efficient-Solutions-to-the-Affine-Schedulin.pdf"
 dl "https://www.ece.lsu.edu/jxr/Publications-pdf/pldi08.pdf" "A-Practical-Automatic-Polyhedral-Parallelizer-an.pdf"
 dl "https://inria.hal.science/inria-00551087/file/BPCB10-CC.pdf" "The-Polyhedral-Model-Is-More-Widely-Applicable-T.pdf"
 dl "https://perso.ens-lyon.fr/christophe.alias/impact2011/impact-07.pdf" "Polly-Polyhedral-Optimization-in-LLVM.pdf"

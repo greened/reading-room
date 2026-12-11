@@ -24,7 +24,7 @@ says why it sits where it does.
 
 2. **A Study of Replacement Algorithms for a Virtual-Storage Computer (MIN)** — László Bélády · IBM Systems Journal 1966 · 24pp · [DOI](https://doi.org/10.1147/sj.52.0078) · [PDF](https://safari.ethz.ch/digitaltechnik/spring2018/lib/exe/fetch.php?media=replacement_algs_vs_computer.pdf). Defines the optimal offline replacement policy (evict the line reused farthest in the future) — the unbeatable bound every real cache policy is measured against.
 
-3. **Evaluation Techniques for Storage Hierarchies** — Mattson, Gecsei, Slutz, Traiger · IBM Systems Journal 1970 · 40pp · [DOI](https://doi.org/10.1147/sj.92.0078). Stack distances and the inclusion property: one pass over a trace yields the miss ratio for *all* cache sizes at once. Still how cache studies are run.
+3. **Evaluation Techniques for Storage Hierarchies** — Mattson, Gecsei, Slutz, Traiger · IBM Systems Journal 1970 · 40pp · [DOI](https://doi.org/10.1147/sj.92.0078) · [PDF](https://bitsavers.org/pdf/ibm/IBM_Systems_Journal/092/ibmsj0902B.pdf). Stack distances and the inclusion property: one pass over a trace yields the miss ratio for *all* cache sizes at once. Still how cache studies are run.
 
 4. **Cache Memories** — Alan Jay Smith · ACM Computing Surveys 1982 · 58pp · [DOI](https://doi.org/10.1145/356887.356892) · [PDF](https://home.engineering.iastate.edu/~zzhang/courses/cpre581-f05/reading/smith-csur82-cache.pdf). The survey that systematized cache design — fetch, placement, replacement, line size, write policy, splits. The single best foundation for everything that follows.
 
@@ -35,7 +35,7 @@ says why it sits where it does.
 
 6. **Improving Direct-Mapped Cache Performance by Adding a Small Fully-Associative Cache and Prefetch Buffers** — Norman P. Jouppi · ISCA 1990 · 10pp · [DOI](https://doi.org/10.1109/ISCA.1990.134547) · [PDF](http://bitsavers.trailing-edge.com/pdf/dec/tech_reports/WRL-TN-14.pdf). Victim caches remove conflict misses cheaply; stream buffers prefetch sequential lines. Two ideas that still ship in real caches.
 
-7. **Effective Hardware-Based Data Prefetching for High-Performance Processors** — Tien-Fu Chen, Jean-Loup Baer · IEEE Trans. Computers 1995 · 15pp · [DOI](https://doi.org/10.1109/12.381947). The Reference Prediction Table: learn per-instruction access *strides* and prefetch ahead of them. The canonical stride prefetcher.
+7. **Effective Hardware-Based Data Prefetching for High-Performance Processors** — Tien-Fu Chen, Jean-Loup Baer · IEEE Trans. Computers 1995 · 15pp · [DOI](https://doi.org/10.1109/12.381947) · [PDF](https://homes.cs.washington.edu/~baer/chenieee.pdf). The Reference Prediction Table: learn per-instruction access *strides* and prefetch ahead of them. The canonical stride prefetcher.
 
 8. **Prefetching Using Markov Predictors** — Doug Joseph, Dirk Grunwald · ISCA 1997 · 12pp · [DOI](https://doi.org/10.1145/264107.264207) · [PDF](https://safari.ethz.ch/architecture/fall2022/lib/exe/fetch.php?media=joseph_isca97.pdf). When accesses aren't strided, learn the *correlation* between misses. The bridge from regular to irregular prefetching.
 

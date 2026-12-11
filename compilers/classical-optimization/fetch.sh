@@ -25,6 +25,7 @@ dl "https://link.springer.com/content/pdf/10.1007/BFb0026428.pdf" "Strength-Redu
 dl "https://web.eecs.umich.edu/~mahlke/courses/583f19/lectures/Nov20/Nov20_slot3_paper.pdf" "Partial-Dead-Code-Elimination.pdf"
 dl "https://csg.csail.mit.edu/pubs/memos/Memo-139/Memo-139-1.pdf" "An-Analysis-of-Inline-Substitution-for-a-Structu.pdf"
 dl "https://web.archive.org/web/20250712093451id_/https://dspace.mit.edu/bitstream/handle/1721.1/5753/AIM-443.pdf" "Debunking-the-Expensive-Procedure-Call-Myth.pdf"
+dl "https://web.archive.org/web/20160309161658id_/https://cs.au.dk/~hosc/local/HOSC-12-4-pp381-391.pdf" "Partial-Evaluation-of-Computation-Process-An-App.pdf"
 dl "https://dl.acm.org/doi/pdf/10.1145/158511.158707" "Tutorial-Notes-on-Partial-Evaluation.pdf"
 dl "https://web.archive.org/web/20240105215100id_/http://itu.dk/people/sestoft/pebook/jonesgomardsestoft.pdf" "Partial-Evaluation-and-Automatic-Program-Generat.pdf"
 echo "done -> $OUT/"

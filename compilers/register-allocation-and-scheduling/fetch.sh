@@ -8,6 +8,7 @@ UAS=('reading-room-fetch' 'Mozilla/5.0')
 dl(){ local u="$1" f="$OUT/$2" ua; for ua in "${UAS[@]}"; do
   if curl -fsSL --connect-timeout 20 --max-time 300 -A "$ua" -o "$f" "$u" && [ "$(head -c4 "$f")" = "%PDF" ]; then echo "ok   $2"; return; fi
   done; echo "FAIL $2"; rm -f "$f"; }
+dl "https://web.cs.ucla.edu/~harryxu/courses/142b/spring18/resource/register_allocation_via_coloring.pdf" "Register-Allocation-via-Coloring.pdf"
 dl "https://web.eecs.umich.edu/~mahlke/courses/583f12/reading/chaitin82.pdf" "Register-Allocation-Spilling-via-Graph-Coloring.pdf"
 dl "https://dl.acm.org/doi/pdf/10.1145/177492.177575" "Improvements-to-Graph-Coloring-Register-Allocati.pdf"
 dl "https://www.cse.iitm.ac.in/~krishna/cs6013/george.pdf" "Iterated-Register-Coalescing.pdf"

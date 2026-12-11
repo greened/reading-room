@@ -25,6 +25,7 @@ dl "https://research.cs.wisc.edu/wpis/papers/toplas98a.pdf" "Solving-Shape-Analy
 dl "https://research.cs.wisc.edu/wpis/papers/toplas02.pdf" "Parametric-Shape-Analysis-via-3-Valued-Logic-TVL.pdf"
 dl "https://link.springer.com/content/pdf/10.1007/11691372_19.pdf" "A-Local-Shape-Analysis-Based-on-Separation-Logic.pdf"
 dl "https://pcousot.github.io/publications/CousotCousot-ICCL-94-IEEE-p95--112-1994.pdf" "Higher-Order-Abstract-Interpretation-and-Applica.pdf"
+dl "https://lirias.kuleuven.be/retrieve/26f0fee8-146a-41ae-805f-58e9a224fa99" "A-Practical-Framework-for-the-Abstract-Interpret.pdf"
 dl "https://link.springer.com/content/pdf/10.1007/3-540-63166-6_10.pdf" "Construction-of-Abstract-State-Graphs-with-PVS.pdf"
 dl "https://orna.cswp.cs.technion.ac.il/wp-content/uploads/sites/72/2022/12/CAV00-automatic-abstraction.pdf" "Counterexample-Guided-Abstraction-Refinement-CEG.pdf"
 dl "https://pcousot.github.io/publications/BlanchetCousotEtAl-PLDI03-USletter.pdf" "A-Static-Analyzer-for-Large-Safety-Critical-Soft.pdf"

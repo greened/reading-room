@@ -20,7 +20,7 @@ of doing allocation and scheduling together.
 ### The graph-coloring foundation
 *Register allocation began as graph coloring — start with the model everything else refines.*
 
-1. **Register Allocation via Coloring** — Chaitin, Auslander, Chandra, Cocke, Hopkins, Markstein · Computer Languages 1981 · 11pp · [DOI](https://doi.org/10.1016/0096-0551(81)90048-5). Cast register assignment as coloring the interference graph — the idea the whole field is built on.
+1. **Register Allocation via Coloring** — Chaitin, Auslander, Chandra, Cocke, Hopkins, Markstein · Computer Languages 1981 · 11pp · [DOI](https://doi.org/10.1016/0096-0551(81)90048-5) · [PDF](https://web.cs.ucla.edu/~harryxu/courses/142b/spring18/resource/register_allocation_via_coloring.pdf). Cast register assignment as coloring the interference graph — the idea the whole field is built on.
 
 2. **Register Allocation & Spilling via Graph Coloring** — Gregory J. Chaitin · SIGPLAN Compiler Construction 1982 · 8pp · [DOI](https://doi.org/10.1145/800230.806984) · [PDF](https://web.eecs.umich.edu/~mahlke/courses/583f12/reading/chaitin82.pdf). The canonical Chaitin allocator: a spill-cost model plus the simplify/spill loop. Read this one closely; it is the reference every later paper argues with.
 

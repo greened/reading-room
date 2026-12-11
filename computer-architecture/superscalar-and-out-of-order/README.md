@@ -90,7 +90,7 @@ melting the clock — and ends in three shipped cores that assemble every idea.
 
 22. **The MIPS R10000 Superscalar Microprocessor** — Kenneth C. Yeager · IEEE Micro 1996 · 13pp · [DOI](https://doi.org/10.1109/40.491460) · [PDF](https://ece552.ece.wisc.edu/mipsr10000.pdf). The first widely shipped commercial OoO core to use a physical register file with map tables and an active list — textbook renaming made real, and the concrete model most courses teach.
 
-23. **The Alpha 21264 Microprocessor** — Richard E. Kessler · IEEE Micro 1999 · 13pp · [DOI](https://doi.org/10.1109/40.755465). A clean, aggressive OoO core: register renaming, a large instruction window, store-sets memory speculation, and a clustered integer datapath.
+23. **The Alpha 21264 Microprocessor** — Richard E. Kessler · IEEE Micro 1999 · 13pp · [DOI](https://doi.org/10.1109/40.755465) · [PDF](https://web.archive.org/web/20251213101255id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S12/handouts/papers/alpha-ieee.pdf). A clean, aggressive OoO core: register renaming, a large instruction window, store-sets memory speculation, and a clustered integer datapath.
     - **Conference version** — [PDF](https://userpages.umbc.edu/~squire/images/alpha21264a.pdf). The 6pp ICCD 1998 precursor ("The Alpha 21264 Microprocessor Architecture"), open access.
 
 24. **The Microarchitecture of the Pentium 4 Processor** — Glenn Hinton et al. · Intel Technology Journal 2001 · 13pp · [PDF](http://www.ecs.umass.edu/ece/koren/ece568/papers/Pentium4.pdf). NetBurst: a very deep pipeline, an execution trace cache, and a double-pumped ALU — the contrasting bet on frequency over width.

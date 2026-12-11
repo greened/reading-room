@@ -76,7 +76,7 @@ proving the analyzer itself correct.
 
 17. **Higher-Order Abstract Interpretation (and Application to Comportment Analysis Generalizing Strictness, Termination, Projection and PER Analysis)** — Patrick Cousot, Radhia Cousot · ICCL 1994 · 18pp · [DOI](https://doi.org/10.1109/ICCL.1994.288389) · [PDF](https://pcousot.github.io/publications/CousotCousot-ICCL-94-IEEE-p95--112-1994.pdf). Lifts the framework to higher-order functional languages, unifying strictness, termination, and projection analyses as one construction.
 
-18. **A Practical Framework for the Abstract Interpretation of Logic Programs** — Maurice Bruynooghe · Journal of Logic Programming 1991 · 34pp · [DOI](https://doi.org/10.1016/0743-1066(91)80001-T). The standard framework for analyzing Prolog-style programs — abstract substitutions and the and/or trees that later powered mode and sharing analyses.
+18. **A Practical Framework for the Abstract Interpretation of Logic Programs** — Maurice Bruynooghe · Journal of Logic Programming 1991 · 34pp · [DOI](https://doi.org/10.1016/0743-1066(91)80001-T) · [PDF](https://lirias.kuleuven.be/retrieve/26f0fee8-146a-41ae-805f-58e9a224fa99). The standard framework for analyzing Prolog-style programs — abstract substitutions and the and/or trees that later powered mode and sharing analyses.
 
 ### Refinement and the model-checking connection
 *Abstraction that is too coarse can be sharpened automatically; this line links abstract interpretation to model checking.*
