@@ -9,25 +9,17 @@
 
 <h1>Machine learning · Agentic AI — the LLM-agent line</h1>
 <p class="sub">An <em>agent</em> is a language model put in a loop: it reasons about a goal, takes an action in some environment, observes the result, and repeats until it is done. The papers below trace how that loop was built up, one capability at a time — first teaching a model to <em>reason</em> in steps, then to <em>act</em> through tools, then to <em>ground</em> itself in retrieved knowledge, then to <em>reflect</em> and <em>remember</em>, and finally to <em>coordinate</em> with other agents — closing with the benchmarks that measure whether any of it works. Read them in that order: each capability assumes the ones before it.</p>
-<p class="tally">25 papers &middot; &asymp; <b>702 pp</b> of primary reading. &nbsp; Legend: <span class="badge b-pdf">PDF</span>open copy (see <span class="file">fetch.sh</span>) &middot; <span class="badge b-web">DOI</span>publisher link only</p>
+<p class="tally">23 papers &middot; &asymp; <b>702 pp</b> of primary reading. &nbsp; Legend: <span class="badge b-pdf">PDF</span>open copy (see <span class="file">fetch.sh</span>) &middot; <span class="badge b-web">DOI</span>publisher link only</p>
 <div class="why"><b>How to read this list.</b> The path is capability-first, not chronological. Start with reasoning (Chain-of-Thought → Tree of Thoughts): everything else is a loop wrapped around a model that can reason. Then read ReAct, which is the hinge of the whole field — it fuses reasoning with acting, and the rest of the tool-use, memory, and multi-agent work elaborates on it. If you read only three, read Chain-of-Thought, ReAct, and Reflexion. For a bird's-eye view first, Lilian Weng's essay below is the single best map of the territory.</div>
 
-<ol class="papers" start="1">
-  <li>
-    <span class="title">Read-first companion</span> &mdash; Lilian Weng,
-    <div class="meta"><span class="badge b-web">WEB</span><a href="https://lilianweng.github.io/posts/2023-06-23-agent/">LLM-Powered Autonomous Agents</a></div>
-    <div class="why-here">The canonical overview: planning, memory, and tool use as the three pillars of an agent. Read it before the papers for the map, and again after for the connections.</div>
-  </li>
-  <li>
-    <span class="title">Read-first companion</span> &mdash; Anthropic,
-    <div class="meta"><span class="badge b-web">WEB</span><a href="https://www.anthropic.com/engineering/building-effective-agents">Building Effective Agents</a></div>
-    <div class="why-here">The practitioner's counterpoint: when a simple workflow beats an autonomous agent, and the handful of patterns that actually pay off.</div>
-  </li>
-</ol>
+<ul class="comp">
+  <li><span class="badge b-web">WEB</span><b>Read-first companion</b> &mdash; Lilian Weng, The canonical overview: planning, memory, and tool use as the three pillars of an agent. Read it before the papers for the map, and again after for the connections. <a href="https://lilianweng.github.io/posts/2023-06-23-agent/">LLM-Powered Autonomous Agents</a></li>
+  <li><span class="badge b-web">WEB</span><b>Read-first companion</b> &mdash; Anthropic, The practitioner's counterpoint: when a simple workflow beats an autonomous agent, and the handful of patterns that actually pay off. <a href="https://www.anthropic.com/engineering/building-effective-agents">Building Effective Agents</a></li>
+</ul>
 
 <h2>Reasoning — the substrate</h2>
 <p class="grouphdr">Everything else is a loop around a model that can reason in steps, so start here.</p>
-<ol class="papers" start="3" style="counter-reset:item 2;">
+<ol class="papers" start="1">
   <li>
     <span class="title">Chain-of-Thought Prompting Elicits Reasoning in Large Language Models</span> &mdash; Wei, Wang, Schuurmans, Bosma, Ichter, Xia, Chi, Le, Zhou
     <div class="meta"><span class="badge b-pdf">PDF&middot;43pp</span>NeurIPS 2022 &middot; <a href="https://arxiv.org/pdf/2201.11903">PDF</a></div>
@@ -47,7 +39,7 @@
 
 <h2>Acting — reasoning that reaches into the world</h2>
 <p class="grouphdr">A reasoner that can only talk is not an agent; here it starts calling tools and observing results. ReAct is the hinge of the whole field.</p>
-<ol class="papers" start="6" style="counter-reset:item 5;">
+<ol class="papers" start="4" style="counter-reset:item 3;">
   <li>
     <span class="title">ReAct: Synergizing Reasoning and Acting in Language Models</span> &mdash; Yao, Zhao, Yu, Du, Shafran, Narasimhan, Cao
     <div class="meta"><span class="badge b-pdf">PDF&middot;33pp</span>ICLR 2023 &middot; <a href="https://arxiv.org/pdf/2210.03629">PDF</a></div>
@@ -84,7 +76,7 @@
 
 <h2>Retrieval augmentation — grounding the reasoner in facts</h2>
 <p class="grouphdr">An agent that reasons and acts still confabulates; retrieval grounds it in an external corpus. Read this before memory — memory is retrieval over the agent's own history.</p>
-<ol class="papers" start="11" style="counter-reset:item 10;">
+<ol class="papers" start="9" style="counter-reset:item 8;">
   <li>
     <span class="title">REALM: Retrieval-Augmented Language Model Pre-Training</span> &mdash; Guu, Lee, Tung, Pasupat, Chang
     <div class="meta"><span class="badge b-pdf">PDF&middot;12pp</span>ICML 2020 &middot; <a href="https://arxiv.org/pdf/2002.08909">PDF</a></div>
@@ -109,7 +101,7 @@
 
 <h2>Reflection &amp; memory — learning within and across episodes</h2>
 <p class="grouphdr">Now the loop learns from its own mistakes and carries state forward. Reflection needs a reasoner (§1) and grounding (§3); memory is retrieval turned inward.</p>
-<ol class="papers" start="15" style="counter-reset:item 14;">
+<ol class="papers" start="13" style="counter-reset:item 12;">
   <li>
     <span class="title">Reflexion: Language Agents with Verbal Reinforcement Learning</span> &mdash; Shinn, Cassano, Berman, Gopinath, Narasimhan, Yao
     <div class="meta"><span class="badge b-pdf">PDF&middot;19pp</span>NeurIPS 2023 &middot; <a href="https://arxiv.org/pdf/2303.11366">PDF</a></div>
@@ -134,7 +126,7 @@
 
 <h2>Planning &amp; multi-agent — many agents, coordinated</h2>
 <p class="grouphdr">A single agent hits limits; here agents plan, argue, and divide labor. This assumes the whole single-agent stack above.</p>
-<ol class="papers" start="19" style="counter-reset:item 18;">
+<ol class="papers" start="17" style="counter-reset:item 16;">
   <li>
     <span class="title">Improving Factuality and Reasoning via Multiagent Debate</span> &mdash; Du, Li, Torralba, Tenenbaum, Mordatch
     <div class="meta"><span class="badge b-pdf">PDF&middot;27pp</span>2023 &middot; <a href="https://arxiv.org/pdf/2305.14325">PDF</a></div>
@@ -157,7 +149,7 @@
 
 <h2>Evaluation &amp; surveys — does any of it actually work?</h2>
 <p class="grouphdr">Capabilities are worth only what they measure; end here to calibrate the claims above and see the field whole.</p>
-<ol class="papers" start="22" style="counter-reset:item 21;">
+<ol class="papers" start="20" style="counter-reset:item 19;">
   <li>
     <span class="title">AgentBench: Evaluating LLMs as Agents</span> &mdash; Liu, Yu, Zhang, Xu, Lei, Lai, Gu, Ding, Men, Yang, Zhang, Deng, Zeng, Du, Zhang, Wang, Shan, Jiang, Tang, Dong
     <div class="meta"><span class="badge b-pdf">PDF&middot;58pp</span>ICLR 2024 &middot; <a href="https://arxiv.org/pdf/2308.03688">PDF</a></div>

@@ -138,11 +138,11 @@ def parse(lines):
                 cur["papers"][-1]["comps"].append(raw); i += 1; continue
             if bm and indent >= 2 and cur:
                 cur["watch"].append(raw); i += 1; continue
-            if bm and cur and not cur["papers"] and BOLD.match(raw):
-                # top-level bold bullet before papers in a section = watch/companion
-                cur["watch"].append(raw); i += 1; continue
             if cur is None:
                 cur = open_section("", "")
+            if bm and not cur["papers"] and BOLD.match(raw):
+                # top-level bold bullet before papers in a section = watch/companion
+                cur["watch"].append(raw); i += 1; continue
             b = BOLD.match(raw)
             if not b:
                 i += 1; continue

@@ -86,6 +86,14 @@ class Parse(unittest.TestCase):
         self.assertEqual((p["title"], p["section"], p["why"]), ("P", "", "Why."))
         self.assertEqual(p["venue"], ["V & W", "2001"])
 
+    def test_bullets_before_any_section_are_companions(self):
+        doc = guide_parse.parse(["# T", "", "- **Read-first companion** — A, [Post](https://x.org/a). Why.",
+                                 "", "### S", "1. **P** — A · V · 2001. Why."])
+        (sec0, sec1) = [s for k, s in doc["blocks"] if k == "section"]
+        self.assertEqual((sec0["head"], sec0["papers"]), ("", []))
+        self.assertTrue(sec0["watch"][0].startswith("**Read-first companion**"))
+        self.assertEqual([p["title"] for p in sec1["papers"]], ["P"])
+
 
 if __name__ == "__main__":
     unittest.main()
