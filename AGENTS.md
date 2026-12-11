@@ -115,7 +115,8 @@ Field rules inside a paper/book/companion line:
 - `Npp` (e.g. `15pp`) → a page count, shown in the badge and summed into the page tally.
 - `[Label](url)` → a link; its kind sets the badge: youtube → VIDEO · `doi.org`/label
   "DOI" → DOI (paywalled) · `*.pdf`/`arxiv.org`/label `pdf|page|arxiv|openai|tr|book` →
-  PDF (open) · else WEB. Open PDFs are collected into `fetch.sh`.
+  PDF (open) · label "PS" → PS (open PostScript) · else WEB. Open copies are collected
+  into `fetch.sh`, which converts a PS copy to PDF when `ps2pdf` is installed.
 - remaining `·`-separated text → authors (first) then venue/date (the `.meta` line).
 - the prose after the last link is the "why" sentence. Numbering is automatic and
   continues across sections — just number `1..N` in document order.
@@ -152,12 +153,15 @@ every paper, try to find one and record it as a `[PDF](url)` alongside the `[DOI
 
 - **Where to look, in order:** the author's own homepage / university page; arXiv; an
   institutional/tech-report repository; a conference's open-access page (USENIX, PMLR,
-  NeurIPS/OpenReview, ACM OpenTOC); a course reading page (`*.edu`); the Internet
-  Archive (`web.archive.org/…id_/…`) for link-rotted PDFs.
+  NeurIPS/OpenReview, ACM OpenTOC); a course reading page (`*.edu`); bitsavers.org
+  for old vendor journals and reports; the Internet Archive
+  (`web.archive.org/…id_/…`) for link-rotted PDFs.
+- **PostScript only:** when the only free copy is a `.ps` file, link it as
+  `[PS](url)`. Verify it as for a PDF, with the bytes starting `%!`.
 - **Never** link sci-hub, libgen, or other pirated mirrors.
 - **Verify every link resolves to the right paper as a PDF** (fetch it; HTTP 200 and
   the bytes start with `%PDF`, not a paywall/abstract/login page). An unverified guess
-  is worse than a DOI. `fetch.sh` only downloads the `[PDF]`-labelled links.
+  is worse than a DOI. `fetch.sh` only downloads the open (PDF and PS) links.
 - Paywalled with no legal open copy → a `[DOI]` link alone (clearly badged).
 
 ## People / voice

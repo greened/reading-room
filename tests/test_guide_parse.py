@@ -95,5 +95,36 @@ class Parse(unittest.TestCase):
         self.assertEqual([p["title"] for p in sec1["papers"]], ["P"])
 
 
+class PostScriptFetch(unittest.TestCase):
+    """A [PS] link is an open copy that fetch.sh converts to PDF."""
+
+    def test_badge(self):
+        self.assertEqual(guide_parse.badge_kind("PS", "https://x.org/p.ps"), ("pdf", "PS"))
+
+    @unittest.skipUnless(shutil.which("ps2pdf"), "needs ps2pdf")
+    def test_fetch_converts_to_pdf(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src = os.path.join(tmp, "p.ps")
+            with open(src, "w") as f:
+                f.write("%!PS-Adobe-3.0\n/Times-Roman findfont 12 scalefont setfont\n"
+                        "72 720 moveto (hello) show showpage\n")
+            topic = os.path.join(tmp, "t")
+            os.mkdir(topic)
+            with open(os.path.join(topic, "README.md"), "w") as f:
+                f.write("# T\n\n### S\n1. **Paper P** — A · V 1990 · [PS](https://x.org/p.ps). Why.\n")
+            subprocess.run([sys.executable, os.path.join(BIN, "gen-guide.py"), topic],
+                           check=True, stdout=subprocess.DEVNULL)
+            fetch = os.path.join(topic, "fetch.sh")
+            with open(fetch) as f:
+                script = f.read()
+            self.assertIn('dlps "https://x.org/p.ps" "Paper-P"', script)
+            with open(fetch, "w") as f:
+                f.write(script.replace("https://x.org/p.ps", "file://" + src))
+            subprocess.run(["bash", fetch], check=True, stdout=subprocess.DEVNULL)
+            with open(os.path.join(topic, "pdfs", "Paper-P.pdf"), "rb") as f:
+                self.assertEqual(f.read(4), b"%PDF")
+            self.assertFalse(os.path.exists(os.path.join(topic, "pdfs", "Paper-P.ps")))
+
+
 if __name__ == "__main__":
     unittest.main()

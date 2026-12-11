@@ -18,6 +18,8 @@ def badge_kind(label, url):
         return "vid", "VIDEO"
     if "doi.org" in u or lo == "doi":
         return "web", "DOI"
+    if lo == "ps":
+        return "pdf", "PS"
     if u.endswith(".pdf") or "arxiv.org" in u or lo in ("pdf", "page", "arxiv", "openai", "tr", "book"):
         return "pdf", "PDF"
     return "web", "WEB"
