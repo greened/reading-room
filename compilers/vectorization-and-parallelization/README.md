@@ -54,7 +54,7 @@ to work-stealing task runtimes and speculative execution.
 ### The polyhedral model
 *One algebraic framework — iteration spaces as polyhedra, transforms as affine maps — that subsumes the ad-hoc transforms above.*
 
-13. **Dataflow Analysis of Array and Scalar References** — Paul Feautrier · IJPP 1991 · 31pp · [DOI](https://doi.org/10.1007/BF01407931). Exact array dataflow: for each array read, *which* write produced the value. The analysis the whole model is built on.
+13. **Dataflow Analysis of Array and Scalar References** — Paul Feautrier · IJPP 1991 · 31pp · [DOI](https://doi.org/10.1007/BF01407931) · [PS](https://web.archive.org/web/20010614100436id_/http://www.prism.uvsq.fr/~paf/dataflow.ps). Exact array dataflow: for each array read, *which* write produced the value. The analysis the whole model is built on.
 
 14. **Some Efficient Solutions to the Affine Scheduling Problem, Part I** — Paul Feautrier · IJPP 1992 · 35pp · [DOI](https://doi.org/10.1007/BF01407835) · [PDF](https://web.archive.org/web/20240526085903id_/https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.30.8036&rep=rep1&type=pdf). Recasts scheduling as parametric linear programming — the mathematical core of polyhedral optimization.
 
@@ -69,7 +69,7 @@ to work-stealing task runtimes and speculative execution.
 ### Auto-parallelization for multiprocessors
 *Scale from one SIMD unit to many cores: find independent iterations, then whole loop nests, then fall back to run-time checks.*
 
-18. **Maximizing Multiprocessor Performance with the SUIF Compiler** — Hall, Anderson, Amarasinghe, Murphy, Liao, Bugnion, Lam · IEEE Computer 1996 · 6pp · [DOI](https://doi.org/10.1109/2.546613). The end-to-end system view: how dependence, transforms, and interprocedural analysis combine to auto-parallelize real programs.
+18. **Maximizing Multiprocessor Performance with the SUIF Compiler** — Hall, Anderson, Amarasinghe, Murphy, Liao, Bugnion, Lam · IEEE Computer 1996 · 6pp · [DOI](https://doi.org/10.1109/2.546613) · [PS](https://web.archive.org/web/20210428235121id_/https://suif.stanford.edu/papers/hall96.ps). The end-to-end system view: how dependence, transforms, and interprocedural analysis combine to auto-parallelize real programs.
 
 19. **Maximizing Parallelism and Minimizing Synchronization with Affine Partitions** — Lim, Lam · Parallel Computing 1998 · 31pp · [DOI](https://doi.org/10.1016/S0167-8191(98)00021-0) · [PDF](https://suif.stanford.edu/papers/lim98.pdf). Loop parallelization as affine partitioning — the generalization of unimodular transforms to whole loop nests across processors.
 

@@ -33,7 +33,7 @@ of doing allocation and scheduling together.
 
 5. **Iterated Register Coalescing** — George, Appel · ACM TOPLAS 1996 · 25pp · [DOI](https://doi.org/10.1145/229542.229546) · [PDF](https://www.cse.iitm.ac.in/~krishna/cs6013/george.pdf). Interleaves conservative coalescing with simplification so copies are removed without introducing spills — the coalescing method most compilers still describe.
 
-6. **Optimistic Register Coalescing** — Park, Moon · PACT 1998 · 9pp · [DOI](https://doi.org/10.1109/PACT.1998.727246). Coalesce aggressively, then give back the moves that cause spills — recovering most of aggressive coalescing's wins while keeping iterated coalescing's safety.
+6. **Optimistic Register Coalescing** — Park, Moon · PACT 1998 · 9pp · [DOI](https://doi.org/10.1109/PACT.1998.727246) · [PS](https://web.archive.org/web/20010605081936id_/http://altair.snu.ac.kr:80/~jp/publications/jp-pact98.ps). Coalesce aggressively, then give back the moves that cause spills — recovering most of aggressive coalescing's wins while keeping iterated coalescing's safety.
 
 ### Spilling as its own problem
 *Once coloring worked, where and how to spill became the real quality bottleneck.*

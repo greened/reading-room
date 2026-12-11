@@ -8,6 +8,11 @@ UAS=('reading-room-fetch' 'Mozilla/5.0')
 dl(){ local u="$1" f="$OUT/$2" ua; for ua in "${UAS[@]}"; do
   if curl -fsSL --connect-timeout 20 --max-time 300 -A "$ua" -o "$f" "$u" && [ "$(head -c4 "$f")" = "%PDF" ]; then echo "ok   $2"; return; fi
   done; echo "FAIL $2"; rm -f "$f"; }
+# Converts a PostScript copy to PDF when ps2pdf is installed, else keeps the .ps.
+dlps(){ local u="$1" f="$OUT/$2.ps" ua; for ua in "${UAS[@]}"; do
+  if curl -fsSL --connect-timeout 20 --max-time 300 -A "$ua" -o "$f" "$u" && [ "$(head -c2 "$f")" = "%!" ]; then
+    if command -v ps2pdf >/dev/null && ps2pdf "$f" "$OUT/$2.pdf"; then rm -f "$f"; echo "ok   $2.pdf"; else echo "ok   $2.ps"; fi; return
+  fi; done; echo "FAIL $2.ps"; rm -f "$f"; }
 dl "https://people.cs.rutgers.edu/~uli/cs516/spring2020/readings/PracticalDependenceTesting-PLDI1991.pdf" "Practical-Dependence-Testing.pdf"
 dl "http://www.cs.umd.edu/~pugh/papers/omega.pdf" "The-Omega-Test-a-Fast-and-Practical-Integer-Prog.pdf"
 dl "https://web.archive.org/web/20240425061250id_/http://polaris.cs.uiuc.edu/~padua/cs320/p1184-padua.pdf" "Advanced-Compiler-Optimizations-for-Supercompute.pdf"
@@ -18,10 +23,12 @@ dl "https://www.cs.utexas.edu/~mckinley/papers/lcpc-1993.pdf" "Maximizing-Loop-P
 dl "https://suif.stanford.edu/papers/lam-asplos91.pdf" "The-Cache-Performance-and-Optimizations-of-Block.pdf"
 dl "http://rsim.cs.uiuc.edu/arch/qual_papers/compilers/allen87.pdf" "Automatic-Translation-of-FORTRAN-Programs-to-Vec.pdf"
 dl "https://groups.csail.mit.edu/cag/slp/SLP-PLDI-2000.pdf" "Exploiting-Superword-Level-Parallelism-with-Mult.pdf"
+dlps "https://web.archive.org/web/20010614100436id_/http://www.prism.uvsq.fr/~paf/dataflow.ps" "Dataflow-Analysis-of-Array-and-Scalar-References"
 dl "https://web.archive.org/web/20240526085903id_/https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.30.8036&rep=rep1&type=pdf" "Some-Efficient-Solutions-to-the-Affine-Schedulin.pdf"
 dl "https://www.ece.lsu.edu/jxr/Publications-pdf/pldi08.pdf" "A-Practical-Automatic-Polyhedral-Parallelizer-an.pdf"
 dl "https://inria.hal.science/inria-00551087/file/BPCB10-CC.pdf" "The-Polyhedral-Model-Is-More-Widely-Applicable-T.pdf"
 dl "https://perso.ens-lyon.fr/christophe.alias/impact2011/impact-07.pdf" "Polly-Polyhedral-Optimization-in-LLVM.pdf"
+dlps "https://web.archive.org/web/20210428235121id_/https://suif.stanford.edu/papers/hall96.ps" "Maximizing-Multiprocessor-Performance-with-the-S"
 dl "https://suif.stanford.edu/papers/lim98.pdf" "Maximizing-Parallelism-and-Minimizing-Synchroniz.pdf"
 dl "https://www.csd.uwo.ca/~mmorenom/CS433-CS9624/Resources/Scheduling_multithreaded_computations_by_work_stealing.pdf" "Scheduling-Multithreaded-Computations-by-Work-St.pdf"
 dl "https://pages.cs.wisc.edu/~markhill/restricted/pldi98_cilk.pdf" "The-Implementation-of-the-Cilk-5-Multithreaded-L.pdf"
