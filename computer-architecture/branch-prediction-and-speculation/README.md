@@ -82,7 +82,7 @@ flow entirely — into data values, addresses, and whole speculative threads.
 
 21. **The Predictability of Data Values** — Yiannakis Sazeides, James E. Smith · MICRO 1997 · 11pp · [DOI](https://doi.org/10.1109/MICRO.1997.645815) · [PDF](https://web.archive.org/web/20221207132651id_/https://people.eecs.berkeley.edu/~kubitron/cs252/handouts/papers/smith_value.pdf). Classifies value predictability (last-value, stride, context) — the taxonomy that grounds every value predictor.
 
-22. **Speculative Execution via Address Prediction and Data Prefetching** — José González, Antonio González · ICS 1997 · 8pp · [DOI](https://doi.org/10.1145/263580.263631). Predict a load's *address* early to prefetch and speculatively execute past it — control speculation's data-side cousin.
+22. **Speculative Execution via Address Prediction and Data Prefetching** — José González, Antonio González · ICS 1997 · 8pp · [DOI](https://doi.org/10.1145/263580.263631) · [PDF](https://dl.acm.org/doi/pdf/10.1145/263580.263631). Predict a load's *address* early to prefetch and speculatively execute past it — control speculation's data-side cousin.
 
 ### Speculation at thread granularity
 *Push speculation past the basic block to whole tasks executed in parallel.*

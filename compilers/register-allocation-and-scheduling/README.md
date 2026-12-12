@@ -24,7 +24,7 @@ of doing allocation and scheduling together.
 
 2. **Register Allocation & Spilling via Graph Coloring** — Gregory J. Chaitin · SIGPLAN Compiler Construction 1982 · 8pp · [DOI](https://doi.org/10.1145/800230.806984) · [PDF](https://web.eecs.umich.edu/~mahlke/courses/583f12/reading/chaitin82.pdf). The canonical Chaitin allocator: a spill-cost model plus the simplify/spill loop. Read this one closely; it is the reference every later paper argues with.
 
-3. **Register Allocation via Hierarchical Graph Coloring** — Callahan, Koblenz · PLDI 1991 · 12pp · [DOI](https://doi.org/10.1145/113445.113462). Colors a tree of tiles following program structure, so spill decisions land where the value is actually cold — an early move toward live-range splitting.
+3. **Register Allocation via Hierarchical Graph Coloring** — Callahan, Koblenz · PLDI 1991 · 12pp · [DOI](https://doi.org/10.1145/113445.113462) · [PDF](https://dl.acm.org/doi/pdf/10.1145/113445.113462). Colors a tree of tiles following program structure, so spill decisions land where the value is actually cold — an early move toward live-range splitting.
 
 ### Coloring, refined: coalescing and optimistic spilling
 *A decade of fixes turned Chaitin's model into a production-quality allocator.*
@@ -38,7 +38,7 @@ of doing allocation and scheduling together.
 ### Spilling as its own problem
 *Once coloring worked, where and how to spill became the real quality bottleneck.*
 
-7. **Spill Code Minimization via Interference Region Spilling** — Bergner, Dahl, Engebretsen, O'Keefe · PLDI 1997 · 9pp · [DOI](https://doi.org/10.1145/258915.258941). Spills only over the region where a live range actually interferes, rather than everywhere — much less spill code for the same coloring.
+7. **Spill Code Minimization via Interference Region Spilling** — Bergner, Dahl, Engebretsen, O'Keefe · PLDI 1997 · 9pp · [DOI](https://doi.org/10.1145/258915.258941) · [PDF](https://dl.acm.org/doi/pdf/10.1145/258915.258941). Spills only over the region where a live range actually interferes, rather than everywhere — much less spill code for the same coloring.
 
 8. **Optimal Spilling for CISC Machines with Few Registers** — Appel, George · PLDI 2001 · 26pp · [DOI](https://doi.org/10.1145/381694.378854) · [PDF](https://www.cs.princeton.edu/~appel/papers/spill.pdf). Splits the problem in two — an ILP finds optimal spill/live-range-split placement, then coloring handles the rest — and shows how much Chaitin-style spilling leaves on the table.
 
@@ -60,7 +60,7 @@ of doing allocation and scheduling together.
 ### Allocation as numerical optimization: PBQP
 *For irregular, aliased register files, recast the whole assignment as one combinatorial optimization.*
 
-15. **Register Allocation for Irregular Architectures** — Scholz, Eckstein · LCTES 2002 · 10pp · [DOI](https://doi.org/10.1145/513829.513854). Models allocation, coalescing, and awkward register constraints together as a Partitioned Boolean Quadratic Problem (PBQP) — a good fit for embedded and DSP targets.
+15. **Register Allocation for Irregular Architectures** — Scholz, Eckstein · LCTES 2002 · 10pp · [DOI](https://doi.org/10.1145/513829.513854) · [PDF](https://dl.acm.org/doi/pdf/10.1145/513829.513854). Models allocation, coalescing, and awkward register constraints together as a Partitioned Boolean Quadratic Problem (PBQP) — a good fit for embedded and DSP targets.
 
 16. **Nearly Optimal Register Allocation with PBQP** — Hames, Scholz · JMLC 2006 · 16pp · [DOI](https://doi.org/10.1007/11860990_21) · [PDF](https://web.archive.org/web/20200110073019id_/http://www.it.usyd.edu.au:80/~scholz/publications/jmlc06b.pdf). A practical PBQP solver that gets close to optimal in reasonable time — the version that later shipped as an LLVM allocator.
 
@@ -99,7 +99,7 @@ of doing allocation and scheduling together.
 
 27. **Code Scheduling and Register Allocation in Large Basic Blocks** — Goodman, Hsu · ICS 1988 · 11pp · [DOI](https://doi.org/10.1145/55364.55407) · [PDF](https://dl.acm.org/doi/pdf/10.1145/55364.55407). Names the tension — scheduling for latency raises register pressure — and switches strategy based on how many registers are free.
 
-28. **Register Allocation with Instruction Scheduling: A New Approach** — Shlomit S. Pinter · PLDI 1993 · 10pp · [DOI](https://doi.org/10.1145/155090.155114). Builds a combined "parallelizable interference graph" so allocation preserves scheduling freedom — a principled attempt to solve both at once.
+28. **Register Allocation with Instruction Scheduling: A New Approach** — Shlomit S. Pinter · PLDI 1993 · 10pp · [DOI](https://doi.org/10.1145/155090.155114) · [PDF](https://dl.acm.org/doi/pdf/10.1145/155090.155114). Builds a combined "parallelizable interference graph" so allocation preserves scheduling freedom — a principled attempt to solve both at once.
 
 ## Reference shelf — books
 

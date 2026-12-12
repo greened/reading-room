@@ -19,6 +19,7 @@ dl "https://www.cs.binghamton.edu/~dima/cs522_05/epic.pdf" "EPIC-Explicitly-Para
 dl "https://web.archive.org/web/20240416103517id_/https://people.eecs.berkeley.edu/~kubitron/courses/cs252-F00/handouts/papers/p231-smith.pdf" "Decoupled-Access-Execute-Computer-Architectures.pdf"
 dl "https://homepages.inf.ed.ac.uk/npt/pubs/ics-93.pdf" "The-Effectiveness-of-Decoupling.pdf"
 dl "https://dl.acm.org/doi/pdf/10.1145/44571.44577" "The-WM-Computer-Architecture.pdf"
+dl "https://dl.acm.org/doi/pdf/10.1145/125826.126159" "MOVE-A-Framework-for-High-Performance-Processor.pdf"
 dl "https://www.eecs.harvard.edu/~htk/publication/1982-kung-why-systolic-architecture.pdf" "Why-Systolic-Architectures.pdf"
 dl "https://www.cs.auckland.ac.nz/courses/compsci703s1c/resources/Bouknight-ILIAC-IV.pdf" "The-ILLIAC-IV-System.pdf"
 dl "http://cva.stanford.edu/classes/cs99s/papers/hillis-steele-data-parallel-algorithms.pdf" "Data-Parallel-Algorithms.pdf"

@@ -21,7 +21,7 @@ depth in the mechanism subtopics; here the focus is the machine as a whole.
 
 1. **Architecture of the IBM System/360** — Amdahl, Blaauw, Brooks · IBM J. R&D 1964 · 15pp · [DOI](https://doi.org/10.1147/rd.82.0087) · [PDF](https://people.eecs.berkeley.edu/~culler/courses/cs252-s05/papers/amdahl.pdf). ISA-as-durable-contract: one architecture spanning a whole line of models, from cheap to fast. The founding statement of the idea.
 
-2. **Design Objectives for the IBM Stretch Computer** — S. W. Dunwell · Eastern JCC 1957 · 3pp · [DOI](https://doi.org/10.1145/1455533.1455540). The ambitious 7030 whose overreach and lessons — pipelining, instruction lookahead, interrupts, the 8-bit byte — fed directly into System/360.
+2. **Design Objectives for the IBM Stretch Computer** — S. W. Dunwell · Eastern JCC 1957 · 3pp · [DOI](https://doi.org/10.1145/1455533.1455540) · [PDF](https://dl.acm.org/doi/pdf/10.1145/1455533.1455540). The ambitious 7030 whose overreach and lessons — pipelining, instruction lookahead, interrupts, the 8-bit byte — fed directly into System/360.
    - **The Engineering Design of the Stretch Computer** — Erich Bloch · [PDF](https://www.bitsavers.org/pdf/ibm/7030/Bloch_EngrDesOfStretch_1959.pdf). 11pp. The companion engineering account of how Stretch was actually built.
 
 ### 2 · Making memory an abstraction

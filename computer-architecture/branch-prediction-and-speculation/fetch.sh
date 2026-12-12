@@ -29,5 +29,6 @@ dl "https://ftp.cs.wisc.edu/sohi/papers/1996/micro.confidence.pdf" "Assigning-Co
 dl "https://pharm.ece.wisc.edu/mikko/oldpapers/asplos7.pdf" "Value-Locality-and-Load-Value-Prediction.pdf"
 dl "https://pharm.ece.wisc.edu/mikko/oldpapers/micro29.pdf" "Exceeding-the-Dataflow-Limit-via-Value-Predictio.pdf"
 dl "https://web.archive.org/web/20221207132651id_/https://people.eecs.berkeley.edu/~kubitron/cs252/handouts/papers/smith_value.pdf" "The-Predictability-of-Data-Values.pdf"
+dl "https://dl.acm.org/doi/pdf/10.1145/263580.263631" "Speculative-Execution-via-Address-Prediction-and.pdf"
 dl "https://ftp.cs.wisc.edu/sohi/papers/1995/isca.multiscalar.pdf" "Multiscalar-Processors.pdf"
 echo "done -> $OUT/"

@@ -14,6 +14,8 @@ dl "https://www.cs.cornell.edu/courses/cs711/2005fa/papers/steensgaard-popl96.pd
 dl "https://www.cs.utexas.edu/~pingali/CS380C/2007fa/papers/popl97.pdf" "Fast-and-Accurate-Flow-Insensitive-Points-to-Ana.pdf"
 dl "http://web.cs.ucla.edu/~palsberg/course/purdue/cs661/F01/papers/das-pldi00.pdf" "Unification-Based-Pointer-Analysis-with-Directio.pdf"
 dl "https://dl.acm.org/doi/pdf/10.1145/143095.143137" "A-Safe-Approximate-Algorithm-for-Interprocedural.pdf"
+dl "https://dl.acm.org/doi/pdf/10.1145/158511.158639" "Efficient-Flow-Sensitive-Interprocedural-Computa.pdf"
+dl "https://dl.acm.org/doi/pdf/10.1145/178243.178264" "Context-Sensitive-Interprocedural-Points-to-Anal.pdf"
 dl "https://theory.stanford.edu/~aiken/publications/papers/pldi98a.pdf" "Partial-Online-Cycle-Elimination-in-Inclusion-Co.pdf"
 dl "http://web.cs.ucla.edu/~palsberg/course/purdue/cs661/F01/papers/heintze-tardieu-pldi01.pdf" "Ultra-fast-Aliasing-Analysis-using-CLA-a-million.pdf"
 dl "https://www.cs.utexas.edu/~lin/papers/pldi07.pdf" "The-Ant-and-the-Grasshopper-Fast-and-Accurate-Po.pdf"

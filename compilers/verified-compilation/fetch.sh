@@ -20,6 +20,7 @@ dl "https://users.cs.utah.edu/~regehr/papers/pldi15.pdf" "Provably-Correct-Peeph
 dl "https://web.ist.utl.pt/nuno.lopes/pubs/alive2-pldi21.pdf" "Alive2-Bounded-Translation-Validation-for-LLVM.pdf"
 dl "https://arxiv.org/pdf/2004.03082" "egg-Fast-and-Extensible-Equality-Saturation.pdf"
 dl "https://web.stanford.edu/class/cs343/resources/superoptimizer.pdf" "Superoptimizer-A-Look-at-the-Smallest-Program.pdf"
+dl "https://dl.acm.org/doi/pdf/10.1145/512529.512566" "Denali-A-Goal-directed-Superoptimizer.pdf"
 dl "https://theory.stanford.edu/~aiken/publications/papers/asplos06.pdf" "Automatic-Generation-of-Peephole-Superoptimizers.pdf"
 dl "https://theory.stanford.edu/~aiken/publications/papers/asplos13.pdf" "Stochastic-Superoptimization-STOKE.pdf"
 dl "https://arxiv.org/pdf/1711.04422" "Souper-A-Synthesizing-Superoptimizer.pdf"

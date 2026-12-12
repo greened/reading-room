@@ -46,7 +46,7 @@ from CompCert's end-to-end proof to equality saturation and stochastic search.
 
 12. **Superoptimizer — A Look at the Smallest Program** — Henry Massalin · ASPLOS 1987 · 5pp · [DOI](https://doi.org/10.1145/36206.36194) · [PDF](https://web.stanford.edu/class/cs343/resources/superoptimizer.pdf). The original: exhaustively search for the shortest instruction sequence with a given behavior.
 
-13. **Denali: A Goal-directed Superoptimizer** — Joshi, Nelson, Randall · PLDI 2002 · 11pp · [DOI](https://doi.org/10.1145/512529.512566). Superoptimization driven by a matching engine and a theorem prover rather than brute force.
+13. **Denali: A Goal-directed Superoptimizer** — Joshi, Nelson, Randall · PLDI 2002 · 11pp · [DOI](https://doi.org/10.1145/512529.512566) · [PDF](https://dl.acm.org/doi/pdf/10.1145/512529.512566). Superoptimization driven by a matching engine and a theorem prover rather than brute force.
 
 14. **Automatic Generation of Peephole Superoptimizers** — Bansal, Aiken · ASPLOS 2006 · 10pp · [DOI](https://doi.org/10.1145/1168857.1168906) · [PDF](https://theory.stanford.edu/~aiken/publications/papers/asplos06.pdf). Learns a peephole optimizer offline by superoptimizing over harvested code.
 

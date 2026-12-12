@@ -52,7 +52,7 @@ earlier ones.
 
 9. **Detecting Equality of Variables in Programs** — Bowen Alpern, Mark Wegman, Kenneth Zadeck · POPL 1988 · 11pp · [DOI](https://doi.org/10.1145/73560.73561) · [PDF](http://rsim.cs.illinois.edu/arch/qual_papers/compilers/alpern88.pdf). Congruence partitioning over the SSA value graph — the formal basis of global value numbering.
 
-10. **Global Value Numbers and Redundant Computations** — Barry Rosen, Mark Wegman, Kenneth Zadeck · POPL 1988 · 16pp · [DOI](https://doi.org/10.1145/73560.73562). GVN detecting equivalent expressions and the second-order redundancy that simpler CSE misses.
+10. **Global Value Numbers and Redundant Computations** — Barry Rosen, Mark Wegman, Kenneth Zadeck · POPL 1988 · 16pp · [DOI](https://doi.org/10.1145/73560.73562) · [PDF](https://dl.acm.org/doi/pdf/10.1145/73560.73562). GVN detecting equivalent expressions and the second-order redundancy that simpler CSE misses.
 
 11. **Value Numbering** — Preston Briggs, Keith Cooper, Taylor Simpson · Software—Practice & Experience 1997 · 24pp · [PDF](https://www.cs.tufts.edu/~nr/cs257/archive/keith-cooper/value-numbering.pdf). The practical account: hash-based local, dominator-based, and SCC-based value numbering, and how they trade cost against what they catch.
     - **Engineering a Compiler** — [page](https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0). Cooper and Torczon's chapters on value numbering are the gentlest on-ramp to this line of work.
@@ -66,14 +66,14 @@ earlier ones.
 
 14. **Effective Partial Redundancy Elimination** — Preston Briggs, Keith Cooper · PLDI 1994 · 12pp · [DOI](https://doi.org/10.1145/178243.178257) · [PDF](https://web.archive.org/web/20100615051335id_/http://llvm.cs.uiuc.edu/~vadve/CS526/public_html/Papers/effectivepre.pldi94.pdf). Global reassociation and value numbering *before* PRE reshape expressions so more redundancies become visible — the preprocessing that makes lazy code motion pay off in practice.
 
-15. **Global Code Motion / Global Value Numbering** — Cliff Click · PLDI 1995 · 12pp · [DOI](https://doi.org/10.1145/207110.207154). Separates *what value to compute* from *where to schedule it*; the SSA-era standard for hoisting and sinking.
+15. **Global Code Motion / Global Value Numbering** — Cliff Click · PLDI 1995 · 12pp · [DOI](https://doi.org/10.1145/207110.207154) · [PDF](https://dl.acm.org/doi/pdf/10.1145/207110.207154). Separates *what value to compute* from *where to schedule it*; the SSA-era standard for hoisting and sinking.
 
 16. **Value-Based Partial Redundancy Elimination** — Thomas VanDrunen, Antony Hosking · CC 2004 · 18pp · [DOI](https://doi.org/10.1007/978-3-540-24723-4_12) · [PDF](https://link.springer.com/content/pdf/10.1007/978-3-540-24723-4_12.pdf). GVN-PRE: fuses the two idioms above, eliminating a redundancy whenever *some equal value* is already available, not just a syntactically identical expression — the form of PRE in LLVM's lineage.
 
 ### Strength reduction
 *Trade an expensive operation for a cheap one along an induction variable — first classically, then in SSA, then as a special case of PRE.*
 
-17. **An Algorithm for Reduction of Operator Strength** — John Cocke, Ken Kennedy · CACM 1977 · 7pp · [DOI](https://doi.org/10.1145/359863.359888). Replaces loop induction-variable multiplies with additions — the classic strength reduction.
+17. **An Algorithm for Reduction of Operator Strength** — John Cocke, Ken Kennedy · CACM 1977 · 7pp · [DOI](https://doi.org/10.1145/359863.359888) · [PDF](https://dl.acm.org/doi/pdf/10.1145/359863.359888). Replaces loop induction-variable multiplies with additions — the classic strength reduction.
 
 18. **Operator Strength Reduction** — Keith Cooper, Taylor Simpson, Christopher Vick · ACM TOPLAS 2001 · 23pp · [DOI](https://doi.org/10.1145/504709.504710) · [PDF](https://www.cs.rice.edu/~keith/Publications/OSR.pdf). The modern SSA-based reformulation, driven by the value graph and far simpler to implement.
 

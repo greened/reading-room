@@ -50,7 +50,7 @@ throughout.
 ### SSA form — construction
 *The representation that made sparse analysis routine: one definition per name, joined at merges by φ. First the idea, then how to place φ efficiently, then how to build it in practice.*
 
-10. **Global Value Numbers and Redundant Computations** — Rosen, Wegman, Zadeck · POPL 1988 · 16pp · [DOI](https://doi.org/10.1145/73560.73562). Introduced static single assignment form and used it to find value-equivalent redundancy — SSA's debut.
+10. **Global Value Numbers and Redundant Computations** — Rosen, Wegman, Zadeck · POPL 1988 · 16pp · [DOI](https://doi.org/10.1145/73560.73562) · [PDF](https://dl.acm.org/doi/pdf/10.1145/73560.73562). Introduced static single assignment form and used it to find value-equivalent redundancy — SSA's debut.
 
 11. **Efficiently Computing SSA Form and the Control Dependence Graph** — Cytron, Ferrante, Rosen, Wegman, Zadeck · ACM TOPLAS 1991 · 40pp · [DOI](https://doi.org/10.1145/115372.115320) · [PDF](https://web.eecs.umich.edu/~mahlke/courses/583f23/reading/cytron_toplas_91.pdf). The dominance-frontier construction that made SSA cheap to build; the paper that made SSA the standard IR.
 

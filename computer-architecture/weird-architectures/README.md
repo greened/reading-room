@@ -54,7 +54,7 @@ the instruction set itself, until the datapath is all that is left to program.
 
 11. **The WM Computer Architecture** — Wm. A. Wulf · SIGARCH CAN 1988 · 15pp · [DOI](https://doi.org/10.1145/44571.44577) · [PDF](https://dl.acm.org/doi/pdf/10.1145/44571.44577). Takes decoupling further: operand streams are first-class, and the ISA reads and writes queues rather than registers.
 
-12. **MOVE: A Framework for High-Performance Processor Design** — Henk Corporaal, Hans Mulder · Supercomputing 1991 · 10pp · [DOI](https://doi.org/10.1145/125826.126159). Transport-triggered architectures — the program schedules data *movement* over buses, and computation is a side effect of moving operands to a function unit.
+12. **MOVE: A Framework for High-Performance Processor Design** — Henk Corporaal, Hans Mulder · Supercomputing 1991 · 10pp · [DOI](https://doi.org/10.1145/125826.126159) · [PDF](https://dl.acm.org/doi/pdf/10.1145/125826.126159). Transport-triggered architectures — the program schedules data *movement* over buses, and computation is a side effect of moving operands to a function unit.
 
 13. **Why Systolic Architectures?** — H. T. Kung · IEEE Computer 1982 · 10pp · [DOI](https://doi.org/10.1109/MC.1982.1653825) · [PDF](https://www.eecs.harvard.edu/~htk/publication/1982-kung-why-systolic-architecture.pdf). Arrays of simple cells rhythmically pumping data through each other — the paradigm behind today's ML matrix engines.
 

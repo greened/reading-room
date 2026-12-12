@@ -17,6 +17,7 @@ dl "https://dl.acm.org/doi/pdf/10.1145/321832.321835" "Characterizations-of-Redu
 dl "https://archive.org/download/structuralanalys00shar/structuralanalys00shar.pdf" "Structural-Analysis-A-New-Approach-to-Flow-Analy.pdf"
 dl "https://www.cs.princeton.edu/courses/archive/spr03/cs423/download/dominators.pdf" "A-Fast-Algorithm-for-Finding-Dominators-in-a-Flo.pdf"
 dl "https://c9x.me/compile/bib/quickdom.pdf" "A-Simple-Fast-Dominance-Algorithm.pdf"
+dl "https://dl.acm.org/doi/pdf/10.1145/73560.73562" "Global-Value-Numbers-and-Redundant-Computations.pdf"
 dl "https://web.eecs.umich.edu/~mahlke/courses/583f23/reading/cytron_toplas_91.pdf" "Efficiently-Computing-SSA-Form-and-the-Control-D.pdf"
 dl "https://www.cs.wustl.edu/~cytron/cse531/Resources/Papers/sprsdf.pdf" "Automatic-Construction-of-Sparse-Data-Flow-Evalu.pdf"
 dl "https://c9x.me/compile/bib/braun13cc.pdf" "Simple-and-Efficient-Construction-of-Static-Sing.pdf"

@@ -43,9 +43,9 @@ C/C++, and modern Java.
 
 6. **A Safe Approximate Algorithm for Interprocedural Pointer Aliasing** — William Landi, Barbara Ryder · PLDI 1992 · 12pp · [DOI](https://doi.org/10.1145/143095.143137) · [PDF](https://dl.acm.org/doi/pdf/10.1145/143095.143137). The first practical interprocedural may-alias algorithm for C; it set the problem statement the field worked from.
 
-7. **Efficient Flow-Sensitive Interprocedural Computation of Pointer-Induced Aliases and Side Effects** — Jong-Deok Choi, Michael Burke, Paul Carini · POPL 1993 · 13pp · [DOI](https://doi.org/10.1145/158511.158639). The foundational flow-sensitive interprocedural formulation, with the strong/weak-update machinery later work builds on.
+7. **Efficient Flow-Sensitive Interprocedural Computation of Pointer-Induced Aliases and Side Effects** — Jong-Deok Choi, Michael Burke, Paul Carini · POPL 1993 · 13pp · [DOI](https://doi.org/10.1145/158511.158639) · [PDF](https://dl.acm.org/doi/pdf/10.1145/158511.158639). The foundational flow-sensitive interprocedural formulation, with the strong/weak-update machinery later work builds on.
 
-8. **Context-Sensitive Interprocedural Points-to Analysis in the Presence of Function Pointers** — Maryam Emami, Rakesh Ghiya, Laurie Hendren · PLDI 1994 · 12pp · [DOI](https://doi.org/10.1145/178243.178264). Full context sensitivity for C with an invocation-graph treatment of function pointers — the classic account of on-the-fly call-graph construction.
+8. **Context-Sensitive Interprocedural Points-to Analysis in the Presence of Function Pointers** — Maryam Emami, Rakesh Ghiya, Laurie Hendren · PLDI 1994 · 12pp · [DOI](https://doi.org/10.1145/178243.178264) · [PDF](https://dl.acm.org/doi/pdf/10.1145/178243.178264). Full context sensitivity for C with an invocation-graph treatment of function pointers — the classic account of on-the-fly call-graph construction.
 
 ### Scaling inclusion-based analysis
 *How Andersen-style analysis was made fast enough for millions of lines.*

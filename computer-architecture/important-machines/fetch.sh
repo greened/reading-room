@@ -9,6 +9,7 @@ dl(){ local u="$1" f="$OUT/$2" ua; for ua in "${UAS[@]}"; do
   if curl -fsSL --connect-timeout 20 --max-time 300 -A "$ua" -o "$f" "$u" && [ "$(head -c4 "$f")" = "%PDF" ]; then echo "ok   $2"; return; fi
   done; echo "FAIL $2"; rm -f "$f"; }
 dl "https://people.eecs.berkeley.edu/~culler/courses/cs252-s05/papers/amdahl.pdf" "Architecture-of-the-IBM-System-360.pdf"
+dl "https://dl.acm.org/doi/pdf/10.1145/1455533.1455540" "Design-Objectives-for-the-IBM-Stretch-Computer.pdf"
 dl "https://www.cs.princeton.edu/courses/archive/fall09/cos375/Kilburn.pdf" "One-Level-Storage-System.pdf"
 dl "https://www.andrew.cmu.edu/course/15-440/assets/READINGS/liptay1968.pdf" "Structural-Aspects-of-the-System-360-Model-85-II.pdf"
 dl "https://cs.uwaterloo.ca/~mashti/cs850-f18/papers/cdc6600.pdf" "Parallel-Operation-in-the-Control-Data-6600.pdf"

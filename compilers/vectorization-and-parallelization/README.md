@@ -42,14 +42,14 @@ to work-stealing task runtimes and speculative execution.
 ### Vectorization
 *The first big payoff of the dependence + transform machinery: turning loops — and straight-line code — into SIMD.*
 
-9. **Conversion of Control Dependence to Data Dependence** — Allen, Kennedy, Porterfield, Warren · POPL 1983 · 13pp · [DOI](https://doi.org/10.1145/567067.567085). If-conversion: rewrite control flow as predicated data flow so a vectorizer can see through branches. Read it before the next paper.
+9. **Conversion of Control Dependence to Data Dependence** — Allen, Kennedy, Porterfield, Warren · POPL 1983 · 13pp · [DOI](https://doi.org/10.1145/567067.567085) · [PDF](https://dl.acm.org/doi/pdf/10.1145/567067.567085). If-conversion: rewrite control flow as predicated data flow so a vectorizer can see through branches. Read it before the next paper.
 
 10. **Automatic Translation of FORTRAN Programs to Vector Form** — Allen, Kennedy · ACM TOPLAS 1987 · 52pp · [DOI](https://doi.org/10.1145/29873.29875) · [PDF](http://rsim.cs.uiuc.edu/arch/qual_papers/compilers/allen87.pdf). The foundational dependence-based loop vectorization algorithm — distribution over the dependence graph, cycle by cycle.
 
 11. **Exploiting Superword Level Parallelism with Multimedia Instruction Sets (SLP)** — Larsen, Amarasinghe · PLDI 2000 · 12pp · [DOI](https://doi.org/10.1145/349299.349320) · [PDF](https://groups.csail.mit.edu/cag/slp/SLP-PLDI-2000.pdf). The other route to SIMD: pack isomorphic scalar operations *within a basic block*. The basis of the LLVM and GCC SLP vectorizers.
     - **Auto-Vectorization in LLVM** — [LLVM docs](https://llvm.org/docs/Vectorizers.html). How the loop- and SLP-vectorizers are wired into a production compiler today.
 
-12. **Auto-Vectorization of Interleaved Data for SIMD** — Nuzman, Rosen, Zaks · PLDI 2006 · 12pp · [DOI](https://doi.org/10.1145/1133255.1133997). Vectorizing strided / interleaved accesses via generated pack-and-unpack code — the work behind GCC's loop vectorizer.
+12. **Auto-Vectorization of Interleaved Data for SIMD** — Nuzman, Rosen, Zaks · PLDI 2006 · 12pp · [DOI](https://doi.org/10.1145/1133255.1133997) · [PDF](https://dl.acm.org/doi/pdf/10.1145/1133255.1133997). Vectorizing strided / interleaved accesses via generated pack-and-unpack code — the work behind GCC's loop vectorizer.
 
 ### The polyhedral model
 *One algebraic framework — iteration spaces as polyhedra, transforms as affine maps — that subsumes the ad-hoc transforms above.*
@@ -73,7 +73,7 @@ to work-stealing task runtimes and speculative execution.
 
 19. **Maximizing Parallelism and Minimizing Synchronization with Affine Partitions** — Lim, Lam · Parallel Computing 1998 · 31pp · [DOI](https://doi.org/10.1016/S0167-8191(98)00021-0) · [PDF](https://suif.stanford.edu/papers/lim98.pdf). Loop parallelization as affine partitioning — the generalization of unimodular transforms to whole loop nests across processors.
 
-20. **The LRPD Test: Speculative Run-Time Parallelization of Loops with Privatization and Reduction Parallelization** — Rauchwerger, Padua · PLDI 1995 · 15pp · [DOI](https://doi.org/10.1145/207110.207148). When static dependence analysis can't decide, run the loop as a DOALL and check for cross-iteration conflicts at run time, rolling back if it was wrong.
+20. **The LRPD Test: Speculative Run-Time Parallelization of Loops with Privatization and Reduction Parallelization** — Rauchwerger, Padua · PLDI 1995 · 15pp · [DOI](https://doi.org/10.1145/207110.207148) · [PDF](https://dl.acm.org/doi/pdf/10.1145/207110.207148). When static dependence analysis can't decide, run the loop as a DOALL and check for cross-iteration conflicts at run time, rolling back if it was wrong.
 
 ### Task parallelism & speculative execution
 *When parallelism is irregular or can't be proven static, don't partition loops — spawn tasks and balance them, or speculate and roll back.*
