@@ -73,19 +73,23 @@ to work-stealing task runtimes and speculative execution.
 
 19. **Maximizing Parallelism and Minimizing Synchronization with Affine Partitions** — Lim, Lam · Parallel Computing 1998 · 31pp · [DOI](https://doi.org/10.1016/S0167-8191(98)00021-0) · [PDF](https://suif.stanford.edu/papers/lim98.pdf). Loop parallelization as affine partitioning — the generalization of unimodular transforms to whole loop nests across processors.
 
-20. **The LRPD Test: Speculative Run-Time Parallelization of Loops with Privatization and Reduction Parallelization** — Rauchwerger, Padua · PLDI 1995 · 15pp · [DOI](https://doi.org/10.1145/207110.207148) · [PDF](https://dl.acm.org/doi/pdf/10.1145/207110.207148). When static dependence analysis can't decide, run the loop as a DOALL and check for cross-iteration conflicts at run time, rolling back if it was wrong.
+20. **Array Covering: A Technique for Enabling Loop Parallelization** — Viet N. Ngo, Gary Elsesser, Sourav Bhattacharya, Wei-Tek Tsai · ICPP 1992 · 4pp · [dblp](https://dblp.org/rec/conf/icpp/NgoEBT92). A Cray Research and University of Minnesota technique for enabling loop parallelization. Ngo's thesis and the Cray patent below carry the same group's work on to vectorizing outer loops. It has no DOI or known free copy; it is in Volume II of the CRC Press proceedings.
+    - **Parallel Loop Transformation Techniques for Vector-Based Multiprocessor Systems** — [ACM DL](https://dl.acm.org/doi/10.5555/223334). Ngo's 1994 Minnesota PhD thesis: private-array analysis, DOALL code generation, and direct vectorization of outer loops without interchange or distribution.
+    - **Outer Loop Vectorization** — [patent](https://patents.google.com/patent/US5802375). US 5,802,375, Ngo and Tsai for Cray Research, filed 1994. Vectorizing a non-innermost loop of a nest without loop interchange.
+
+21. **The LRPD Test: Speculative Run-Time Parallelization of Loops with Privatization and Reduction Parallelization** — Rauchwerger, Padua · PLDI 1995 · 15pp · [DOI](https://doi.org/10.1145/207110.207148) · [PDF](https://dl.acm.org/doi/pdf/10.1145/207110.207148). When static dependence analysis can't decide, run the loop as a DOALL and check for cross-iteration conflicts at run time, rolling back if it was wrong.
 
 ### Task parallelism & speculative execution
 *When parallelism is irregular or can't be proven static, don't partition loops — spawn tasks and balance them, or speculate and roll back.*
 
-21. **Scheduling Multithreaded Computations by Work Stealing** — Blumofe, Leiserson · JACM 1999 · 29pp · [DOI](https://doi.org/10.1145/324133.324234) · [PDF](https://www.csd.uwo.ca/~mmorenom/CS433-CS9624/Resources/Scheduling_multithreaded_computations_by_work_stealing.pdf). The theory first: a randomized work-stealing scheduler with provable time and space bounds. The backbone of every modern task runtime.
+22. **Scheduling Multithreaded Computations by Work Stealing** — Blumofe, Leiserson · JACM 1999 · 29pp · [DOI](https://doi.org/10.1145/324133.324234) · [PDF](https://www.csd.uwo.ca/~mmorenom/CS433-CS9624/Resources/Scheduling_multithreaded_computations_by_work_stealing.pdf). The theory first: a randomized work-stealing scheduler with provable time and space bounds. The backbone of every modern task runtime.
 
-22. **The Implementation of the Cilk-5 Multithreaded Language** — Frigo, Leiserson, Randall · PLDI 1998 · 12pp · [DOI](https://doi.org/10.1145/277650.277725) · [PDF](https://pages.cs.wisc.edu/~markhill/restricted/pldi98_cilk.pdf). The theory made cheap: the work-first principle and the THE protocol make spawning a task cost barely more than a function call.
+23. **The Implementation of the Cilk-5 Multithreaded Language** — Frigo, Leiserson, Randall · PLDI 1998 · 12pp · [DOI](https://doi.org/10.1145/277650.277725) · [PDF](https://pages.cs.wisc.edu/~markhill/restricted/pldi98_cilk.pdf). The theory made cheap: the work-first principle and the THE protocol make spawning a task cost barely more than a function call.
     - **A Minicourse on Multithreaded Programming** — Leiserson, Prokop · [PDF](https://ocw.mit.edu/courses/6-895-theory-of-parallel-systems-sma-5509-fall-2003/9cf3ee7891b56e3e966928ba8dced3f3_minicourse.pdf). Lecture notes deriving the work/span model and the work-stealing bound from scratch — the gentlest on-ramp to the two papers above.
 
-23. **Multiscalar Processors** — Sohi, Breach, Vijaykumar · ISCA 1995 · 12pp · [DOI](https://doi.org/10.1145/223982.224451) · [PDF](https://ftp.cs.wisc.edu/sohi/papers/1995/isca.multiscalar.pdf). Speculation in hardware: split a sequential program into tasks and run them in parallel, squashing on a misspeculated dependence. The architectural root of thread-level speculation.
+24. **Multiscalar Processors** — Sohi, Breach, Vijaykumar · ISCA 1995 · 12pp · [DOI](https://doi.org/10.1145/223982.224451) · [PDF](https://ftp.cs.wisc.edu/sohi/papers/1995/isca.multiscalar.pdf). Speculation in hardware: split a sequential program into tasks and run them in parallel, squashing on a misspeculated dependence. The architectural root of thread-level speculation.
 
-24. **A Scalable Approach to Thread-Level Speculation** — Steffan, Colohan, Zhai, Mowry · ISCA 2000 · 12pp · [DOI](https://doi.org/10.1145/342001.339650) · [PDF](https://www.cs.cmu.edu/~zhaia/publications/tlds_isca00.pdf). Extends speculative parallelization across a cache-coherent multiprocessor, so software can parallelize loops the compiler can't prove safe.
+25. **A Scalable Approach to Thread-Level Speculation** — Steffan, Colohan, Zhai, Mowry · ISCA 2000 · 12pp · [DOI](https://doi.org/10.1145/342001.339650) · [PDF](https://www.cs.cmu.edu/~zhaia/publications/tlds_isca00.pdf). Extends speculative parallelization across a cache-coherent multiprocessor, so software can parallelize loops the compiler can't prove safe.
 
 <!--html-->
 <div class="why">
@@ -93,7 +97,7 @@ to work-stealing task runtimes and speculative execution.
 foundation. The transform algebra (3–8) turns legal reorderings into locality and
 parallelism; vectorization (9–12) spends it on SIMD lanes; the polyhedral model (13–17)
 replaces the ad-hoc transforms with one affine formulation; and multiprocessor
-parallelization (18–24) scales it out — statically when dependence can prove
+parallelization (18–25) scales it out — statically when dependence can prove
 independence, and via run-time tests, work-stealing, or speculation when it cannot.
 </div>
 <!--/html-->

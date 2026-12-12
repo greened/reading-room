@@ -9,7 +9,7 @@
 
 <h1>Compilers · Vectorization &amp; parallelization</h1>
 <p class="sub">How a compiler takes an ordinary sequential loop and makes it run on SIMD lanes, many cores, or both — without changing what it computes. Everything here rests on one analysis: <em>dependence</em>. The path below starts there (which iterations must run before which), builds the algebra of loop transforms that dependence makes legal, cashes it in first for SIMD vectorization and then for the polyhedral model that unifies the transforms, and finally scales out to multiprocessors — from static auto-parallelization to work-stealing task runtimes and speculative execution.</p>
-<p class="tally">24 papers &middot; &asymp; <b>443 pp</b> of primary reading. &nbsp; Legend: <span class="badge b-pdf">PDF</span>open copy (see <span class="file">fetch.sh</span>) &middot; <span class="badge b-web">DOI</span>publisher link only</p>
+<p class="tally">25 papers &middot; &asymp; <b>447 pp</b> of primary reading. &nbsp; Legend: <span class="badge b-pdf">PDF</span>open copy (see <span class="file">fetch.sh</span>) &middot; <span class="badge b-web">DOI</span>publisher link only</p>
 <div class="why"><b>How to read this list.</b> Read the first two sections in order — dependence analysis is the ground floor, and nothing later is safe without it. After that the four application sections (vectorization, the polyhedral model, auto-parallelization, task &amp; speculative parallelism) are largely independent; pick the one you need. The polyhedral section is the deep end: read the transform section first so you can see what the affine machinery is generalizing.</div>
 
 <h2>Dependence analysis — the ground floor</h2>
@@ -140,6 +140,15 @@
     <div class="why-here">Loop parallelization as affine partitioning — the generalization of unimodular transforms to whole loop nests across processors.</div>
   </li>
   <li>
+    <span class="title">Array Covering: A Technique for Enabling Loop Parallelization</span> &mdash; Viet N. Ngo, Gary Elsesser, Sourav Bhattacharya, Wei-Tek Tsai
+    <div class="meta"><span class="badge b-web">WEB&middot;4pp</span>ICPP 1992 &middot; <a href="https://dblp.org/rec/conf/icpp/NgoEBT92">dblp</a></div>
+    <div class="why-here">A Cray Research and University of Minnesota technique for enabling loop parallelization. Ngo's thesis and the Cray patent below carry the same group's work on to vectorizing outer loops. It has no DOI or known free copy; it is in Volume II of the CRC Press proceedings.</div>
+    <ul class="comp">
+      <li><span class="badge b-web">WEB</span><b>Parallel Loop Transformation Techniques for Vector-Based Multiprocessor Systems</b> Ngo's 1994 Minnesota PhD thesis: private-array analysis, DOALL code generation, and direct vectorization of outer loops without interchange or distribution. <a href="https://dl.acm.org/doi/10.5555/223334">ACM DL</a></li>
+      <li><span class="badge b-web">WEB</span><b>Outer Loop Vectorization</b> US 5,802,375, Ngo and Tsai for Cray Research, filed 1994. Vectorizing a non-innermost loop of a nest without loop interchange. <a href="https://patents.google.com/patent/US5802375">patent</a></li>
+    </ul>
+  </li>
+  <li>
     <span class="title">The LRPD Test: Speculative Run-Time Parallelization of Loops with Privatization and Reduction Parallelization</span> &mdash; Rauchwerger, Padua
     <div class="meta"><span class="badge b-pdf">PDF&middot;15pp</span>PLDI 1995 &middot; <a href="https://doi.org/10.1145/207110.207148">DOI</a> &middot; <a href="https://dl.acm.org/doi/pdf/10.1145/207110.207148">PDF</a></div>
     <div class="why-here">When static dependence analysis can't decide, run the loop as a DOALL and check for cross-iteration conflicts at run time, rolling back if it was wrong.</div>
@@ -148,7 +157,7 @@
 
 <h2>Task parallelism &amp; speculative execution</h2>
 <p class="grouphdr">When parallelism is irregular or can't be proven static, don't partition loops — spawn tasks and balance them, or speculate and roll back.</p>
-<ol class="papers" start="21" style="counter-reset:item 20;">
+<ol class="papers" start="22" style="counter-reset:item 21;">
   <li>
     <span class="title">Scheduling Multithreaded Computations by Work Stealing</span> &mdash; Blumofe, Leiserson
     <div class="meta"><span class="badge b-pdf">PDF&middot;29pp</span>JACM 1999 &middot; <a href="https://doi.org/10.1145/324133.324234">DOI</a> &middot; <a href="https://www.csd.uwo.ca/~mmorenom/CS433-CS9624/Resources/Scheduling_multithreaded_computations_by_work_stealing.pdf">PDF</a></div>
@@ -179,7 +188,7 @@
 foundation. The transform algebra (3–8) turns legal reorderings into locality and
 parallelism; vectorization (9–12) spends it on SIMD lanes; the polyhedral model (13–17)
 replaces the ad-hoc transforms with one affine formulation; and multiprocessor
-parallelization (18–24) scales it out — statically when dependence can prove
+parallelization (18–25) scales it out — statically when dependence can prove
 independence, and via run-time tests, work-stealing, or speculation when it cannot.
 </div>
 
